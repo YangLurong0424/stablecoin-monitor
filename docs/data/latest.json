@@ -1,14 +1,32 @@
 {
-  "date": "2026-12-03",
-  "generated_at": "2026-12-02T21:05:10.460181+00:00",
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T00:46:42.114062+00:00",
   "timezone": "Asia/Shanghai",
   "items": [
+    {
+      "title": "NSE, Circle to Study USDC Stablecoin Rails for Kenyan Markets - https://streamlinefeed.co.ke/",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNl8yeFZPck1kLTFKSGxLTnZEVjlOZ0FobmI1dXd6blZZYmlnaXpWNTBuQ2lmWTNZQlpPMzU0cHlDTm1IWDVZWU9XVkdXU1Jad01XVFBPOV8xX2htU1dWN25GU1gzRFdId2tRTEJWVlZid3dWaEMySzFUbV9XbFBSc0ZkTW14LXhXa1c2ZUZQZTlDOXQxRmN0Y2tB?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T13:48:19+00:00",
+      "snippet": "NSE, Circle to Study USDC Stablecoin Rails for Kenyan Markets https://streamlinefeed.co.ke/",
+      "author": "",
+      "query": "Circle stablecoin",
+      "engagement": 0,
+      "entities": [
+        "Circle",
+        "USDC",
+        "Stablecoin"
+      ],
+      "sentiment": "neutral",
+      "score": 45.64
+    },
     {
       "title": "Circle’s USDC captures 95% of Europe’s measurable regulated stablecoin market - Cryptonews.net",
       "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HRjMydVdaNXdSbjU0OTBHZVh2ZDlWT3hCZGFRbE5aTWJybWIxa01IRFNxTDRyNGJhMl8xdFZhQzF0RlVYd3QxV29aTzk1dWI3cnF6U0dVWVFRQQ?oc=5",
       "source": "Google News",
       "platform": "News RSS",
-      "published": "2026-12-02T19:33:40+00:00",
+      "published": "2026-12-03T05:01:00+00:00",
       "snippet": "Circle’s USDC captures 95% of Europe’s measurable regulated stablecoin market Cryptonews.net",
       "author": "",
       "query": "USDT stablecoin",
@@ -19,17 +37,238 @@
         "Stablecoin"
       ],
       "sentiment": "risk",
-      "score": 56.54
+      "score": 45.14
     },
     {
-      "title": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
-      "url": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
-      "source": "CoinDesk",
-      "platform": "RSS Feed",
-      "published": "2026-12-02T15:52:58+00:00",
-      "snippet": "Circle's USDC dominates Europe's regulated stablecoin market, with over 95% of total capitalization, while all euro tokens combined hold roughly 1%.",
-      "author": "Francisco Rodrigues",
-      "query": "",
+      "title": "Circle, Nairobi Securities Exchange Explore Stablecoins for Kenyan Markets - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcHR4YzM1bHF1ZnNLQzJhOVA1UkJSUmE1VTBwaWdFakI5Uk9nUHdxdWMwLS1XY0o3a1BERGpQTWJWZEcyZUY3OXZRRjhUSzF1VV9HZ0s2Rm5QbnBZUjNTWnMxZktzQktBMXlLM2VUTElNdnotaURfakVPX1hBVmJlNlhKN2FqUGhhTFBKeE1DbXRSNHI5b3VoUzNYUWk5b3ZoTHJkQkJYT241R2M?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T16:02:00+00:00",
+      "snippet": "Circle, Nairobi Securities Exchange Explore Stablecoins for Kenyan Markets Yahoo Finance",
+      "author": "",
+      "query": "Circle stablecoin",
+      "engagement": 0,
+      "entities": [
+        "Circle",
+        "Stablecoin"
+      ],
+      "sentiment": "risk",
+      "score": 44.53
+    },
+    {
+      "title": "Circle Rolls Out Euro Stablecoin EURC on Kraken's Ink, Widening Cross-Chain Reach - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE43RURsRUhKdlJnOS1DdzJQOEJZZEFwUnZFbnJxR01iZTU1UUo5RzBlQUYzVmNNd0k5Z0hOOWFuWnNqRjg0UVVxMW5qV05pdTNwTk4zLU5KUXZvaktzR1UyRnNNVE9WalFvODBmVk9oS0xoVTlxN0E?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T23:55:00+00:00",
+      "snippet": "Circle Rolls Out Euro Stablecoin EURC on Kraken's Ink, Widening Cross-Chain Reach BigGo Finance",
+      "author": "",
+      "query": "Circle USDC",
+      "engagement": 0,
+      "entities": [
+        "Circle",
+        "Stablecoin"
+      ],
+      "sentiment": "neutral",
+      "score": 44.46
+    },
+    {
+      "title": "Kraken’s Ink Adds Circle’s Euro Stablecoin EURC and Cross-Chain Transfers - Blockonomi",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcE1zd19pMjNIR29qYURkQzV2NExoaVdwWjgtMFRjcXI5eGVuTVhZTUhHSDE4X194Z2hjY1FuNC1RYjdiS005VWtmNlpNU2NLX2hsbzRhN2k2aFRZMDlXOHExWDZ3SDFROUdjc09vSU02ektMSGZ4MDdlVWhfNE5oWWdGQ0FyWnZMdEo4UjVSbGVvMTRtNU85Z1Nuaw?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T23:20:09+00:00",
+      "snippet": "Kraken’s Ink Adds Circle’s Euro Stablecoin EURC and Cross-Chain Transfers Blockonomi",
+      "author": "",
+      "query": "Circle stablecoin",
+      "engagement": 0,
+      "entities": [
+        "Circle",
+        "Stablecoin"
+      ],
+      "sentiment": "neutral",
+      "score": 44.09
+    },
+    {
+      "title": "Which Wallets and Crypto Exchanges Support Tether (USDT)? - RESIDENT™ | A Luxury Lifestyle Magazine",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZGhtQmN5YWw1RkZiT0pKNUpodVNBNGNVY3pZcHRPWUhaRWJ5TjB1d2wtMlZYdXpLVzhvUDc4c0ZsYTJIcUxJR3BaMngwN0o4dEFja241djJFdUVHeGdGTFplOVY3cWRIamk0OEVHcEpRT3I1cnVuZmptRll0RGpyS04yTHUzaEpJYzREd0JydkhfLXlyS1liZjNrZXZIa2hCeXFjcG91UW9TVzlCbFc4MnN0QkZjUlhI?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T23:03:45+00:00",
+      "snippet": "Which Wallets and Crypto Exchanges Support Tether (USDT)? RESIDENT™ | A Luxury Lifestyle Magazine",
+      "author": "",
+      "query": "Tether USDT",
+      "engagement": 0,
+      "entities": [
+        "Tether",
+        "USDT"
+      ],
+      "sentiment": "neutral",
+      "score": 43.92
+    },
+    {
+      "title": "Circle Partners With Nairobi Securities Exchange to Explore USDC and Arc Integration - CoinGape",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ2RDaXRfejBOdmRtbDItckd3bkZ6dVBrNnhwcXdfbUt2d0RrUk81Zl9yRVMxQnZpZ00zcG9lTkYxV1dfbXdrekEzcndsT3B3YXlDU0xCbFhkREQzT2pWYmt4YmhOZkk4U0wzVkZtSzFJQS1jNW14aHpMb2lfSGc4S2ttMEwtU2VpSTVsSnJTd2g5V2RtOUFOYTZNdGdDa2xfeHc3N0hIVVlGQQ?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T11:54:13+00:00",
+      "snippet": "Circle Partners With Nairobi Securities Exchange to Explore USDC and Arc Integration CoinGape",
+      "author": "",
+      "query": "Circle USDC",
+      "engagement": 0,
+      "entities": [
+        "Circle",
+        "USDC"
+      ],
+      "sentiment": "risk",
+      "score": 43.82
+    },
+    {
+      "title": "Tether integrated USDT into Morpho Midnight, al... - Pluang",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOT2lHM3hNUWlwaHhVb2pYbGtFSW1jRVo3OER1VE40ak9LT2kwSi0yTThoTExMNnE1NnZFaXZ1VUxnMTJwazQzRk5sR19ZS1l0V00yODdlTWVHZDRETWpnVkFGSGhSUXhYWllPckZVb21QWUpNQmVjNW5ReVRrX25RZDg4NU8tenNjb0dtZS1WVHVidzhTM3lOeFRaeUQ?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T18:49:29+00:00",
+      "snippet": "Tether integrated USDT into Morpho Midnight, al... Pluang",
+      "author": "",
+      "query": "Tether USDT",
+      "engagement": 0,
+      "entities": [
+        "Tether",
+        "USDT"
+      ],
+      "sentiment": "positive",
+      "score": 43.15
+    },
+    {
+      "title": "Circle readies USDC and CCTP for a post-quantum future - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5BYTdrLXNWZE5UYzhJeENrQzFZRnhXTmNDRlNwQ05WMXNEbGtXbzY5LU9yTjhMcVpyaEotWE9sc0JyU1RjbVNyQVNwWVVwa3h6SVYzOExUV1NxTllycWRtZ0JLblozeVF3ZGdsekdhVnBfNjYtMVRkSTdn?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T21:36:37+00:00",
+      "snippet": "Circle readies USDC and CCTP for a post-quantum future Crypto Briefing",
+      "author": "",
+      "query": "Circle USDC",
+      "engagement": 0,
+      "entities": [
+        "Circle",
+        "USDC"
+      ],
+      "sentiment": "neutral",
+      "score": 43.02
+    },
+    {
+      "title": "INSTITUTIONAL | The Nairobi Securities Exchange (NSE) and Circle Sign MoU to Explore USDC Use in Kenya’s Capital Markets - BitKE",
+      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJRW5jOGNTeUZ2dDNoblJxQ2RUMnRlOHp3N0h0RkNseEQzc1dSZTVqaERZaDMyYjhILU9lNjVwUU4tVEVramEyVlZTWkpfMXU4OC1KeExPRkdHeFgwTDlvQ0o4cmRwQQ?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T12:00:44+00:00",
+      "snippet": "INSTITUTIONAL | The Nairobi Securities Exchange (NSE) and Circle Sign MoU to Explore USDC Use in Kenya’s Capital Markets BitKE",
+      "author": "",
+      "query": "Circle USDC",
+      "engagement": 0,
+      "entities": [
+        "Circle",
+        "USDC"
+      ],
+      "sentiment": "risk",
+      "score": 42.02
+    },
+    {
+      "title": "Circle partners with Nairobi Securities Exchange to explore USDC and Arc for Kenya’s capital markets - Crypto News",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LamhkZ2hGVTlNVnFHX0pyRmNZaE55NEJYRVZRam1oNDE1aVVPTDdJOE5zazEyNDR6WUdTRzRyZnNmcXUwVEZiMlVaMV8waVRPWEg4R1gtdmhwMnpVSHRFaFVqNG93aWZOWXVRcEo4aXJ4dkxrTWl4VTR3?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T11:38:19+00:00",
+      "snippet": "Circle partners with Nairobi Securities Exchange to explore USDC and Arc for Kenya’s capital markets Crypto News",
+      "author": "",
+      "query": "Circle USDC",
+      "engagement": 0,
+      "entities": [
+        "Circle",
+        "USDC"
+      ],
+      "sentiment": "risk",
+      "score": 41.78
+    },
+    {
+      "title": "Circle signs MOU with Nairobi Securities Exchange to explore USDC and Arc for Kenya's capital markets - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzQkpyX3Zubk1uakNQdHNhaVRIOThYbGxxQTBFNFljell6X0lyeHY4MXNDeEJfU0F0OVBlUzY4bW9JTTFKcjRtNDhlRHI2TDc1MGhDdmFOdklTSDUtWHJ2aENuS3B0dlNkQ2pxTE92WWRUaDRZeTZvdnNNYw?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T11:06:13+00:00",
+      "snippet": "Circle signs MOU with Nairobi Securities Exchange to explore USDC and Arc for Kenya's capital markets Crypto Briefing",
+      "author": "",
+      "query": "Circle USDC",
+      "engagement": 0,
+      "entities": [
+        "Circle",
+        "USDC"
+      ],
+      "sentiment": "risk",
+      "score": 41.45
+    },
+    {
+      "title": "Circle brings EURC to Ink, extending crosschain transfers to its euro stablecoin - Cryptonews.net",
+      "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PazZwMnNQNktvZVE1d04wQ3JwWWxQRVdseVlzdk0wdnhaUmd4Q3RRUUdtRjJLZVBNMDh1TXhjZWcyc0dVdU95cm53QWxiWFZPZ2hmelh4dEtjU1dv?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T18:03:34+00:00",
+      "snippet": "Circle brings EURC to Ink, extending crosschain transfers to its euro stablecoin Cryptonews.net",
+      "author": "",
+      "query": "Circle USDC",
+      "engagement": 0,
+      "entities": [
+        "Circle",
+        "Stablecoin"
+      ],
+      "sentiment": "neutral",
+      "score": 40.8
+    },
+    {
+      "title": "Circle Brings Euro Stablecoin EURC and Cross-Chain Transfers to Kraken’s Ink - Coin Edition",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNTUhLUmU2anZjS1d2Smp6SmhWcXc3ZWktbk9sNHBJbnptMVpLbWhPSU9ad0RFbHlSRW9ySVRGVFhJZFlVa2drTjk1N19EUXU0anAwNGpkdTNYQ2Jia28tVnBoRWZ5QkxJMnJqLUtSRzRsYnRTa3c0bUpzeU9PY0NMcndjU0NFUUdvYlZreDQ5cGlVdDNEc3p4amdTTXVYS2J0UnFxUg?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T17:46:23+00:00",
+      "snippet": "Circle Brings Euro Stablecoin EURC and Cross-Chain Transfers to Kraken’s Ink Coin Edition",
+      "author": "",
+      "query": "Circle stablecoin",
+      "engagement": 0,
+      "entities": [
+        "Circle",
+        "Stablecoin"
+      ],
+      "sentiment": "neutral",
+      "score": 40.62
+    },
+    {
+      "title": "Aave App Adds USDC and USDT Deposits From Solana - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNdVdDZEVSVGRWckZ2VF9xMlJsRlBDeGZZYzFSdjhZWmZhY0pFM1d5ZV8wQi1zam1xb3FZYU5kX0ZKQjJXUV9MMXNnckZKck5qUDMwZHFMaVdSNjVNZzhac3MzdFZmaC1WdGU5QjZkWDQ0MkxkWkZLY2dhZ3NGZm82QjZtMmp5dTA?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T17:28:34+00:00",
+      "snippet": "Aave App Adds USDC and USDT Deposits From Solana The Defiant",
+      "author": "",
+      "query": "USDC stablecoin",
+      "engagement": 0,
+      "entities": [
+        "USDC",
+        "USDT"
+      ],
+      "sentiment": "neutral",
+      "score": 40.43
+    },
+    {
+      "title": "Circle USDC Holds 95% Of MiCA Stablecoin Market As Euro Tokens Stay At 1% - OneBullEx",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcHpTSzdLTUlyYWNKVEhZdHg3YjMtQjlLb0ZCbVhxY2cyRkZ1LXYwcHpka05lZ01iSlduQjJjdG1qcVNLSUFKRWlfbzZVaTA1QWg2a3pEek1BdzA3ZktrVmZVN1lXbWdjMmhQQXlzbm5aZWVNSThja0FYZVl6VmptWlRZSnAxU2hWYWVLd0xrdXhCa3BTS2w5d2FoV3hLbFFnTWlyTFVBOFJuc0hXUzU4RA?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-02T21:14:23+00:00",
+      "snippet": "Circle USDC Holds 95% Of MiCA Stablecoin Market As Euro Tokens Stay At 1% OneBullEx",
+      "author": "",
+      "query": "Circle USDC",
       "engagement": 0,
       "entities": [
         "Circle",
@@ -37,17 +276,289 @@
         "Stablecoin"
       ],
       "sentiment": "risk",
-      "score": 56.23
+      "score": 40.28
     },
     {
-      "title": "Aptos stablecoin supply tops $1 billion as USDC and USDT surge - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9lbFUyYUhUUUh5elUxZi0yZHptaFQyQ3BOdmdXMUFKZExiYnFGbjBEbTBFWDU1akExQThCbFJDX2twXzFUaF92a0FoZFFtdEdGN0RXMGxBSmdzeWl5SWFiWXhLYzcyVERhQ19yRmdEVU9yOF9m?oc=5",
+      "title": "Seaport cuts Circle rating to Neutral, cites USDC circulation weakness - scanx.trade",
+      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdnRyVTgzQkw1YVF6Rkh2RFYwdkQ4eW83X0JOY2Rnbmd3dmZVRWdpaDVPRG5iQU50QnVvOTJNeWhHYzRlMV9KOEJvNkFUN3o0Vk12OHp3Z25kbURBZ2ZKMXBkaUV0Q0lBMWs0THJQWjJfeWVYalNIU1FCLW1RVk15aWtDekVGeHZfUXNIanJSZk9LYnhBOFh4QWNuVmdnSVByX2pUN094RzEyc1ZYSmo2VUg3MGFDc21GNW5oVUNuY3A?oc=5",
       "source": "Google News",
       "platform": "News RSS",
-      "published": "2026-12-02T20:04:58+00:00",
-      "snippet": "Aptos stablecoin supply tops $1 billion as USDC and USDT surge Crypto Briefing",
+      "published": "2026-12-03T16:57:18+00:00",
+      "snippet": "Seaport cuts Circle rating to Neutral, cites USDC circulation weakness scanx.trade",
+      "author": "",
+      "query": "Circle USDC",
+      "engagement": 0,
+      "entities": [
+        "Circle",
+        "USDC"
+      ],
+      "sentiment": "neutral",
+      "score": 40.11
+    },
+    {
+      "title": "Tether USDT Live On Morpho Midnight: $400M Bold Credit Push - TronWeekly",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE4zV3I2R2ozWGI2c3Vjc3pybHg4Szl2Zl8wUndFQlhMSlRqTFRJODFrR1BHN240aVBUcnowa05wSHl1V1J6Ri1HcEZuV1JfQmlfREVjdVE3LTUtMklTT0xaaGxjV0UzdWxwODFRc3pTS3VfVWJJRjk0?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T16:29:00+00:00",
+      "snippet": "Tether USDT Live On Morpho Midnight: $400M Bold Credit Push TronWeekly",
+      "author": "",
+      "query": "Tetrher USDT",
+      "engagement": 0,
+      "entities": [
+        "Tether",
+        "USDT"
+      ],
+      "sentiment": "neutral",
+      "score": 39.81
+    },
+    {
+      "title": "Seaport Global Cuts Circle Rating, Cites Weakening USDC Circulation - Benzinga",
+      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNbUFlMkgtbHNjVWY5RlUza0xIUnFLRVpvNTN3TS1qWnhiUm5CZnB2MnV6RU44NlEyUmFjU1lZUFNSRVRCcU5qaWVEeHVsTGVteVFJWmNqeGZVRWFFdVVJT1NHQllpLWxyR1JwVkxuOUFKdlQ5UFpKVWVRRXYzN0FtWXVBVXEyVHQ3M2RoVnpoX2tmX1c0QnhEU3VuelJKQ0ZqWC1QaUpNelo2SWFGOV9xQk9fbFFGSWhCVDI1ZU1BcHNWNE81b2c?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T16:06:28+00:00",
+      "snippet": "Seaport Global Cuts Circle Rating, Cites Weakening USDC Circulation Benzinga",
+      "author": "",
+      "query": "Circle USDC",
+      "engagement": 0,
+      "entities": [
+        "Circle",
+        "USDC"
+      ],
+      "sentiment": "neutral",
+      "score": 39.58
+    },
+    {
+      "title": "Stablecoins: The Dollar Crushes the Euro Despite MiCA Regulation - Cointribune",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNmNNclMxUmNZOTFRVmQzR2FzR0JVaGNiUmRqRDIzcnA5aE5CekpqNjNxTEtFaEtjdVlEbERvNkUxZ2JQd2VLR2tfZktBbjVzeDdiQ1g0QU5QSmJremRSOExqUDh5bndXTV9zSTliMl9yMGxDcHVFakhyN3RmZ0hKYVFRRW5RRE1SWVpZUzZKbGc4bVdjdUdaa0xqTFp0dw?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T12:05:00+00:00",
+      "snippet": "Stablecoins: The Dollar Crushes the Euro Despite MiCA Regulation Cointribune",
       "author": "",
       "query": "USDC stablecoin",
+      "engagement": 0,
+      "entities": [
+        "Stablecoin"
+      ],
+      "sentiment": "risk",
+      "score": 39.56
+    },
+    {
+      "title": "NSE Taps Circle to Study USDC Funding, Settlement for Foreign Investors - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9DWXoyNXFfWFRPdk5IbFQtYmRudFA2UFctUmtaVnZqS2VsNFlWQW5fSC1ZcHZCOUc2ZTVHTkd5MFFYNk50VmxTRVZCQmQ0S216Wld3d0RPS2JPSUVzdjdLV2ZUMWFsa0ZJa3dtZ0VQWGpjaVgzclE?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T15:35:00+00:00",
+      "snippet": "NSE Taps Circle to Study USDC Funding, Settlement for Foreign Investors BigGo Finance",
+      "author": "",
+      "query": "Circle USDC",
+      "engagement": 0,
+      "entities": [
+        "Circle",
+        "USDC"
+      ],
+      "sentiment": "neutral",
+      "score": 39.25
+    },
+    {
+      "title": "Tether (USDT) Price Today | Quotes & News - Moomoo",
+      "url": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQZVMwazhWVUxsWVV2UFk1OWVqYkVhb3U1TVc5cElBUDlBcUhhMnloXzBMaWdHUDExcmlvcFdJTW9kbkVNUl9yMDdTd1BBeWx5cl9GNzZOVlBGRXV4eS1yaFQ0eGlUZXlvVklHcmlCeE5zVUVRMlJwdUphNDV1RWdDeDVQWHJ3aDlPQmhhMG9hcmZLSTRCYTB5bnBXTndKLUc2aUV1bW8xQmFkTl9Od1hGdkZxbEdiWXh5WS0yS2tmWTlWYjVfVHdaNEstVC1GOEwxRUt1RWhwSUpaV095Ym5WTUZ4R1NVd1loSW8xWEZXcjFKckxRaTg5RlE4NWM5UnI1STRGcFAweDZuSTlXSlo0Ry1MN2VUMFFLUHFER2R5UQ?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T15:31:58+00:00",
+      "snippet": "Tether (USDT) Price Today | Quotes & News Moomoo",
+      "author": "",
+      "query": "Tether USDT",
+      "engagement": 0,
+      "entities": [
+        "Tether",
+        "USDT"
+      ],
+      "sentiment": "neutral",
+      "score": 39.22
+    },
+    {
+      "title": "Circle and Kenya’s bourse to explore stablecoin and blockchain use- Bloomberg News - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeVhWYnpVV1oyMXNGZzNjb1dseHhpWVVfSE9SeVp5ZEZzUURXSlNZSGlWbE4zNm5aT1NxNlMwQ0x0eUxTU0ZXZEt3dGk2ejNGOWdOYm44bmhFMEJsbDVYWWowTlE0NVJXWmxHZnZ3TWwxUnhsemFBZUNlU3dXUGNfTkxJNEtPSDZIZnRxNjR0MWRJTEtRM3U1cDVGYzU1dEQzZVc4Ymxoa0FEbW9fTnloUlREaDZDc1E5VWRuZjdPSTRBRVVqUGVfZndVMU53WWFlUzFFbjlCTnB5TXdQTl9HTlRfSmw2QQ?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T14:37:54+00:00",
+      "snippet": "Circle and Kenya’s bourse to explore stablecoin and blockchain use- Bloomberg News TradingView",
+      "author": "",
+      "query": "Circle stablecoin",
+      "engagement": 0,
+      "entities": [
+        "Circle",
+        "Stablecoin"
+      ],
+      "sentiment": "neutral",
+      "score": 38.65
+    },
+    {
+      "title": "Seaport Global cuts Circle Internet stock rating on slow USDC growth - Investing.com Canada",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd1JzellaSnNPVks5dDYyZ1gybFJnVWdfMzZQSzRFUWw3aHhsR0pMZFQzbzRQeE0xSVFJQW1RX0dFQnJpcWJWMUdOM2hRZ2dmS2g0U21EaU8zX1hzOEdzOTZZNW9OVWNmV21zcFEyUEFVQUZ4ejg1TzREV0dxaXdZRVlGWkp5RjJHQXhub0hKUzNZTnBQaDJQUU12cDVvWnBfVy1lUVhoVUZXT1BMZHpDSmR3TUNGWW0zemRzVlJXeTFrVjFDeDFYZw?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T11:28:31+00:00",
+      "snippet": "Seaport Global cuts Circle Internet stock rating on slow USDC growth Investing.com Canada",
+      "author": "",
+      "query": "Circle USDC",
+      "engagement": 0,
+      "entities": [
+        "Circle",
+        "USDC"
+      ],
+      "sentiment": "positive",
+      "score": 38.56
+    },
+    {
+      "title": "Binance Pay, DK Bank and Tether Sign Non-Binding MoU to Bring USDT Payments to Bhutan's Merchants - Disruption Banking",
+      "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPclhKa3J6SGpjeFRWM1hOSmZBcUExLXNEUmw5Vmxya1RJN3gwMGhGMTJYNnVDUkFFRVMtSllDLVhfR0plVVdMX1RqeEU4d3U2QU9CZnBhek5yWEY5eWpuYXVHZzktT0stSkRGSWlPT1Bna2d2QzUyUmg2ejRldTFlVVkyaEtNZk1jTEtoZkl2dzZvTF82eWkwd1ZuVUxKc0NQN3R5eGNfb2ZraHNQTkdJZG0zZEV1cWl2bFphLWRRNzYwMmhUeGJYUGJOOWRWenlka1BGTE1IU3U?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T13:14:35+00:00",
+      "snippet": "Binance Pay, DK Bank and Tether Sign Non-Binding MoU to Bring USDT Payments to Bhutan's Merchants Disruption Banking",
+      "author": "",
+      "query": "Tether USDT",
+      "engagement": 0,
+      "entities": [
+        "Tether",
+        "USDT"
+      ],
+      "sentiment": "neutral",
+      "score": 37.79
+    },
+    {
+      "title": "EBA’s report says USDC is 95% of EU stablecoin market cap. Is it? - Ledger Insights",
+      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxObUIxWW51TmZuM2k0dkpyZTVsYy03SGZ1UUpLTHlLRFlidTllRXAzWEZHeXhjallJSFQ0MnUza21lekhaYlNVbmFYa0RzYnlzUEhjM0hLOEl1eHU2UGlFalVMZmhsY0U4MU5PYmhWcTRUcm1wSU9QNE1vdnl3WEFxMDFqeFFIUkw0SFQ1WEoteFdZNWpPYzlZbQ?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T12:19:25+00:00",
+      "snippet": "EBA’s report says USDC is 95% of EU stablecoin market cap. Is it? Ledger Insights",
+      "author": "",
+      "query": "Circle USDC",
+      "engagement": 0,
+      "entities": [
+        "USDC",
+        "Stablecoin"
+      ],
+      "sentiment": "neutral",
+      "score": 37.21
+    },
+    {
+      "title": "Convert 1 USDT (Tether USDT) to USDC (USD Coin) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rQi12U0llc3ZCcHNxc1RIQnA3anYtdWNhYXByNE1Gbm1kenhVcE1yVklpQkhJRDFselpJb19CRGNPU0JVaVVPYkhQRUtHdnJ3UElCWUdBeDBQUQ?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T00:00:00+00:00",
+      "snippet": "Convert 1 USDT (Tether USDT) to USDC (USD Coin) Bybit",
+      "author": "",
+      "query": "Tether USDT",
+      "engagement": 0,
+      "entities": [
+        "USDC",
+        "Tether",
+        "USDT"
+      ],
+      "sentiment": "neutral",
+      "score": 37.01
+    },
+    {
+      "title": "Fed Stablecoin Delay Puts Coinbase and Circle Stocks in Focus - cwibc.co.id",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5fVFk5XzJiUU9pWHEzbWFFWHpuSDdSVjdBZGlIU19jek9UczY1UndaUjJ0Tzh2NlRpaFR1aXNwOHo0aW8wc1pNSjJYVWNMbTRKVjhmSFFFN2ktd1N1WTZUZmtFX0RMYjdtSXBZ?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T11:46:42+00:00",
+      "snippet": "Fed Stablecoin Delay Puts Coinbase and Circle Stocks in Focus cwibc.co.id",
+      "author": "",
+      "query": "Circle stablecoin",
+      "engagement": 0,
+      "entities": [
+        "Circle",
+        "Stablecoin"
+      ],
+      "sentiment": "neutral",
+      "score": 36.87
+    },
+    {
+      "title": "NSE and Circle explore using USDC for Kenya’s capital markets - TechTrendsKE",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPd3lENmlMTGZHb0h3Mmo3S0JSS25aRk9ZT25nT21pNklXdHBBNUdMby1ZUXNoSTJSdFJ6M0c4RzRYRW1OTWNsN3R4NHAxd0FYbm9wMzAzV0ktcHcweUtac3JWVWtla0tkVHRDUW10SHJJU3NzRDY2TUVYUEN0bDVQUGVhV2JvUS1taVRaamNZTmlhNUJac1hNcFhCX1FTaVpq?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T11:34:40+00:00",
+      "snippet": "NSE and Circle explore using USDC for Kenya’s capital markets TechTrendsKE",
+      "author": "",
+      "query": "Circle USDC",
+      "engagement": 0,
+      "entities": [
+        "Circle",
+        "USDC"
+      ],
+      "sentiment": "neutral",
+      "score": 36.75
+    },
+    {
+      "title": "Circle and Kenya’s Bourse to Explore Stablecoin and Blockchain Use - Bloomberg",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQbGlJT21JcnBvcUhfcUoySzJPRURrRVlZWGVaVW1penIzWjN0T0JYakZJdDRzMng2RWVWV0REQUdXZDlZeVNIUDJqSi12NThKaS1nUzZBZGhJalFPaUp2N2g1Zy1TMW1UYlZ3R19XdlRSSkp1V3ZlSjNkSEhBbFBVZnREU2tKcFowUHlNa0pNSXNwQ3VMZEhjNUZoWk9sUDE2RE5rQUpyd1RIc3VlVHc?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T11:29:47+00:00",
+      "snippet": "Circle and Kenya’s Bourse to Explore Stablecoin and Blockchain Use Bloomberg",
+      "author": "",
+      "query": "Circle USDC",
+      "engagement": 0,
+      "entities": [
+        "Circle",
+        "Stablecoin"
+      ],
+      "sentiment": "neutral",
+      "score": 36.69
+    },
+    {
+      "title": "Tether’s USDT is now available on Morpho Midnig... - Pluang",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNbmY3RzJhZjRKdl83QXFVQ1c4bUNqcVl6a1g1dmhQM2pqbzVSeXhEZTRLUVg3UlBKUEZOR2gwVEt5cUZGTm16b0RRaldTb3dfc2pXbm5zMm1jWEdSRDZTcGpNYnhPcDgxUWJYOVJwd2s3bkJoMDFHV0lyUjlrV2pPVjkyQ3JDSVJ0OUZEODZoSDhNa2NWbVg2RzFNdw?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T11:25:04+00:00",
+      "snippet": "Tether’s USDT is now available on Morpho Midnig... Pluang",
+      "author": "",
+      "query": "Tether USDT",
+      "engagement": 0,
+      "entities": [
+        "Tether",
+        "USDT"
+      ],
+      "sentiment": "neutral",
+      "score": 36.65
+    },
+    {
+      "title": "Tether’s USDT goes live on Morpho Midnight for fixed-rate fintech lending - Crypto News",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE04UncyUVUzS0h6NGFhQjg5dG5fZDJGUzFTbnRRUHF1RGpXQnJQQVloVzhVbzkzM1ZSSHZQNXNENUdyLS1rcWVQa3I3dGNYRUNkelFvRHNUc1JMUGZlRTFDNkxZMWpheG4zQVlKM0tIaTN0dXVzcnc?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T11:08:51+00:00",
+      "snippet": "Tether’s USDT goes live on Morpho Midnight for fixed-rate fintech lending Crypto News",
+      "author": "",
+      "query": "Tether USDT",
+      "engagement": 0,
+      "entities": [
+        "Tether",
+        "USDT"
+      ],
+      "sentiment": "neutral",
+      "score": 36.48
+    },
+    {
+      "title": "Aptos stablecoin supply tops $1 billion as USDC and USDT surge - Cryptonews.net",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GSXhsRUpKa2hzeGpzM0dpd2FHbnNuY3Y5d3RnN3BDcGQwZl9PWUM4OTg4dnhXUExYU3VvSFNLY2FqT2xuaE9HRkllTk41ZWZTUzR0NjM1dldlUQ?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-02T23:07:09+00:00",
+      "snippet": "Aptos stablecoin supply tops $1 billion as USDC and USDT surge Cryptonews.net",
+      "author": "",
+      "query": "Circle USDC",
       "engagement": 0,
       "entities": [
         "USDC",
@@ -55,14 +566,323 @@
         "Stablecoin"
       ],
       "sentiment": "neutral",
-      "score": 51.87
+      "score": 36.46
+    },
+    {
+      "title": "EBA Report Finds USDC Holds Over 95% of MiCA Stablecoin Market Value - Cryptonews.net",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xZnJVeEpiNmRXYkgzUTlBSUE0WC1YeXdpd3BtejljQnBwdFhQMTRNd0lrZmhoVVVrUXJfakozMkkwVkdoWTFXOVY2enduOWhSaHltSnEzLWl0QQ?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T02:33:40+00:00",
+      "snippet": "EBA Report Finds USDC Holds Over 95% of MiCA Stablecoin Market Value Cryptonews.net",
+      "author": "",
+      "query": "USDC stablecoin",
+      "engagement": 0,
+      "entities": [
+        "USDC",
+        "Stablecoin"
+      ],
+      "sentiment": "risk",
+      "score": 36.11
+    },
+    {
+      "title": "Circle Launches EURC on Ink Network - Wisevoter",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9nYVBDVkhBdUNoa3RrWVJXeFlvbU14ejJ1N0J6bTl0SUZRakF6VWZvMUdoSWlaeTR5X2lUWTlyNGVaTUl2T29CTUJ4UGRuQ2Fwd0hBbFA4NlVCLWgxd0Z3cFpocmpDQ3doNnBJbF9LOHozZkQ3RkF3ckdnM1ltMGs?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T19:28:37+00:00",
+      "snippet": "Circle Launches EURC on Ink Network Wisevoter",
+      "author": "",
+      "query": "Circle stablecoin",
+      "engagement": 0,
+      "entities": [
+        "Circle"
+      ],
+      "sentiment": "positive",
+      "score": 36.06
+    },
+    {
+      "title": "TRON Academy and Blockchain Chicago Host Workshop on Decentralized Finance, Stablecoins and the Justin Sun Prize - The Block",
+      "url": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbmMxSHktQl9SdnB1SHlFUHYya2poSkhpNTg2WEExbkJDRnU2TlZZd1NFQ2pQWlhtcURYRW00WktLbXRjdFFnXzRnQnNQU2I2TTd3Zy1hZm9NZ1dya0lzTUtMNzg1MW9Ba2FqR1Q2MDQxRTlIcnBUV3E2enJmYXBuV1Z3SEhObXBLdTd2RWNUcm5IbHBYVlQ2SUQ1Q29IUXU3cTZSb3ptZUltYk1mTjRWX1dWRHh4VHpXeUpnUWYyRXVZUGwzLTY5Q1M0cnpvcE5IMW1jNV90cHVqX180YVdhQUlGYl83R0RBZldZNkxKdlpKdko5cEE?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T22:01:00+00:00",
+      "snippet": "TRON Academy and Blockchain Chicago Host Workshop on Decentralized Finance, Stablecoins and the Justin Sun Prize The Block",
+      "author": "",
+      "query": "USDT stablecoin",
+      "engagement": 0,
+      "entities": [
+        "Stablecoin"
+      ],
+      "sentiment": "neutral",
+      "score": 35.77
+    },
+    {
+      "title": "Circle Launches EURC, CCTP, and Bridge Kit on Ink Blockchain - Blockchain News",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9jNEd5TklLR3pTRFU1VVFWM0ZQYkVfaEtRdHFpaFozUTdWWll3Wi1rcEVkT0ZyS2NENlFRNDVzWnpXa01Ba3o1dWlpYzNSOHZIb0RCaDh4SVVncU41aUJnbUE2MmZxakNuWl8xMEl5U0VSRE5jQThQNw?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T17:12:00+00:00",
+      "snippet": "Circle Launches EURC, CCTP, and Bridge Kit on Ink Blockchain Blockchain News",
+      "author": "",
+      "query": "Circle stablecoin",
+      "engagement": 0,
+      "entities": [
+        "Circle"
+      ],
+      "sentiment": "positive",
+      "score": 34.63
+    },
+    {
+      "title": "Circle’s USDC held 95.03% of observable MiCA-re... - Pluang",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPanRLTk40bWNHUFlyd3FxdDI3c2xyY3F1blhtcW9WTUlTa1R1NnN1NWY4X21uN0VyQ000SlRMNWJoXy1rQ0p6WHNvSF9xQWpyMXBmVGpjZnlYSmJQOHBtS3VGNVcyVmwydDQ1Y1BuU0ZXeEdYa24tOUgyOEMxWEpybDI5MDk1cXRBTzhjQUdPSTQ?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T00:05:59+00:00",
+      "snippet": "Circle’s USDC held 95.03% of observable MiCA-re... Pluang",
+      "author": "",
+      "query": "Circle stablecoin",
+      "engagement": 0,
+      "entities": [
+        "Circle",
+        "USDC"
+      ],
+      "sentiment": "risk",
+      "score": 34.57
+    },
+    {
+      "title": "BIS: Stablecoins strengthen the dollar but push yields the opposite way - Cryptopolitan",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFA0bnIwMVZQOW9FQmR5MElPS0twcTZIRmc1SU0wZHhrb0F1RG9vdjJUell1T2oxOGhfbERPcEVHOHZQRndyZHk5aGlXaVUwUUdRNVN2U1E4cmdxc2tDREpOTC1Cenp2RXN2RTRmNFlFMXVkVS1pd2Q2RHBRb3E?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T19:50:24+00:00",
+      "snippet": "BIS: Stablecoins strengthen the dollar but push yields the opposite way Cryptopolitan",
+      "author": "",
+      "query": "USDT stablecoin",
+      "engagement": 0,
+      "entities": [
+        "Stablecoin"
+      ],
+      "sentiment": "neutral",
+      "score": 34.41
+    },
+    {
+      "title": "Binance Pay, DK Bank, and Tether sign MOU for USDT payments in Bhutan - The Paypers",
+      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNaEtKM08wRVplek5PU0pLY0lVcWRVdGE2RDNxWjAwQXBOZ1hjcVUwY3lUZFhTS0ttMWE0endFTUZYUm56dmJ0blFKT2gyanNzbl82MVl6TExndkxyRUEyVDk4RG43cmJIenIyY1ZpSWJ2Z1JNSmQ1d1FFVXRXR3NsTXdCU3RTZmZyVjRWVWtHN1VNdF85OFpNMFZjTjNrbDdpVGlQU2dlUGI5cC1ScllWWUNWNlJSekE?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T07:46:28+00:00",
+      "snippet": "Binance Pay, DK Bank, and Tether sign MOU for USDT payments in Bhutan The Paypers",
+      "author": "",
+      "query": "Tether USDT",
+      "engagement": 0,
+      "entities": [
+        "Tether",
+        "USDT"
+      ],
+      "sentiment": "neutral",
+      "score": 34.37
+    },
+    {
+      "title": "Russia Moves to Scrap 22% VAT on USDT Trades, Retroactive to September - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHMlhDNUhFb3IxM2pPMVVfSXh3Qmkyb2pJZXpuQm50WFRKVjhwd25iamRFcXo3M1Bnem04eUd3WlZTb0s5QlhGWE1nR200VU1xUGd4elh0bzdwYUZuUU53c3NQcnBVZEhnSUxLU0tsT2xTWUJGQ3c?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T19:25:00+00:00",
+      "snippet": "Russia Moves to Scrap 22% VAT on USDT Trades, Retroactive to September BigGo Finance",
+      "author": "",
+      "query": "Tether USDT",
+      "engagement": 0,
+      "entities": [
+        "USDT"
+      ],
+      "sentiment": "neutral",
+      "score": 34.14
+    },
+    {
+      "title": "Circle Internet Group Shares Fall 10.3% in 24 Hours - www.tokenpost.com",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vX2lvVFkxOXpkb0NteURobnNMZDd3cGZEbXM3OHZJZl84NXE2RDJJV2xaYjNuMWoweUoyXy1OcFBoZmE4amxBemVlbjhseDVaQUJINUJseFlDUQ?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T19:23:02+00:00",
+      "snippet": "Circle Internet Group Shares Fall 10.3% in 24 Hours www.tokenpost.com",
+      "author": "",
+      "query": "Circle stablecoin",
+      "engagement": 0,
+      "entities": [
+        "Circle"
+      ],
+      "sentiment": "neutral",
+      "score": 34.12
+    },
+    {
+      "title": "Circle (NYSE:CRCL) Stock Sinks 8% as Crypto Shares Retreat on the NSA's Post-Quantum Call - Kalkine",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPQUpkd0VZc240ZTYweXd5Zk5qQzhSZTU5amZqN3ZFa2JCYzh2X1lWemdZbm1IY0NQY1dVMVB0ZkRySGZ1QVB5Z1FscjAwbUxiRWZZN0ZjOE9Dc3dIVll1Qlp4eUtoT0hVeGY2MW52bl9aeDh2b3VpWjFWTXFyT202a2lDQWRSYWdyQlJrMTllSFFMNzhENUtIc09VeHFIN3pyY01WNFF5aHhOQzZUdWJTTUNGbjBDaVlBU2RTakdCRQ?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T19:19:00+00:00",
+      "snippet": "Circle (NYSE:CRCL) Stock Sinks 8% as Crypto Shares Retreat on the NSA's Post-Quantum Call Kalkine",
+      "author": "",
+      "query": "Circle USDC",
+      "engagement": 0,
+      "entities": [
+        "Circle"
+      ],
+      "sentiment": "neutral",
+      "score": 34.08
+    },
+    {
+      "title": "Nairobi Securities Exchange and Circle Collaborate to Explore Onchain Infrastructure for Capital Markets in Kenya - Circle",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeTFSMUFnMzlaSzU4WDFuTERmQlhJb0xuMngtYUdNdUxQX1VrZUViaVdHajZpUDRKaXh1ZVJLaFJ3NHNvdWF2ZXpGNUZWZ2FlTjJFYWhaM2N1c1I1eERKZExzMWM0S0prN3h2UWN4cnl4Xy1pMDR0ZlFNdTNHaUEyZFpueFBqLUJ3UWotbWxiZmoyVG1ZdV9YdFB6RDl1OVp6THplcmhNYlg4RE1qUzE4dnZRX3haMFZmNlRxUlFBUkE1bkYtNDk4YS02dUtqYmY5RDB5ZGFNQjljT2lHXzBB?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T11:06:21+00:00",
+      "snippet": "Nairobi Securities Exchange and Circle Collaborate to Explore Onchain Infrastructure for Capital Markets in Kenya Circle",
+      "author": "",
+      "query": "Circle USDC",
+      "engagement": 0,
+      "entities": [
+        "Circle"
+      ],
+      "sentiment": "risk",
+      "score": 33.95
+    },
+    {
+      "title": "Crypto Stocks Crash: Strategy Falls 17% as Coinbase and Circle Slide 12% - Coinpaper",
+      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQYmtfeGE0UXJySGhwOERTOTZELUpYWmFuNVZXbFBFMDZqSm1PWk0xWE9hZmVXdHR2Rk5sYU5PV2NzRW4wQ0JZazFXTjZheng0ajBUem1ZbTRXbWo3aVNsRUxzckUwWnpHanZtV0YxNmdCb1NKWjFFQnlyMXdOdmo5VU1ZZXhsS0RPS1JuTXhWb0hrM3loUXB1QXNIZnRvZw?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T18:44:51+00:00",
+      "snippet": "Crypto Stocks Crash: Strategy Falls 17% as Coinbase and Circle Slide 12% Coinpaper",
+      "author": "",
+      "query": "Circle USDC",
+      "engagement": 0,
+      "entities": [
+        "Circle"
+      ],
+      "sentiment": "neutral",
+      "score": 33.73
+    },
+    {
+      "title": "Russia drafts amendments to scrap 22% VAT on USDT trades - Crypto News",
+      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MRDZXUHEzLXl2aWI0NUpJQ3VrZ3pRbmp3aDZYZjB1aTJ3clVIZHMxcWNVdlREOVh3bjE1Sjd2Z203ZkRFM2pVQ1J6UV92ek1oZTlEUFEzRlgxZw?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T18:43:11+00:00",
+      "snippet": "Russia drafts amendments to scrap 22% VAT on USDT trades Crypto News",
+      "author": "",
+      "query": "Tether USDT",
+      "engagement": 0,
+      "entities": [
+        "USDT"
+      ],
+      "sentiment": "neutral",
+      "score": 33.71
+    },
+    {
+      "title": "Tether USDt price: Tether increases Elemental Royalty stake - AD HOC NEWS",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOZDR6M2RMcHdjU1kyZDM3SUJsTGEzNXBpOVJBMnVTRDJ3QzI5enQ2Ukc5Q1BvcUJVenRGaS1uT2ozVUhFc2VOOGZaQlA0T1BzcTg2d2x3S2VvWkU0ZW96VHM5dFdkTG5EYUt4cEx4VWtTeGpYR0VNTnJIaHpKVkduR3BFb3N4UFZVRHlzdFdZX1gySDM1SXlhQjdYdnNxTmFfOHVhT0hxb0Q0aVo5bHVNWlAwZ2dUQ1NaUWtXXw?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T06:04:46+00:00",
+      "snippet": "Tether USDt price: Tether increases Elemental Royalty stake AD HOC NEWS",
+      "author": "",
+      "query": "Tetrher USDT",
+      "engagement": 0,
+      "entities": [
+        "Tether",
+        "USDT"
+      ],
+      "sentiment": "neutral",
+      "score": 33.31
+    },
+    {
+      "title": "BIS estimates 67% to 75% of dollar stablecoins are held outside the US - Cryptonews.net",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WWk5waGxCQl9Oc3RvT2hhTm50QUlQU0xKN3ZTc2duUlpSODh2OExWZXhEcmJIZ2VsM204M21yaFN4RXBzTFhBMFRQYWQ5SHJLbERya2VTY0E?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T18:04:15+00:00",
+      "snippet": "BIS estimates 67% to 75% of dollar stablecoins are held outside the US Cryptonews.net",
+      "author": "",
+      "query": "Tether USDT",
+      "engagement": 0,
+      "entities": [
+        "Stablecoin"
+      ],
+      "sentiment": "neutral",
+      "score": 33.3
+    },
+    {
+      "title": "Who gets paid when stablecoins reach Jamaica? - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOT0NuZ0FVbjFRaTRmRmtJS2FXNW91VUNrWU1vYXU2SkZ6NHc1LW5vX0RRVjhUa0kyc3lURDdtQ0JPa19MY1FucWtIbnh4RDkzRm5zSFhZLVBLZVJERmVlUEszQklVbGhUTktvdUc2aVZaRmwzWENuMnJvcUZ1WnNIZ1lJWG5vNFRfQnhxaHFHZTI3eHdDWGFYaWk0YTM4ZGhvV3I3Uk05MVFLQjl0?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T17:21:49+00:00",
+      "snippet": "Who gets paid when stablecoins reach Jamaica? TradingView",
+      "author": "",
+      "query": "stablecoin regulation",
+      "engagement": 0,
+      "entities": [
+        "Stablecoin"
+      ],
+      "sentiment": "neutral",
+      "score": 32.86
+    },
+    {
+      "title": "Tether: USDT Live on Morpho Midnight - Blockchain News",
+      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE5tWS1MeHl5TFNNRnJTTjVrT3hUVGJPbHo3NGNtVl82SWxQcXo2ZWRsc29FQmtJSEFDeWFKdnVTajRFdGNJZUlGc2RMODhRWGstbXV6cUl4VTNzMWxXOGl1SzRPdXpnRmxKRDgzbVlQREFHc3Q5?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T05:10:00+00:00",
+      "snippet": "Tether: USDT Live on Morpho Midnight Blockchain News",
+      "author": "",
+      "query": "Tether USDT",
+      "engagement": 0,
+      "entities": [
+        "Tether",
+        "USDT"
+      ],
+      "sentiment": "neutral",
+      "score": 32.74
+    },
+    {
+      "title": "Plume’s pUSD Rebounds From 89.5 Cents in Rooster Pool",
+      "url": "https://thedefiant.io/news/defi/plume-s-pusd-rebounds-from-89-5-cents-in-rooster-pool",
+      "source": "The Defiant",
+      "platform": "RSS Feed",
+      "published": "2026-12-03T12:49:22+00:00",
+      "snippet": "The pool’s latest recorded swap was below $1 at 7:10 a.m. ET, before Blockaid said the liquidity issue had been fixed and USDC redemptions remained available.",
+      "author": "The Defiant",
+      "query": "",
+      "engagement": 0,
+      "entities": [
+        "USDC"
+      ],
+      "sentiment": "risk",
+      "score": 32.42
+    },
+    {
+      "title": "Indonesia's 300 Million-Person Market: The Keys to Commercializing Stablecoins Are \"Regulation, Religion, and Existing Networks\" - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1GV2YwcnZDX2xVUU5Odk5lZEtZbnJpU3hjYWdLbWRFS25UUGxJaEt5MVdGQWloS0tSdmNJMlhEbUp4cGo1Q0o1SHMyZlp3Zi00d2Y2YjZybHNKcG9ORnRkdUs1dWJPZ1lOZV80bFBKemI5LWR4amc?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T07:57:00+00:00",
+      "snippet": "Indonesia's 300 Million-Person Market: The Keys to Commercializing Stablecoins Are \"Regulation, Religion, and Existing Networks\" BigGo Finance",
+      "author": "",
+      "query": "stablecoin regulation",
+      "engagement": 0,
+      "entities": [
+        "Stablecoin"
+      ],
+      "sentiment": "risk",
+      "score": 31.98
     },
     {
       "title": "USDC Captures 95% of EU's Measurable MiCA Stablecoin Market as EBA Flags Data Gaps - BigGo Finance",
       "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5NEZzZkhERVFISFppN1VDMEVmZUpkVE1xMzhjbWlhSUVmNlZUY2tHWjl4ejNQZDEwZEEybEozNnZQQ2ktcmxBZ1NsQ3VoYlZ5U1dTTzZzOGJIbVVfdy1jTzJWT1R2QkxBYjJFektXZXY5QjNQLUE?oc=5",
       "source": "Google News",
       "platform": "News RSS",
-      "published": "2026-12-02T19:38:18+00:00",
+      "published": "2026-12-02T19:35:00+00:00",
       "snippet": "USDC Captures 95% of EU's Measurable MiCA Stablecoin Market as EBA Flags Data Gaps BigGo Finance",
       "author": "",
       "query": "Circle USDC",
@@ -72,7 +892,7 @@
         "Stablecoin"
       ],
       "sentiment": "risk",
-      "score": 49.09
+      "score": 31.75
     },
     {
       "title": "COIN and CRCL Stock Outlook as Fed’s Bowman Signals GENIUS Act Stablecoin Rules Delay - Cryptonews.net",
@@ -82,14 +902,64 @@
       "published": "2026-12-02T19:23:08+00:00",
       "snippet": "COIN and CRCL Stock Outlook as Fed’s Bowman Signals GENIUS Act Stablecoin Rules Delay Cryptonews.net",
       "author": "",
-      "query": "Circle stablecoin",
+      "query": "stablecoin regulation",
       "engagement": 0,
       "entities": [
         "Circle",
         "Stablecoin"
       ],
       "sentiment": "risk",
-      "score": 48.93
+      "score": 31.63
+    },
+    {
+      "title": "Circle Brings USDC, EURC to SAP Customers through SAP-Backed Tereina - CoinMarketCap",
+      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxONWw3TUhpXzlxcjJjaUgtNTZyZmdLaVFGV2lfQzh5empZSW5IaU4zQVcwVmtHZEc3ZWlGclA4WFhlV0VSZXNhWVJIOGd2R3dRVWwzYTkxS2VSdjJxWW1fV1RoXzY4WXdSMFRCdmE3VndyUW43Ti1tUjdtYVZoTGxqc1h0Q0JuWVg1Q2hITHpocUl3aWp4?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T03:05:36+00:00",
+      "snippet": "Circle Brings USDC, EURC to SAP Customers through SAP-Backed Tereina CoinMarketCap",
+      "author": "",
+      "query": "Circle USDC",
+      "engagement": 0,
+      "entities": [
+        "Circle",
+        "USDC"
+      ],
+      "sentiment": "neutral",
+      "score": 31.44
+    },
+    {
+      "title": "Japan's Next Technology has sold 1,300 bitcoin in eight days to pay for AI work",
+      "url": "https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work",
+      "source": "CoinDesk",
+      "platform": "RSS Feed",
+      "published": "2026-12-03T06:46:21+00:00",
+      "snippet": "The Nasdaq-listed company sold at nearly double what it paid, took the money in tether's USDT and says more sales may follow.",
+      "author": "Shaurya Malwa",
+      "query": "",
+      "engagement": 0,
+      "entities": [
+        "Tether",
+        "USDT"
+      ],
+      "sentiment": "neutral",
+      "score": 31.04
+    },
+    {
+      "title": "Strategy Sinks 17%, Circle Down 12%, Coinbase Down 12% Premarket as Bitcoin Slides - TIKR.com",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNnozTXU1alhQR3FMcVFvNndTSlgxUmc1Z2Q5ektpS2wwZXUweWp4c1RWRXhORm1sbjlRZlBNNG9HcExvb2ZWWmpHbmtkUkNBbWFuRnl6eXRGcU1GRlpISHF2UENJTVp2dFNoMzE4dml1QnRacGNVWnpTMDJyRVlCWll3NXJtYURiVUlIQzJOMm9qNVhGa1gtNC0tUWpnRXlZVW52NWgxY0NKNDZPUmx2dXFaaTRjQnJUY0QzdmhHM2trX2NMaVJudzYwUmljUVpiQ1ZhQ3dzSi1EVTBt?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T14:25:15+00:00",
+      "snippet": "Strategy Sinks 17%, Circle Down 12%, Coinbase Down 12% Premarket as Bitcoin Slides TIKR.com",
+      "author": "",
+      "query": "Circle stablecoin",
+      "engagement": 0,
+      "entities": [
+        "Circle"
+      ],
+      "sentiment": "neutral",
+      "score": 31.02
     },
     {
       "title": "USDC holds 95% of the EU’s tracked MiCA stablecoin market - Crypto News",
@@ -106,24 +976,137 @@
         "Stablecoin"
       ],
       "sentiment": "risk",
-      "score": 48.2
+      "score": 30.9
     },
     {
-      "title": "USDC stablecoin accounts for 95% of the EU regulated market capitalization — CoinDesk - UA.NEWS",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ1dHLU45dWE5QTBIUTlrTjZnZEtmSWxfWl9ZRlh4eXhUUVkteUNSTlpaZXlFd2RNSXVhcUFhOUM5Zi1FT0k4LXRnMnkyQkRLcVNoOWxaa09pNm9LV25ra2dNMGhLZmtzMTkwdUJqLVlPTEpKRXRCZjBTQ0lXcDZYOEltd1hmNEs1VFZieUJnbG9TRGdxWG1vZkdOSHQ0MXk4VmgxWGZIUQ?oc=5",
+      "title": "FDIC: insurance fund shouldn't rescue stablecoin banks - Cryptonews",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBMSjhsVUtSRkN3WXkzQmdtR0JYQ1p2bWk0SWFYdldtOWM2Z0J4UlZJeS0zZktPVThvSGhrOHdkVmVGTXlzTlJ4Z2VUWlpBX0pYU25vN0R3bWoyREVRVWM4cmpvWTRjOFpPS1N2N09RX1lkSi1JaHpWSmJRdm8?oc=5",
       "source": "Google News",
       "platform": "News RSS",
-      "published": "2026-12-02T16:14:23+00:00",
-      "snippet": "USDC stablecoin accounts for 95% of the EU regulated market capitalization — CoinDesk UA.NEWS",
+      "published": "2026-12-03T14:05:45+00:00",
+      "snippet": "FDIC: insurance fund shouldn't rescue stablecoin banks Cryptonews",
+      "author": "",
+      "query": "stablecoin regulation",
+      "engagement": 0,
+      "entities": [
+        "Stablecoin"
+      ],
+      "sentiment": "neutral",
+      "score": 30.82
+    },
+    {
+      "title": "US Stablecoin Regulation: The Race to Meet the GENIUS Act 2027 Deadline - FF News",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOOTRIM0dNUEdDOF9BNVh4enhIeERfQWNkOHhYcm9uZWwtckZMaFF1MWZKTEViZXRuT1J1QVFldEw1TXJ3WWdVN0t5ZWgtV0RhUEJDQkhhZERIRE5jLXBUVEFVMTdxSjV0c1FTVF91VWlLaDhTVUpfWnU4elNRQ3ZoUG1uRS1nQjE5U0Y3V3h3dXEwS1RuSkFkMTZlYmhNQmxPV3haTC1sNi1PUmx2?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-02T21:49:55+00:00",
+      "snippet": "US Stablecoin Regulation: The Race to Meet the GENIUS Act 2027 Deadline FF News",
+      "author": "",
+      "query": "stablecoin regulation",
+      "engagement": 0,
+      "entities": [
+        "Stablecoin"
+      ],
+      "sentiment": "risk",
+      "score": 30.65
+    },
+    {
+      "title": "What Is Circle Internet Group (CRCL) Testing In Africa With Its USDC Push? - Simply Wall St",
+      "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcDVFWmdKQ1BTNk9Yc01PSm1kYVFYNDhabHpPaW93aG4zaEZFTFJ0MXF0RFV5eWdzZ0E0V3dMXzJOLUdOa2VLZmg1WDdtczVqVVlOd1pHaWJRZlhVeVZVWXczV0pia0wtd1RfcS1EVUQ4eXd0YVNMVGYxV3ZRdndMd21zN2g4SFIxU1lPSXZGX2Zoa0toejJ5djNkVXFrdk1Way1WY3k4Z0lOVURudzduNXhvLXdnRE5GSFdwanl2Q2lpR21yWHQ4TzJIY3FYQWFYc0Y5WTVjeHIzZlcxazkxNjk1NDM5dHM?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T01:10:06+00:00",
+      "snippet": "What Is Circle Internet Group (CRCL) Testing In Africa With Its USDC Push? Simply Wall St",
       "author": "",
       "query": "Circle USDC",
       "engagement": 0,
       "entities": [
-        "USDC",
+        "Circle",
+        "USDC"
+      ],
+      "sentiment": "neutral",
+      "score": 30.24
+    },
+    {
+      "title": "Stablecoin demand bolsters dollar, lowers Treasury yields, BIS study shows - StreetInsider",
+      "url": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQM3ZIRDNDa21jSkZUUHhER1FkSVcwZ0IxY0VGTkxIdWQwYXpkZTF2MEJFQURmNEJRVUktNmlEMGNnZ3pZNXM2ekw2SDI5YTFKY19UYjBYYVhoVUdnN1ZEZFRXcXEzQ1k0Snh0dzJEdnR3WnlVNGpQLU42aTlrZG5YRWh2TXJSOE13eWgycGlaRU5aaE4tTTFaQnlmOVNNa3FvZzJqSWc2NEkwU1RzOERieFhZMzMzUmNyRjFnRVNRN0JSY1ZwVlN1bGhB?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T13:08:04+00:00",
+      "snippet": "Stablecoin demand bolsters dollar, lowers Treasury yields, BIS study shows StreetInsider",
+      "author": "",
+      "query": "USDC stablecoin",
+      "engagement": 0,
+      "entities": [
+        "Stablecoin"
+      ],
+      "sentiment": "neutral",
+      "score": 30.22
+    },
+    {
+      "title": "Circle Internet, Kenya's exchange to explore onchain infrastructrure for capital markets (CRCL:NYSE) - Seeking Alpha",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRlFrRTdvQm1GNnczc25Ud3NrSUszQ19sNWxsRm8xcEFOQkZkRFJ3NnFKWGNIWnlFby1DUE9CT2lYM3dzT2RqQ1RFM2tXdHdZd1VCVDlXdmhjcTg5RWJHWW0taElmRlFRTllpZ3dkZE9NR2hINm1DMWhsTGhJYVhmdzY3ZjdXS3ZVNjNCWXBvdDBJM1RlZlk2Uk1lOFYwWXlfTXRjYVB0ZDdBTWFqUlI5akUzc2ZQTTZsU1pocWFaTFNucHZIajRxQlBmTUpYZEt4a1dhOWc5WHpIajQ?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T13:04:13+00:00",
+      "snippet": "Circle Internet, Kenya's exchange to explore onchain infrastructrure for capital markets (CRCL:NYSE) Seeking Alpha",
+      "author": "",
+      "query": "Circle USDC",
+      "engagement": 0,
+      "entities": [
+        "Circle"
+      ],
+      "sentiment": "neutral",
+      "score": 30.18
+    },
+    {
+      "title": "Circle Internet, Kenya's exchange to explore onchain infrastructrure for capital markets - TradingView",
+      "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOakhMaUEyeWxXa2p1TWp4djBwNzdpZkFqVDNXYy1BWms0Y1FMSlpodmdSbVkzNFhSYUczMUw0SkxvOGFrRTBWMzI5VFdtM2hVcFdRZDJPNjlCdHhzTi1rRV8tMnR4OHBleXJOamJPTmUzMG5aS0JvbmdMWTlZM0RIUjFScFpocktldTlvck9fcV8xRDEwUjg3WmFUa1Z4MEJzYk9FcDQxM0NqNkpjZzdBbjItSko1Mzd1WUpfYnNxN0Q0WEh3V00zcUJ6WG1wS0xMNkRwaDEtRTRkMnBqSHlocmJ5YWw?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T13:04:13+00:00",
+      "snippet": "Circle Internet, Kenya's exchange to explore onchain infrastructrure for capital markets TradingView",
+      "author": "",
+      "query": "Circle USDC",
+      "engagement": 0,
+      "entities": [
+        "Circle"
+      ],
+      "sentiment": "neutral",
+      "score": 30.18
+    },
+    {
+      "title": "Only 16 of 45 MiCA Stablecoins Have Observable Market Caps, EBA Says - CoinMarketCap",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPaHIxNFoweHVSN2NZRjNCNTRMNXRIWjBsaWtIckU5QTM0ZlI4dFl1MmdyeVZWZzNhSXhJemhmdm5EV3ZjWlVzR3BiaHVCT2lLMVdWcGJYUXFUdVRFVGRYZUpBc0dYX3FMZUpHSXFPUDMybVhtcDBUYU51NTNBanB3NV95dldnTjQ4ajlnT3dVWEYwZmM?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T04:04:59+00:00",
+      "snippet": "Only 16 of 45 MiCA Stablecoins Have Observable Market Caps, EBA Says CoinMarketCap",
+      "author": "",
+      "query": "USDC stablecoin",
+      "engagement": 0,
+      "entities": [
         "Stablecoin"
       ],
       "sentiment": "risk",
-      "score": 46.97
+      "score": 29.56
+    },
+    {
+      "title": "Convert 1000 CAD (Canadian Dollar) to USDT (Tether USDT) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lYmFKcjc2LXZYVE5lZ2FxOVNkb01FaWc1OWQtWi1raFllS05ESllDS0phMTRhQzhrcFc1T2EwUnJ0dmpmazM5X1BPZXRwWjBBN3I4RGdQMXNPbEhscEc4?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T00:00:00+00:00",
+      "snippet": "Convert 1000 CAD (Canadian Dollar) to USDT (Tether USDT) Bybit",
+      "author": "",
+      "query": "Tether USDT",
+      "engagement": 0,
+      "entities": [
+        "Tether",
+        "USDT"
+      ],
+      "sentiment": "neutral",
+      "score": 29.51
     },
     {
       "title": "Europe's Euro Stablecoins Capture Just 1% of the Regulated Market Despite MiCA - CryptoRank",
@@ -133,30 +1116,61 @@
       "published": "2026-12-02T19:59:56+00:00",
       "snippet": "Europe's Euro Stablecoins Capture Just 1% of the Regulated Market Despite MiCA CryptoRank",
       "author": "",
-      "query": "Circle USDC",
+      "query": "Circle stablecoin",
       "engagement": 0,
       "entities": [
         "Stablecoin"
       ],
       "sentiment": "risk",
-      "score": 46.82
+      "score": 29.51
     },
     {
-      "title": "139.9 Million Tether USDt Transfer Reaches Bitfinex - www.tokenpost.com",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPd1RCTG1XVlUwUy1fS1pHVFlvNVNyTVpveTVXUFVhNEhncVpGSUQyaEw0V21zbFBSdHlLLVRPZ282cHl1b2FoUnJfVzBCbFpWcWNTNThlOG93dw?oc=5",
+      "title": "Why Is Circle Internet Stock Sliding Today? - Yahoo Finance",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPMEE4WWVyWThTZEQ5OWRKdkh6Umk5emdzaXlSdHhETFk4bzhrY18tLXNCYUQ3bkJnb1VoTVVyVjVpM3ptbWVCSXhjY3lNanJ2ZUU3bWFQbkplbmRsZ1VaMzVCd1k3QlY0SHVYMnlIMlVnZ3RuQ2hPRE9yN1ZkLTdNVm4tLU9mUGMxRExJMm9QcENuSmh0cUttMm5MbHJuRmM?oc=5",
       "source": "Google News",
       "platform": "News RSS",
-      "published": "2026-12-02T19:09:03+00:00",
-      "snippet": "139.9 Million Tether USDt Transfer Reaches Bitfinex www.tokenpost.com",
+      "published": "2026-12-03T11:55:04+00:00",
+      "snippet": "Why Is Circle Internet Stock Sliding Today? Yahoo Finance",
       "author": "",
-      "query": "Tether USDT",
+      "query": "Circle USDC",
       "engagement": 0,
       "entities": [
-        "Tether",
-        "USDT"
+        "Circle"
       ],
       "sentiment": "neutral",
-      "score": 43.79
+      "score": 29.46
+    },
+    {
+      "title": "crvUSD Briefly Trades Near 0.98 USDC in Curve Pool During Liquidations - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQNFYyUHFVemJzWFRxczhKWU1tTmpONVZOV09EaDFlV0Y0d0JiMGxFVmRuaE9vTmhXSzdRTmVsN2F5UEFrY3ZVd29rYVNUbnJTU1JraE90aW9iZEpsVktiYUNvQ05oTTkySnFSX1YwNk4ybVMxYUdtYXJ5bjBoN2NXNU53SkNJY2VtU0ViY0E2LTYwUnZTVFFad0VoVC0?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T11:53:30+00:00",
+      "snippet": "crvUSD Briefly Trades Near 0.98 USDC in Curve Pool During Liquidations The Defiant",
+      "author": "",
+      "query": "USDC stablecoin",
+      "engagement": 0,
+      "entities": [
+        "USDC"
+      ],
+      "sentiment": "neutral",
+      "score": 29.44
+    },
+    {
+      "title": "BIS Puts a Number on Stablecoin Demand: $3.5 Billion Trims T-Bill Yields by 4 Basis Points - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBHZW11MlBINGtTeXJIOVhQWUt2MTJ6azlqNTZzaW5YTk5uSU8xaDB2Q1JlLVRkcEhHeDNhR01STFJyQUpSRzBiMWxXc2tIcmF0T3c5RDlUb1liNk5HNGptbTN2WEdLVHA2QnhFYkJDME9ZTVFsTHc?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T11:35:00+00:00",
+      "snippet": "BIS Puts a Number on Stablecoin Demand: $3.5 Billion Trims T-Bill Yields by 4 Basis Points BigGo Finance",
+      "author": "",
+      "query": "USDC stablecoin",
+      "engagement": 0,
+      "entities": [
+        "Stablecoin"
+      ],
+      "sentiment": "neutral",
+      "score": 29.25
     },
     {
       "title": "Why Coinbase took its stablecoin rewards case to the Fed",
@@ -174,15 +1188,31 @@
         "Stablecoin"
       ],
       "sentiment": "neutral",
-      "score": 43.69
+      "score": 29.15
     },
     {
-      "title": "Tether USDt price: Russia restricts crypto purchases as USDT trading begins - ad-hoc-news.de",
-      "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPVkRFUkgyVTN0OHpCTTI2YVlrNERCNnN1b1ltOTNiUDE1LUdrT00wa1dJaUZldW5qS1k5ZlYzb0dnbDFsTW5BSEFFRGxEeWg0QTMxdUt6UGNKZjFmQ0FTcHVYWDNsVWRBeTQzY19WVjBZd1NDemxPeHBmenNaQmNlM1VHUmdLOFVlM1FzMEVRNmlTb3AyajU4Zm1lNTVQb0dkRUpBTTNJZi1GRzdfLVR6VTlUWWNoRnFhRC00bTBkeVJiMXQ0UlI2NWs5Wl9hNERRcFE?oc=5",
+      "title": "BIS study finds stablecoins strengthen the US dollar and lower Treasury yields - Crypto Briefing",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE03cElYYlN0UHU1R2dqckctLXp2bjBBNWlDUjZtcm5pTkFDOHhqOXpSNmRoYU1vZG1EczNzNFNJSUk3V1c2cUFCeUluSFE3TmNxVlRzOHdGcHd4NkM1RF83NzE5c2ZGM29rTThKaklPT0RUMEwxQXNyZ1hWRDI?oc=5",
       "source": "Google News",
       "platform": "News RSS",
-      "published": "2026-12-02T17:33:50+00:00",
-      "snippet": "Tether USDt price: Russia restricts crypto purchases as USDT trading begins ad-hoc-news.de",
+      "published": "2026-12-03T10:21:28+00:00",
+      "snippet": "BIS study finds stablecoins strengthen the US dollar and lower Treasury yields Crypto Briefing",
+      "author": "",
+      "query": "USDC stablecoin",
+      "engagement": 0,
+      "entities": [
+        "Stablecoin"
+      ],
+      "sentiment": "neutral",
+      "score": 28.48
+    },
+    {
+      "title": "Convert 1 USDT (Tether USDT) to COP (Colombian Peso) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJT0QycEhJRC1qVXI4Z3c4TVlaRlJZNW83UmZjdEIwRXNWVm5XT1E2QVdyZThrcDVkZl9DVVdVX0M1ZUhNUkRCaVBoUTEwZ0RzTUxiVWN3RWs?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-02T22:09:26+00:00",
+      "snippet": "Convert 1 USDT (Tether USDT) to COP (Colombian Peso) Bybit",
       "author": "",
       "query": "Tether USDT",
       "engagement": 0,
@@ -191,24 +1221,235 @@
         "USDT"
       ],
       "sentiment": "neutral",
-      "score": 42.79
+      "score": 28.36
     },
     {
-      "title": "EBA Stablecoin Report: 45 EU E-Money Tokens, USDC Over 95% - OneSafe",
-      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPUDIxS0tXUXRoZGRaa0tPMUc1a01JYm5zbmtQQzdOWDZIUWNwV0RrdUVEaUVpRmUyckpKdGpicEVrem9HaC15dUVqZlRVU0R6cm1QM1dHaUdvZ0V2Vm9EWnZNbmRxMnNDWGh2ZTJJaXJOR0tzYTZubjB4QlVXMzhWY1JrWDVwNVpvaTVQa3lSUQ?oc=5",
+      "title": "Convert 1 ARS (ARS) to USDT (Tether USDT) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iQmRBTnlSUU4xaXpEeXJEaEZDWExtVUhycDNYRUM5MUFXY2pQSjRfekFEQ2hkTlRmRGNxWFVNY0YtSkhWbDNteXlqT3QwTGZRVHlqZUV6WkU?oc=5",
       "source": "Google News",
       "platform": "News RSS",
-      "published": "2026-12-02T15:58:31+00:00",
-      "snippet": "EBA Stablecoin Report: 45 EU E-Money Tokens, USDC Over 95% OneSafe",
+      "published": "2026-12-02T22:03:31+00:00",
+      "snippet": "Convert 1 ARS (ARS) to USDT (Tether USDT) Bybit",
+      "author": "",
+      "query": "Tether USDT",
+      "engagement": 0,
+      "entities": [
+        "Tether",
+        "USDT"
+      ],
+      "sentiment": "neutral",
+      "score": 28.3
+    },
+    {
+      "title": "Thunes Buys Januar to Own Stablecoin Payment Rails - FinanceX Magazine",
+      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ1c2VDBzOFRzLWV4Z0hyTlFEUlRfLVltR0dncVlYVkVIelBGRURtV3IxUmZWd2V0dFZIZ2F3YzVoN1lWajFiZmhMWVc1SGFyZ2VIbThSYXBITTlqTjRQWjlNNHpmVGpuZEQxWEthelFRdXhQSktSSVZVQnRPYVRjeW1nM29icDlZTlNkZXAwVXluQQ?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T09:52:20+00:00",
+      "snippet": "Thunes Buys Januar to Own Stablecoin Payment Rails FinanceX Magazine",
+      "author": "",
+      "query": "stablecoin regulation",
+      "engagement": 0,
+      "entities": [
+        "Stablecoin"
+      ],
+      "sentiment": "neutral",
+      "score": 28.18
+    },
+    {
+      "title": "Stablecoin Card Spending Tops $1B as Grocery and Ride-Hail Use Surges - CoinMarketCap",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOLUliRjRXV3d1cWJXRXRBXzNfci02TXp6c3dOQ2x0WWowX0J4eXRVODNmdzZEeEdDaWNsd25kNFI1VC1aTlFiRE1BOEpuTGR4eDlwaW8zTTcyTHE1MVpnQWtfS3lqZHB2R194OG0wcUh5WnRLcDRmdjZnR0VwaldJSkcwaFZCWUI0MWt1Z1pmZG9FZVZrSlk2MmZyUQ?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T07:24:35+00:00",
+      "snippet": "Stablecoin Card Spending Tops $1B as Grocery and Ride-Hail Use Surges CoinMarketCap",
       "author": "",
       "query": "USDC stablecoin",
       "engagement": 0,
       "entities": [
-        "USDC",
         "Stablecoin"
       ],
       "sentiment": "neutral",
-      "score": 41.8
+      "score": 26.64
+    },
+    {
+      "title": "Convert 1 USDT (Tether USDT) to PLN (Poland Złoty) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lbUVOb0hrQ0VpT1Z2TE1ab0oxblpIU1Z5TVBWWUdhWV90NFFFTjJfUkE0U0cycHZ1TjllNjhYTXp3VlVrS0FzSF9hZDNQUEpqWDlHT2tPLXU?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-02T19:08:55+00:00",
+      "snippet": "Convert 1 USDT (Tether USDT) to PLN (Poland Złoty) Bybit",
+      "author": "",
+      "query": "Tether USDT",
+      "engagement": 0,
+      "entities": [
+        "Tether",
+        "USDT"
+      ],
+      "sentiment": "neutral",
+      "score": 26.48
+    },
+    {
+      "title": "Polygon Extends Its Bank-to-Stablecoin Payment Stack to Base - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOV9lOHFtR2o0OVRlNTZ1SW1vaXlKU1hMVUNGckE5b1djZW5rakZyQ1ZfTzFsN0ptNGFvRXJHNW42RWliOC1GY3g5WWlsWmkzaER6N2hKejdnTDQyaHpWX0h2RERSU0wzaFItTkQ4UXRPSGZBUFZhaktjX3pRWl9qN0pwSHRkcERMdGpPWXUxTE5aUnJhS19JUEhjcTQ0Ry16c1dlQ3BHa0FIQQ?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T07:03:38+00:00",
+      "snippet": "Polygon Extends Its Bank-to-Stablecoin Payment Stack to Base The Defiant",
+      "author": "",
+      "query": "USDC stablecoin",
+      "engagement": 0,
+      "entities": [
+        "Stablecoin"
+      ],
+      "sentiment": "neutral",
+      "score": 26.42
+    },
+    {
+      "title": "Convert 1 USDT (Tether USDT) to USD (United States Dollar) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxN3Z2dm05dm9oTTRXOXZlUEpNOF9YeVRXV0lxT0ZQUU5TUjdFRjB6Nnl6Y01USl90Wm84Zy1PZkFMOVprUk5ueldadEEyYmVwbWNFbVN0Q2Y?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-02T19:01:48+00:00",
+      "snippet": "Convert 1 USDT (Tether USDT) to USD (United States Dollar) Bybit",
+      "author": "",
+      "query": "Tether USDT",
+      "engagement": 0,
+      "entities": [
+        "Tether",
+        "USDT"
+      ],
+      "sentiment": "neutral",
+      "score": 26.4
+    },
+    {
+      "title": "OKX Launches Money App Targeting Emerging Market Stablecoin Users - CoinMarketCap",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc3F3aUxOTXJmazc3V2x1YkZQWm5NSW9UelVqcDBSXzBkaFJHQzk5X0x3M1F5azJkOWRsTGJwYlk5QUpGWm8zbTdlRUNyQm5XSEozT2Rsc2RnSW5MUVRYLXBMR1lpM0RqbFVsZ0E1Vmk3eWRZeWtoTEVTNk5YX3EwRENFTkVaemV1SU5GMjlJeHdxRWNwVjAzemRFRWx0ZTE0eEVBSXVMMlJkWjQ?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T03:44:17+00:00",
+      "snippet": "OKX Launches Money App Targeting Emerging Market Stablecoin Users CoinMarketCap",
+      "author": "",
+      "query": "USDT stablecoin",
+      "engagement": 0,
+      "entities": [
+        "Stablecoin"
+      ],
+      "sentiment": "positive",
+      "score": 26.22
+    },
+    {
+      "title": "Rain Buys European E-Money Firm Dipocket to Issue Euro and Pound Cards",
+      "url": "https://thedefiant.io/news/tradfi-and-fintech/rain-acquires-dipocket-euro-pound-cards-europe",
+      "source": "The Defiant",
+      "platform": "RSS Feed",
+      "published": "2026-12-03T12:00:00+00:00",
+      "snippet": "The stablecoin payments company says the deal lets its partners issue locally denominated cards across the European Economic Area and the UK through one integration.",
+      "author": "The Defiant",
+      "query": "",
+      "engagement": 0,
+      "entities": [
+        "Stablecoin"
+      ],
+      "sentiment": "risk",
+      "score": 26.2
+    },
+    {
+      "title": "Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base",
+      "url": "https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base",
+      "source": "Decrypt",
+      "platform": "RSS Feed",
+      "published": "2026-12-03T14:01:03+00:00",
+      "snippet": "Businesses paying sellers abroad can now send USDC on Base or deliver local currency to bank accounts through a single integration, as Polygon extends its payments platform to the Coinbase-incubated network.",
+      "author": "Decrypt Staff",
+      "query": "",
+      "engagement": 0,
+      "entities": [
+        "USDC"
+      ],
+      "sentiment": "positive",
+      "score": 26.12
+    },
+    {
+      "title": "Circle, Coinbase and Strategy Fall Before the US Open",
+      "url": "https://thedefiant.io/converge/markets/circle-coinbase-and-strategy-fall-before-the-us-open",
+      "source": "The Defiant",
+      "platform": "RSS Feed",
+      "published": "2026-12-03T11:03:13+00:00",
+      "snippet": "Strategy fell nearly 16% before the US open. A federal warning urged faster security upgrades but did not report a break of Bitcoin’s transaction safeguards.",
+      "author": "The Defiant",
+      "query": "",
+      "engagement": 0,
+      "entities": [
+        "Circle"
+      ],
+      "sentiment": "risk",
+      "score": 25.77
+    },
+    {
+      "title": "Convert 1 USDT (Tether USDT) to TRY (Turkish Lira) - Bybit",
+      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Ucm9obVc4ZGdmX0dnOHBIa21VQjJGNi1vRFJMdWNteHhEVThkRnV4QzgyNkYyMldtVUt4VFIyRkxUS25zU25haW1QYzNqLWJQNE9sc3Nsb2s?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-02T17:54:58+00:00",
+      "snippet": "Convert 1 USDT (Tether USDT) to TRY (Turkish Lira) Bybit",
+      "author": "",
+      "query": "Tether USDT",
+      "engagement": 0,
+      "entities": [
+        "Tether",
+        "USDT"
+      ],
+      "sentiment": "neutral",
+      "score": 25.71
+    },
+    {
+      "title": "Coinbase Asks Fed to Allow USDC Rewards; Banks Push Back, Calling It a GENIUS Act Workaround - BigGo Finance",
+      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4xM3J5UU5RZDJ0dDBNaS1JYnhoU01qODE3SEhSVk5RZ2NwUDI5QUJBaUFPZzQ5M2VXS2NOZmFyQ0U4eXpxaFo4bHFFUTBtMDAzZVhheFVIRmZwVkwyZXMxamlDdVJ0bUUzOUdYM2VTSmhFRENRc0E?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-02T21:36:00+00:00",
+      "snippet": "Coinbase Asks Fed to Allow USDC Rewards; Banks Push Back, Calling It a GENIUS Act Workaround BigGo Finance",
+      "author": "",
+      "query": "USDC stablecoin",
+      "engagement": 0,
+      "entities": [
+        "USDC"
+      ],
+      "sentiment": "risk",
+      "score": 25.51
+    },
+    {
+      "title": "Jamaica Eyes JAM-DEX Rule for Stablecoin Cash-Outs and Spending - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaHJwYWVGcldmcTlRMktqalB6dFF1ejQxUGlxNzFaUzhZc2ZCMWNfWDRtMUZBOGJncXhiaG45ZlZJZWNRdU9mMXY4d2xsQ2FjemdkOFp4cE11bTVCdWlNMlgxX3pBalNkM1cyUzhaT0p4YlRLM2JWNEt1amFnbUZZTEVzUEJLaWwtb3pBeHFBZTV5NjZyMzBXTlZ3SVpmbEM5QTZweWhNWE4?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-03T05:13:30+00:00",
+      "snippet": "Jamaica Eyes JAM-DEX Rule for Stablecoin Cash-Outs and Spending The Defiant",
+      "author": "",
+      "query": "stablecoin regulation",
+      "engagement": 0,
+      "entities": [
+        "Stablecoin"
+      ],
+      "sentiment": "neutral",
+      "score": 25.28
+    },
+    {
+      "title": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA - Cryptonews.net",
+      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkcFpLRWYwdy1qNm40WHZsSFRKZDZzV0tDcWk1aWhBUFNodTJCMXFOdTZyclpkcWYtY25iM1ZQdFRzbnFuMmtuazB4NGRxQ012SFM4dktR?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-02T17:53:03+00:00",
+      "snippet": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA Cryptonews.net",
+      "author": "",
+      "query": "USDT stablecoin",
+      "engagement": 0,
+      "entities": [
+        "Stablecoin"
+      ],
+      "sentiment": "risk",
+      "score": 25.06
     },
     {
       "title": "Luno and Circle sign MoU to explore stablecoin finance in South Africa, Nigeria and Kenya - Yahoo Finance",
@@ -225,39 +1466,7 @@
         "Stablecoin"
       ],
       "sentiment": "neutral",
-      "score": 41.57
-    },
-    {
-      "title": "OCC Comptroller Jonathan Gould Outlines 2027 Priorities for Stablecoins and Bank Regulation - FF News",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR1pveG94cUFpQ0tkbGVMMEpJNTdMMDJVSG93WWxvVDhXbjBLZDNiRlFrc2ZUQ2prWjJBWElKLWVpQ0psTGpRYlZCSmxxczA4WWN6d1JhN3JIbVlaOVJaUE9QWWdQUkR6allLeHl0MDhEQWRQVkhNN2NjN0oycjJEb05DNTFRLW50?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T18:49:43+00:00",
-      "snippet": "OCC Comptroller Jonathan Gould Outlines 2027 Priorities for Stablecoins and Bank Regulation FF News",
-      "author": "",
-      "query": "stablecoin regulation",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "risk",
-      "score": 41.08
-    },
-    {
-      "title": "USDC made up 95.03% of observable MiCA e-money token value in the EU as of Sept. 30, 2026, the EBA reported. - Pluang",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE56MDM4bmVqQ1oyUTRETk9iYkFHSHAydU1wU09OOU5jcnhYbDRndmlta0NHUlVvU3BWWHp6bWxsTjhlclJNTEVCbkc3V0J4Nk1weTZpYV9CNHZVYU5qeHpGN0tCeFNhMTZCQVNIR0R5NVNwbDlFTlEtcG5ldExBZw?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T18:35:27+00:00",
-      "snippet": "USDC made up 95.03% of observable MiCA e-money token value in the EU as of Sept. 30, 2026, the EBA reported. Pluang",
-      "author": "",
-      "query": "USDC stablecoin",
-      "engagement": 0,
-      "entities": [
-        "USDC"
-      ],
-      "sentiment": "risk",
-      "score": 40.94
+      "score": 24.26
     },
     {
       "title": "Luno and Circle sign MOU on USDC in Africa - The Paypers",
@@ -274,131 +1483,95 @@
         "USDC"
       ],
       "sentiment": "neutral",
-      "score": 40.61
+      "score": 23.3
     },
     {
-      "title": "Tether USDt price: Tether backs Debifi funding round for Bitcoin lending infrastructure - ad-hoc-news.de",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOd216enprdE0zZVc3aTI1QXJFUkdHNWhWR1RQNjRCdTNJZF9XbF9MQ2J0dWxLRXZEbDVsVlRlVXJVcGRVVjc1OWF2SU5NYUE0RkZsNzhDeXlZaUR0WmpDRng2a2I5RHQtWjRGOTF4MU5XUFFvZU5PUEVuUDJVRVdvVy1CN214SFdXSFp2VkttUXl2WjVzUG1QMXJlWXZvWjJlNVE1MFB5aDVYalhQUVBlaGMzRnlZbTVQQTJIY21tWE5VNS1NTWl2MEs1R0xNWDJfRU5NWFhCdXhjc1hrQW9raHpn?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T12:02:21+00:00",
-      "snippet": "Tether USDt price: Tether backs Debifi funding round for Bitcoin lending infrastructure ad-hoc-news.de",
-      "author": "",
-      "query": "Tether USDT",
+      "title": "Next Technology Sells About 22% of Its Bitcoin Reserve",
+      "url": "https://thedefiant.io/converge/tradfi-and-fintech/next-technology-sells-about-22-of-its-bitcoin-reserve",
+      "source": "The Defiant",
+      "platform": "RSS Feed",
+      "published": "2026-12-03T06:59:19+00:00",
+      "snippet": "The Nasdaq-listed company took in about 76.58 million USDT after fees and says it plans to use the proceeds for AI development and other corporate purposes.",
+      "author": "The Defiant",
+      "query": "",
       "engagement": 0,
       "entities": [
-        "Tether",
         "USDT"
-      ],
-      "sentiment": "neutral",
-      "score": 39.34
-    },
-    {
-      "title": "TRON holds about $92 billion in USDT, ahead of Ethereum as Tether’s largest blockchain host. - Pluang",
-      "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jYjhWSG9TRUpmWllBUmVzVGl5bVA3SDEzQkVXRVY4OHFnVElOa2tJcVpfcmdGUHZ0RTlwTlRQRGZVYVRILVJXRmtxSnFvR1BXblZqeHJ1bVFqd0V3ODBuRkFpV2swbXRpT3FVblNzQ19Pb0U?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T11:39:10+00:00",
-      "snippet": "TRON holds about $92 billion in USDT, ahead of Ethereum as Tether’s largest blockchain host. Pluang",
-      "author": "",
-      "query": "Tether USDT",
-      "engagement": 0,
-      "entities": [
-        "Tether",
-        "USDT"
-      ],
-      "sentiment": "neutral",
-      "score": 39.1
-    },
-    {
-      "title": "OCC Plans Review of USD1 Issuer After Stablecoin Briefly Depegs - www.tokenpost.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hWGRvdm9xRlR3RkxoV3RtYWZqS3BZUXFUcDhHeVZkcHM5QW81d01QeWJvaWxweEh0b0FsenRTeTlNNXMxWUtUNV9QQl9GQlpTT18yLUhETWZ3bmc?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T07:18:21+00:00",
-      "snippet": "OCC Plans Review of USD1 Issuer After Stablecoin Briefly Depegs www.tokenpost.com",
-      "author": "",
-      "query": "stablecoin regulation",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
       ],
       "sentiment": "risk",
-      "score": 38.88
+      "score": 22.59
     },
     {
-      "title": "TRON’s USDT supply climbs to about $92 billion as network leans into stablecoins - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5wQXN0Z2FVdGZfUTVRUm45MHBiSEZTSDhkWEhMUlJLTnk4MTZjUmZQYkRabHQ2eFROMzJreXVxclQ0OV9OZkVMS1RMMlp2aG8teFlPdmthLTRkd2swWVlNMmJrY1IxUQ?oc=5",
+      "title": "Coinbase Moves $268M in USDC Between Institutional Accounts - Coinfomania",
+      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbmdpUkhvSkVWSzBKTUs0WU54MHdZdjNZOEEySm9jNHlZaWNaTFZUZmo1QVJTanpabG5QcWlVOWpFeWtaNEJCa0lqSDVZMzlkblNOM0R4a0lZaWNZU0N1bzRHUE5Pc20yREs4eHV0YTlteGNDRnBjdllJQ0NoVWc5SGd0eGg5azdXTjVz?oc=5",
       "source": "Google News",
       "platform": "News RSS",
-      "published": "2026-12-02T11:09:17+00:00",
-      "snippet": "TRON’s USDT supply climbs to about $92 billion as network leans into stablecoins Crypto Briefing",
+      "published": "2026-12-03T00:28:21+00:00",
+      "snippet": "Coinbase Moves $268M in USDC Between Institutional Accounts Coinfomania",
       "author": "",
-      "query": "Tether USDT",
+      "query": "Robinhood crypto USDC",
       "engagement": 0,
       "entities": [
-        "USDT",
-        "Stablecoin"
+        "USDC"
       ],
       "sentiment": "neutral",
-      "score": 38.79
+      "score": 22.3
     },
     {
-      "title": "Aptos Stablecoin Supply Tops $1 Billion After More Than 60% Growth in 30 Days - www.tokenpost.com",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oc0hqZjN2aF9Vc2hOaHJCemxESDBMaVZSWmh1VFhJcElwUmM0SnNiQWp0WklJWjZCTmFBQWJaeERGbTA1YzlGbkI1NzNFOE9ET2x1REVpNkJ5dw?oc=5",
+      "title": "Cash App Brings USDC Payments to 25% of Its 60M Users - CoinMarketCap",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5qQnZRbUlVX2NodHFFT2tuRlhNNTZ3QkpjaW4wdjg5NTFNcDg0cnAweG54Y2ZFclBxV0RjNEpFUnZhS2hyMWoycGxUdHdLcW43VE9JeWhRem56VS1SZ09JdElVeTBhYUVfNXQzUXZnbVE5RjIzWjRrSVh0WGw3UQ?oc=5",
       "source": "Google News",
       "platform": "News RSS",
-      "published": "2026-12-02T20:07:19+00:00",
-      "snippet": "Aptos Stablecoin Supply Tops $1 Billion After More Than 60% Growth in 30 Days www.tokenpost.com",
-      "author": "",
-      "query": "Tether USDT",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "positive",
-      "score": 38.77
-    },
-    {
-      "title": "Binance withdraws all bitcoin from emergency fund and replaces it with $500m in USDC stablecoins - TechCentral.ie",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNdlFnczg3YmNyaEdDX3dGOFhpeHNtTVNhOF9IX0ZjLVQtWHpGYUZJa1NWQ2J1Q2prQVR3b3FSV3ZxQkJVWlZieEx5M2Z1S3BIT1ZTbEZrd20xb0ozcFJJWldCMF9KVVNQN1dhY1NLTXVXb1B4VzItOG5zdVlYTTE1TzlNcWNNTUZRYUY4VlN5ZE5NRndKVm5ZbFB2SGdrS2s3VDNlYzdfRURzQjNrc0UtdVFxbkwyMktJdDZWd21kSi0?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T10:39:00+00:00",
-      "snippet": "Binance withdraws all bitcoin from emergency fund and replaces it with $500m in USDC stablecoins TechCentral.ie",
+      "published": "2026-12-02T23:50:56+00:00",
+      "snippet": "Cash App Brings USDC Payments to 25% of Its 60M Users CoinMarketCap",
       "author": "",
       "query": "USDC stablecoin",
       "engagement": 0,
       "entities": [
-        "USDC",
-        "Stablecoin"
+        "USDC"
       ],
       "sentiment": "neutral",
-      "score": 38.47
+      "score": 21.92
     },
     {
-      "title": "What US Stablecoin Rules Require of Issuers From 2027 - Altcoin Buzz",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYnlPbnYtSWdidVNQRFF2VmRyQnB0aUNLQzUwN3ZSMkJhUjYyTV95OXhtcGlmNVV5ZDhZazNYNFhib2d4UDA4dGVpTGp6cHk5SWtDRWpWVkVWN1hGeHc4eHhaOGVTbFhldmFzTUxkYW45SGY2ajBLamNFYjZtNkNOOVVqbVhKT3c?oc=5",
+      "title": "Circle expands Africa push with Nairobi stock exchange deal - TechCabal",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TNlhoaUtna2tHV2wwX1AwUTltWUZNeFNWVjBSb2N5bm5YZGxXR05iOGV0cklJaE54cUtvd2VjN0hoSjh1aXZGdUhEM0NyNFEtMkxEdHpGcVZiUHIteGstZVR3cDZyT0k3?oc=5",
       "source": "Google News",
       "platform": "News RSS",
-      "published": "2026-12-02T13:19:13+00:00",
-      "snippet": "What US Stablecoin Rules Require of Issuers From 2027 Altcoin Buzz",
+      "published": "2026-12-02T20:39:15+00:00",
+      "snippet": "Circle expands Africa push with Nairobi stock exchange deal TechCabal",
+      "author": "",
+      "query": "Circle stablecoin",
+      "engagement": 0,
+      "entities": [
+        "Circle"
+      ],
+      "sentiment": "positive",
+      "score": 21.79
+    },
+    {
+      "title": "Tether builds USDT0 into USD₮ on Zero: what “free” transfers leave out - 99Bitcoins",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5EcXpHVU9LYVBrN1hwVmZZNy1oOTJqWGdsTUgxQTFScV9IYno1N3lKNll3V3BpdHpCZkQzOHNiWE9qUTBLdVBhRlAtQkdrNE9YSGtLM2dEVnQyTnBIMFdhS0prczBXRGE1eThvVkdrb25SWENMQ1VB?oc=5",
+      "source": "Google News",
+      "platform": "News RSS",
+      "published": "2026-12-02T22:15:08+00:00",
+      "snippet": "Tether builds USDT0 into USD₮ on Zero: what “free” transfers leave out 99Bitcoins",
       "author": "",
       "query": "Tether USDT",
       "engagement": 0,
       "entities": [
-        "Stablecoin"
+        "Tether"
       ],
-      "sentiment": "risk",
-      "score": 37.64
+      "sentiment": "neutral",
+      "score": 20.92
     },
     {
-      "title": "Kaspa Bridged USDT (kUSDT) Now Accepted for Payments Through KasperoPay Beta - Cryptonews.net",
-      "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9TSHVwbkdMUXIzekhkbUxjY3JHZm12WEtZMUk1cFMwaWx2cmlXeU1SbVdrRHlxZVM4dVp0YkwxcTJYcUxEcGxXWGl5UE1pbkwwRVdWVmJrZlVJQQ?oc=5",
+      "title": "USD1 Rebounded From 0.94 USDT on Binance and OKX - The Defiant",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSks0NDkzamRjSGRBSnFvQUFOOS1OZW84bmNlcnZkN3BmRW1tV3JINnQ0MXpqR283SnJKQ0tjYnlDaUdVaWJSUFdadDhjTXowWDZ2cklTbV9LazRvdkRwUXEwekluOEZHTXREbjYxOUtpSW1aVG15eFFGeHByQjhHMENLa2lWQ2FOYkE?oc=5",
       "source": "Google News",
       "platform": "News RSS",
-      "published": "2026-12-02T20:56:27+00:00",
-      "snippet": "Kaspa Bridged USDT (kUSDT) Now Accepted for Payments Through KasperoPay Beta Cryptonews.net",
+      "published": "2026-12-02T21:53:25+00:00",
+      "snippet": "USD1 Rebounded From 0.94 USDT on Binance and OKX The Defiant",
       "author": "",
       "query": "USDT stablecoin",
       "engagement": 0,
@@ -406,48 +1579,15 @@
         "USDT"
       ],
       "sentiment": "neutral",
-      "score": 37.4
+      "score": 20.69
     },
     {
-      "title": "Why Nigerian Crypto Users Keep a Stablecoin as Their Base Currency - Daily Trust",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPTmRjdXhYWFBibGowWklKSnY1eUhSOGZkQmJfQUxVYXllc19WQnZQZkZTRHd6V3NoTFowUnpCVEhldEo2SmRhU2UwR1JkSkRwU01nSE0yZVRMUHhFRGZZX0Q5US1HaGJhTTBvT3JRYjNEUjEzUjgtOGlvVkVqYmhqQzJjbVNLYUxyWmxlSXdDMW1OeWdU?oc=5",
+      "title": "Coinbase Asks Fed to Allow Stablecoin Rewards; Banks Object - bloomingbit",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE05Q01OYWRPMURUX3F0ekp0YXhiWGhpWFVYZUtvd3BEOEE3QnRhUDNsNjBWMUFFNk1hbzgzbkRUTEZFQzFrQVRqeHAtN2NJUW5QTmJScg?oc=5",
       "source": "Google News",
       "platform": "News RSS",
-      "published": "2026-12-02T20:48:45+00:00",
-      "snippet": "Why Nigerian Crypto Users Keep a Stablecoin as Their Base Currency Daily Trust",
-      "author": "",
-      "query": "Tether USDT",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "neutral",
-      "score": 37.32
-    },
-    {
-      "title": "Circle courts African banks as it pushes USDC beyond crypto - TechCabal",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5wbG8yNWRuMlV6VWR1T1cxeHBsQ0pSYkstUWdqYUY4dF9FVUVBcjJUWXFkeHo1emoxUTNYSFgycmJoVHVoczdzWVpmU1RWUTExSENwdm5LQkxhTmFxSVZhallHM25DS2hjLXJvNkxjV01tdldPTVBmbA?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T08:40:03+00:00",
-      "snippet": "Circle courts African banks as it pushes USDC beyond crypto TechCabal",
-      "author": "",
-      "query": "Circle USDC",
-      "engagement": 0,
-      "entities": [
-        "Circle",
-        "USDC"
-      ],
-      "sentiment": "neutral",
-      "score": 37.23
-    },
-    {
-      "title": "Coinbase seeks Fed clearance for stablecoin rewards ahead of U.S. interest ban - Traders Union",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNZHlLMDhpMEtCd2VFNmMxWVJ3MUl3OVFKbUNHOG1xVHBhVDdUWEF6WnRIYmNET2x2LWVLREtKd0tXbU9UVFRNcGNVc2VWNDZoUnFqT3VPX2FJeGJGWWFUS1QzeDVFZm43NFRwR1k5dm9fRnNOVk1PQ2oyaGFyVXJ6RDhzNlFYcDNEdU5HT0VrclhOZmdwTlQwRERjY2RlTnpVSURoTm95alM?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T20:29:41+00:00",
-      "snippet": "Coinbase seeks Fed clearance for stablecoin rewards ahead of U.S. interest ban Traders Union",
+      "published": "2026-12-02T21:11:33+00:00",
+      "snippet": "Coinbase Asks Fed to Allow Stablecoin Rewards; Banks Object bloomingbit",
       "author": "",
       "query": "USDC stablecoin",
       "engagement": 0,
@@ -455,23 +1595,23 @@
         "Stablecoin"
       ],
       "sentiment": "neutral",
-      "score": 37.13
+      "score": 20.25
     },
     {
-      "title": "Aptos stablecoin supply topped $1 billion after rising over 60% in 30 days, while APT showed little price movement. - Pluang",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOUEdyb2gwM2ZEb3h3al9nZ1gwTTZJaWtuaEMzYU11TktYX1lyNVB5c1B4Z1dOY1hLclB5TWF2Nm9ZUnlHeEpreEdLMzdTbjRFMTczWFVoUWZiN1IzUEpOYi1BbXhkal9oSmVreURQUjhaWW5TeHRzbGllbDRRV2FnVHlRbG5CSmpkS0g3Q055Q3lsR3N1RnVnMDhn?oc=5",
+      "title": "Nigeria's New Tax Laws: Impact on Startups and Stablecoin Payments | Legislation - SoloAzar International - www.soloazar.com",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3hnb2tWWDFuOE9JT2xnZTZtTU5wMmxYMVB3c2VXa3doQlBxczdYZml3bGgtb2x5WF9adTl0VTE1bUZqbTNGeHdUaU8xdWJKZUliQUJtaGJlcF9hMFhDb1pMeTVjSldFWTVLWVdkSlZ5dXZZdjJTOExqYlZuYjJBblgwV2tZZWVCODFDZzJIaklBN3ZHMFg3NkFFMlpUanY1akRRYVhfODMxTlFwWE9aMW91UQ?oc=5",
       "source": "Google News",
       "platform": "News RSS",
-      "published": "2026-12-02T20:26:51+00:00",
-      "snippet": "Aptos stablecoin supply topped $1 billion after rising over 60% in 30 days, while APT showed little price movement. Pluang",
+      "published": "2026-12-02T13:11:21+00:00",
+      "snippet": "Nigeria's New Tax Laws: Impact on Startups and Stablecoin Payments | Legislation - SoloAzar International www.soloazar.com",
       "author": "",
-      "query": "USDC stablecoin",
+      "query": "stablecoin regulation",
       "engagement": 0,
       "entities": [
         "Stablecoin"
       ],
-      "sentiment": "neutral",
-      "score": 37.1
+      "sentiment": "risk",
+      "score": 20.25
     },
     {
       "title": "Bank groups urge Fed to ease stablecoin capital rules - Crypto News",
@@ -487,7 +1627,7 @@
         "Stablecoin"
       ],
       "sentiment": "neutral",
-      "score": 36.78
+      "score": 19.47
     },
     {
       "title": "7 Best Apps to Create a USDT TRC20 Wallet in Africa - Tech In Africa",
@@ -503,23 +1643,7 @@
         "USDT"
       ],
       "sentiment": "neutral",
-      "score": 36.75
-    },
-    {
-      "title": "A wallet transferred 139.9 million USDT, worth about $139.83 million, to Bitfinex. - Pluang",
-      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE1EckdkTmNPT2V6R1E5dDg0Ym55MmlJUkY4TTVDMFEzbGJuOWoxd3BSdEt5VEFTaGdjbzI4Ni1nUmlTNk9MZU5TaWJOSGpUSDRPRXlScUdQcGZQbl9WNUFPd0NwNW5vSWY1R2hDMlhDaGhtYUQ2aVF6NzFfUUsxcm8?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T19:32:25+00:00",
-      "snippet": "A wallet transferred 139.9 million USDT, worth about $139.83 million, to Bitfinex. Pluang",
-      "author": "",
-      "query": "Tether USDT",
-      "engagement": 0,
-      "entities": [
-        "USDT"
-      ],
-      "sentiment": "neutral",
-      "score": 36.53
+      "score": 19.44
     },
     {
       "title": "Solana’s Seeker phone sales see half of payments via stablecoins - Crypto Briefing",
@@ -535,24 +1659,7 @@
         "Stablecoin"
       ],
       "sentiment": "neutral",
-      "score": 36.31
-    },
-    {
-      "title": "Luno and Circle explore institutional stablecoin use in Africa - Mariblock",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNdmluZVpmOTlaOVYweUhMdGxKSFZ6MklZNEdYb1RJY1cwQW9sQXFRaFNuVE9qbHhJSjE2Tzg3ZlBRdF9kTVk4Tm9WX3ZaR3hjcnBiUXktbko1ME9uOXhqU3o3Zjl5bWpOXy1sNnJuZ0QxY3l3Nzd3QWJBSzdmMXNlTXUtblg?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T07:04:13+00:00",
-      "snippet": "Luno and Circle explore institutional stablecoin use in Africa Mariblock",
-      "author": "",
-      "query": "Circle stablecoin",
-      "engagement": 0,
-      "entities": [
-        "Circle",
-        "Stablecoin"
-      ],
-      "sentiment": "neutral",
-      "score": 36.24
+      "score": 19.0
     },
     {
       "title": "EBA report finds nearly two-thirds of EU-licensed stablecoins show little or no activity - Crypto Briefing",
@@ -568,7 +1675,7 @@
         "Stablecoin"
       ],
       "sentiment": "positive",
-      "score": 36.22
+      "score": 18.92
     },
     {
       "title": "Nearly two-thirds of EU-licensed stablecoins show little or no market activity: EBA - CoinDesk",
@@ -584,88 +1691,23 @@
         "Stablecoin"
       ],
       "sentiment": "positive",
-      "score": 36.12
+      "score": 18.81
     },
     {
-      "title": "Tether USDt price: Ardoino values Tether portfolio above USD 20 billion - ad-hoc-news.de",
-      "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPTHZwS0ppVGJicjdVLW1CZElZaVEwQ2tRTldmdTh5Vy1JdjlsMlNOc0RRRkVSOHJqU1Y3d3pweEdJQWtRaEFpLXZQcU5SeG1yT0l1emZNR3MtU1F0cFE0WFk5UVB1MWhma2xGcjlCTXpkNFB3SWlpOWFWQng0bnFXNjBoaTliQ3Y2MnJRdm0wQ3owYVo0VU5RTkl5ZXFUYW1DT3B2QjFubkFSbmFOcGlnUkNtT0h3b0ZSME5KMTIteXdSc3hjYlFDQkxDUnY?oc=5",
+      "title": "Circle, Coinbase stocks in focus as Fed flags possible rule delay - TheStreet",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNOEtHYjcweHpxX0hWMUZ0NTBYOHBLSVpIcnhBVFVVX2hFV0NoMk9adTlJV0hlY0M0R3F5bWEtcXczb05pUU5rQmdxNmtzNVhYLWV2WFIxMS1YXzQwbmR5RFkyU0ZJRl9TVzUybW92Ui02SHo5c1k0d3hOVkxjVTJjMzdSM0toQ1BvWlp0U0J6czVrQ2I5Z3lFN18yaFBrcEJselhN?oc=5",
       "source": "Google News",
       "platform": "News RSS",
-      "published": "2026-12-02T06:13:56+00:00",
-      "snippet": "Tether USDt price: Ardoino values Tether portfolio above USD 20 billion ad-hoc-news.de",
+      "published": "2026-12-02T18:02:00+00:00",
+      "snippet": "Circle, Coinbase stocks in focus as Fed flags possible rule delay TheStreet",
       "author": "",
-      "query": "Tether USDT",
+      "query": "Circle stablecoin",
       "engagement": 0,
       "entities": [
-        "Tether",
-        "USDT"
+        "Circle"
       ],
       "sentiment": "neutral",
-      "score": 35.71
-    },
-    {
-      "title": "USDT TRC-20 vs BEP-20 After TRON's $984 Million Supply Drop: Which Network Fits Your Transfer - TechBullion",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbFZacDM4WEt3djlGT3htR2RaMkdycHY0Mkh6RHlvYm03eExQNzRENzVjTzZ2dG1oamNYbHp6TzhFdk0zVktZN2dHdllnVEhnRVZaZF95RnQzZkJkWDdEWmNqRFNiTmU5U0MtMkRfVHFoNldTTGxUZjhVRkZOY0VFRFNocG5RVGtTZUVCUU9SRVNxQmI5Vjh4VFJjWldEMURQUkZiX0xQaWJxNmRZd1lDbkJPcVJaUQ?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T17:08:47+00:00",
-      "snippet": "USDT TRC-20 vs BEP-20 After TRON's $984 Million Supply Drop: Which Network Fits Your Transfer TechBullion",
-      "author": "",
-      "query": "Tether USDT",
-      "engagement": 0,
-      "entities": [
-        "USDT"
-      ],
-      "sentiment": "neutral",
-      "score": 35.03
-    },
-    {
-      "title": "Why crypto companies are rushing to get national bank status",
-      "url": "https://www.coindesk.com/news-analysis/2026/12/01/why-crypto-companies-are-rushing-to-get-national-bank-status",
-      "source": "CoinDesk",
-      "platform": "RSS Feed",
-      "published": "2026-12-02T14:00:00+00:00",
-      "snippet": "Fifteen crypto firms are still vying for the nationwide status of U.S. bank charters just as stablecoin issuance, custody and regulation are being ironed out.",
-      "author": "Jesse Hamilton",
-      "query": "",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "risk",
-      "score": 35.02
-    },
-    {
-      "title": "USD1 Rebounded From 0.94 USDT on Binance and OKX - The Defiant",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOSks0NDkzamRjSGRBSnFvQUFOOS1OZW84bmNlcnZkN3BmRW1tV3JINnQ0MXpqR283SnJKQ0tjYnlDaUdVaWJSUFdadDhjTXowWDZ2cklTbV9LazRvdkRwUXEwekluOEZHTXREbjYxOUtpSW1aVG15eFFGeHByQjhHMENLa2lWQ2FOYkE?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T16:58:45+00:00",
-      "snippet": "USD1 Rebounded From 0.94 USDT on Binance and OKX The Defiant",
-      "author": "",
-      "query": "Tether USDT",
-      "engagement": 0,
-      "entities": [
-        "USDT"
-      ],
-      "sentiment": "neutral",
-      "score": 34.93
-    },
-    {
-      "title": "OCC cuts bank fees 25% for 2027, sets 35% discount on stablecoin reserve assets - Cryptonews",
-      "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBBQTZaYlZzQVJmRE9CTnJyTEVyTUk1a3pVYV9vZXh2Ty1zUTNIblpSQmxjZmdfb2tRX1pvbUxKX19QeDREUnktTVVxUFJmT0k0TEtsMGhIOEpLN0ozSkVQVTUwNVgwcUdSQVlXRDNLNVo?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T08:46:36+00:00",
-      "snippet": "OCC cuts bank fees 25% for 2027, sets 35% discount on stablecoin reserve assets Cryptonews",
-      "author": "",
-      "query": "stablecoin regulation",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "risk",
-      "score": 34.8
+      "score": 18.28
     },
     {
       "title": "M-DAQ Global adds USDC support for businesses - The Paypers",
@@ -681,40 +1723,7 @@
         "USDC"
       ],
       "sentiment": "neutral",
-      "score": 34.59
-    },
-    {
-      "title": "Ripple's RLUSD Ranks Third Among Fiat-Backed Stablecoins. Here's What XRP Holders Should Know - Memeburn",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQNFBpOWMyTWJXQjVTdkN1aFZzNkVBTEtuRzNmNGhWeDBHWmhBalpHbGFjaWtVam1tcC0zTW5DVE9xYmQ3ZFlENUM4M1JGWkZMeW5XNW05dEdvRnY3RDNjbzE0NzFVN3FMUnRCRlRkNlJINGh3TWQydDh6MGU1Uno2MHM5OA?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T16:24:14+00:00",
-      "snippet": "Ripple's RLUSD Ranks Third Among Fiat-Backed Stablecoins. Here's What XRP Holders Should Know Memeburn",
-      "author": "",
-      "query": "USDC stablecoin",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "neutral",
-      "score": 34.57
-    },
-    {
-      "title": "JCB Signs Circle Deal to Test USDC Payments in Japan - CoinMarketCap",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFAtOXA0OENhVjRLMnE5SWpiay1BcnpTRFVhcThscHVLRHhCcnlmc3NLQ19xVW9udFBUQmlvRXZ0dkV4Z1hJdUdzSndDVHlRVU5PV2ZsREk0WUtyMHlGZEJhRVlKeWgtaEFyNTgzVWV6VnQxcWQ5X2Ffa2dFVE0?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T04:11:42+00:00",
-      "snippet": "JCB Signs Circle Deal to Test USDC Payments in Japan CoinMarketCap",
-      "author": "",
-      "query": "Circle stablecoin",
-      "engagement": 0,
-      "entities": [
-        "Circle",
-        "USDC"
-      ],
-      "sentiment": "neutral",
-      "score": 34.44
+      "score": 17.28
     },
     {
       "title": "Moscow Exchange Records Just Over 50 Crypto Trades in Market Debut as USDT Tax Deters Buyers - FinanceFeeds",
@@ -730,39 +1739,7 @@
         "USDT"
       ],
       "sentiment": "neutral",
-      "score": 34.05
-    },
-    {
-      "title": "Moscow Exchange Opens Crypto Trading, but Why Did USDT Draw Zero Trades? - Blockonomi",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOSWl0NmZhV2J0bzVsdzFrWllLOENxdzVKMHVMb21PcGRxWFNzVTNWUG02bldCQnpPeXdOSm92ei1tdExtSWlTUVN5VGJDZmtWWGs0YW9neEpHb19qSlB6aDRjSHVpTFRaQjBySU9EVlZFSGhneC14aDhFc3B4emdHMEQwOUpBNDVPbU82amNQbDRuT1FVZUFXdE93?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T15:21:10+00:00",
-      "snippet": "Moscow Exchange Opens Crypto Trading, but Why Did USDT Draw Zero Trades? Blockonomi",
-      "author": "",
-      "query": "Tether USDT",
-      "engagement": 0,
-      "entities": [
-        "USDT"
-      ],
-      "sentiment": "neutral",
-      "score": 33.91
-    },
-    {
-      "title": "US OCC will examine World Liberty Financial's USD1 stablecoin following depegging and Dolomite concerns, Comptroller Gould says - The Block",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxObHlDM3ZrVW9obmtOd0VaZXFaTDZJUkVsWWJpcHdiMXJCUnVrU2l0NEVHSldNV01yVkh6cGszOG40WHRsXzNrVGVISlh3V3dfVHkzWmF6SWlmTXJtdHd4bXhhRTZsaFpXYTNhb05EekZVRFUzOXhUdEJhQ2dzMG92MTBKcG9EblMzd05VdVFZRHhGUUc2MXFyS0VLZ2JNYjRndkw4MHF4SjFnUjdrZXhaY2lWMA?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T07:05:00+00:00",
-      "snippet": "US OCC will examine World Liberty Financial's USD1 stablecoin following depegging and Dolomite concerns, Comptroller Gould says The Block",
-      "author": "",
-      "query": "stablecoin regulation",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "risk",
-      "score": 33.74
+      "score": 16.75
     },
     {
       "title": "Verona Brings AI Agent Payments to BNB Chain with Expansion of verUSD Stablecoin - Benzinga",
@@ -778,39 +1755,7 @@
         "Stablecoin"
       ],
       "sentiment": "neutral",
-      "score": 33.69
-    },
-    {
-      "title": "Crypto Long & Short: Stablecoin supply is flat, but payments are up 45%",
-      "url": "https://www.coindesk.com/coindesk-indices/2026/12/02/crypto-long-and-short-stablecoin-supply-is-flat-but-payments-are-up-45",
-      "source": "CoinDesk",
-      "platform": "RSS Feed",
-      "published": "2026-12-02T16:00:00+00:00",
-      "snippet": "Stablecoin supply barely moved in the first nine months of 2026, while onchain payments rose 45% to $482 billion. Raj Kamal of TransFi explains why that flow is so much harder to measure than supply, and sets out three questions allocators should ask before backing stablecoin payments growth.",
-      "author": "Raj Kamal",
-      "query": "",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "positive",
-      "score": 33.3
-    },
-    {
-      "title": "U.S. crypto firms seek national bank charters as stablecoin rules take shape - Traders Union",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb181cWtwOXJRb1I1bDAwS1hNTDRlZ2d3Wkp5RU5aVmhGY0dOdHNnZ0NLZWdYSFhWOTZQeDhlYUNRTVZ6RzJCTWktNzMyWnpwNmRwR05lV0RzREx6N2hvM3BwSkc5NFRQT0dRY0dCaWdSSVZWZmtmWjFnQXlKcmpNUE9CRnliLXhUMm9xblZDVWNUNVJYcC1hRkhGQQ?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T14:11:46+00:00",
-      "snippet": "U.S. crypto firms seek national bank charters as stablecoin rules take shape Traders Union",
-      "author": "",
-      "query": "stablecoin regulation",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "neutral",
-      "score": 33.19
+      "score": 16.39
     },
     {
       "title": "The future of stablecoins is more dollars. That is the problem. - Crypto News",
@@ -820,61 +1765,13 @@
       "published": "2026-12-02T14:06:18+00:00",
       "snippet": "The future of stablecoins is more dollars. That is the problem. Crypto News",
       "author": "",
-      "query": "Tether USDT",
+      "query": "USDT stablecoin",
       "engagement": 0,
       "entities": [
         "Stablecoin"
       ],
       "sentiment": "neutral",
-      "score": 33.13
-    },
-    {
-      "title": "Coinbase Asks Fed to Drop 100% Risk Weight on Stablecoins - Altcoin Buzz",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQcnkwQ1BzUnRXRVlLeVdNUFhEOUp5a3ZFTDF1bUNXanBHNk1vZk9WdVJoSjR0bXZucGd6RzNYRjVYRm51c3lCOEc3NWhReTV3VEF5RTlTZk1fVjVZRmRsQW9abVhIb1ZKWGtzVW5UbDBueXFFbnZndTN6QnUtUE5QU2l3alRIRzQ0c2NB?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T13:24:12+00:00",
-      "snippet": "Coinbase Asks Fed to Drop 100% Risk Weight on Stablecoins Altcoin Buzz",
-      "author": "",
-      "query": "stablecoin regulation",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "neutral",
-      "score": 32.69
-    },
-    {
-      "title": "Pendle brings its USDC ecosystem vaults directly into its app - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE80Y2ZwUUx5M2RMcHdiSWtMTUhodlBsLVpUemtHR01MVmgzZkpyUW1QRjU2OE9nYU9oaVVzYy1LTWduT0hXSDFFV2ZxOWtRZ3RpVUZPME9xdGVzQVZwRmU5T1hxRDBGYXhidXlJTzZkanVxTGRTSE9z?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T13:22:38+00:00",
-      "snippet": "Pendle brings its USDC ecosystem vaults directly into its app Crypto Briefing",
-      "author": "",
-      "query": "USDC stablecoin",
-      "engagement": 0,
-      "entities": [
-        "USDC"
-      ],
-      "sentiment": "neutral",
-      "score": 32.68
-    },
-    {
-      "title": "Stablecoins topped $305 billion globally in Sep... - Pluang",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNYTVHNk40ZUVrdHlOMkJ1LWpqM0hsR3BMVjNBd1NqMGJtbFh3eEZyMnN2QXRzYmFheE1vZEhKUFF0eXVRLXF6MkpiMTRzVS14OUlfZlNMcjAwQUk1SGVTSm81WDNFZVJKM0Flb2dpTnNxM2lrYzJHek1TLUc1RkdPYTlZY3Y1TG9CZENxX2J3dDRHSkllNjBEdy1FRmNjNUo4TC1LOC1R?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T13:17:43+00:00",
-      "snippet": "Stablecoins topped $305 billion globally in Sep... Pluang",
-      "author": "",
-      "query": "USDC stablecoin",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "neutral",
-      "score": 32.63
+      "score": 15.83
     },
     {
       "title": "Russia's Moscow Exchange sees muted crypto debut with 50 trades and zero USDT transactions - Crypto News",
@@ -890,608 +1787,7 @@
         "USDT"
       ],
       "sentiment": "neutral",
-      "score": 32.36
-    },
-    {
-      "title": "FDIC’s Travis Hill Flags Unanswered Questions in GENIUS Act on Failed Stablecoin Banks",
-      "url": "https://unchainedcrypto.com/fdics-travis-hill-flags-unanswered-questions-in-genius-act-on-failed-stablecoin-banks/",
-      "source": "Unchained",
-      "platform": "RSS Feed",
-      "published": "2026-12-02T16:45:12+00:00",
-      "snippet": "Hill wrote that the Deposit Insurance Fund, which only insured banks pay into, must not be available to resolve a stablecoin issuer that is an uninsured national bank, and asked Congress for technical fixes. The post FDIC’s Travis Hill Flags Unanswered Questions in GENIUS Act on Failed Stablecoin Banks appeared first on Unchained .",
-      "author": "Unchained",
-      "query": "",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "risk",
-      "score": 32.25
-    },
-    {
-      "title": "Luno, Circle sign MoU to explore USDC stablecoin use in Kenya, Nigeria and SA - TechTrendsKE",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNa3g5TS1zdGZTNVQ3dDBWRk9YVTJEaUkzX2g5MlVrQXBzQ25lWEhhSURTVmdPcm44ZGFGTkJhc2JINHdNVFlPVTFGY2RncWJoaTJUOHVvM1hrOXRYNEN4OUhidTFUSlpMZWFCbnNfR3RIelBTNzMyVWlfWDBoRmJaODZWQQ?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-01T12:26:36+00:00",
-      "snippet": "Luno, Circle sign MoU to explore USDC stablecoin use in Kenya, Nigeria and SA TechTrendsKE",
-      "author": "",
-      "query": "Circle USDC",
-      "engagement": 0,
-      "entities": [
-        "Circle",
-        "USDC",
-        "Stablecoin"
-      ],
-      "sentiment": "neutral",
-      "score": 32.09
-    },
-    {
-      "title": "Russia Plans USDT Tax Revision After 22% December VAT Notice - TOKENPOST",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBjTnA2X0JkdHJGNUhCMHdoOThpRmRXR0s0SlhjbktJdWNsVlZ4aXR0QjhPNGVUSnJfWENrRmJsczZyX1VHVWd0TWtYSXVpVFN1emNieDQ5MFB0T3c?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T12:24:33+00:00",
-      "snippet": "Russia Plans USDT Tax Revision After 22% December VAT Notice TOKENPOST",
-      "author": "",
-      "query": "Tether USDT",
-      "engagement": 0,
-      "entities": [
-        "USDT"
-      ],
-      "sentiment": "neutral",
-      "score": 32.07
-    },
-    {
-      "title": "Predict.fun to Refund 110,000 USDT After Stale Price Data Hits Crypto Up/Down Markets - The Crypto Times",
-      "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOekZ2bVNtZDNQN2Uxek1DclZZNjRxU19OMkZtSnd2cDhGWWhyM1U5eDhHdkdOU3Q3N1d0ZnJCU1pON2tCT1JTaGZPM3lBRi1kTkNOWDJhZXR4LXItT1dTdDJvVUI5dFNFSVlIb0g5eTJDTE1kaTZRZHFCeXRZVkxkcmR2OUFhdjRySUhKLTczRVJCMzJpMnJsMGV5QkdpWXc0ZWRyQ1ppNFhrTzBKRTFBT0dVWFlJSWlGWjZkTm5tMWU?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T12:18:09+00:00",
-      "snippet": "Predict.fun to Refund 110,000 USDT After Stale Price Data Hits Crypto Up/Down Markets The Crypto Times",
-      "author": "",
-      "query": "Tether USDT",
-      "engagement": 0,
-      "entities": [
-        "USDT"
-      ],
-      "sentiment": "neutral",
-      "score": 32.01
-    },
-    {
-      "title": "Fed Stablecoin Rules Remain Unfinished Ahead of January 2027 Deadline - Altcoin Buzz",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQVE5WYXIxYkpzbWNMWGp2cG5uZmVPbndIT0p1Nzd3NlpVVXlsbktMT0p0S2JIbUUwcGdYelFjaVB6N0x3Sk9JbVNVTzlwRzJfODFpLWF0YXM2elotdTBsbnJBS01WNVg4d3RMQm5GR2ZNUmpEeGUtcWhpU0xpbnZNTC0wNjlOWHNMTG04QXlkNXRWbUo3enp2c3hxdGM?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T11:41:14+00:00",
-      "snippet": "Fed Stablecoin Rules Remain Unfinished Ahead of January 2027 Deadline Altcoin Buzz",
-      "author": "",
-      "query": "stablecoin regulation",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "neutral",
-      "score": 31.62
-    },
-    {
-      "title": "US Banking Regulator Opposes Deposit Insurance Fund Coverage for Uninsured Stablecoin Bank Failures - Kriptofoni",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUTktSnV6U1dPTkVFWWc0NGZrOWg3eHZWaWpGb0JRYTkwMkszdzc4aEJuVVVTbHZfNE5GX0l2a005ZUszM3RlLUtUbG02aUhMdWhzZnBaZHJpSUlMTzR3SHRTTHB1TVlOaXk1T1RQWWJRRXN0UDVmY1hQUjZLTU82bA?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T11:39:00+00:00",
-      "snippet": "US Banking Regulator Opposes Deposit Insurance Fund Coverage for Uninsured Stablecoin Bank Failures Kriptofoni",
-      "author": "",
-      "query": "stablecoin regulation",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "neutral",
-      "score": 31.6
-    },
-    {
-      "title": "Tether Brings USDT to LayerZero's Zero Chain With Built-In Cross-Chain Transfers - CoinMarketCap",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbjZkdEhDbUtKVmludWVGYmNtcVBEcXNsTHprS3BDU29jY1VjbVJYWHE2TDB5a2xwMFhJTjBCYXdiOUhvbGV5N3dRdy1uZ2VTSmRxRFlDY2JGTXFTRHZnRGctRVNPc0NBNm1laGpERW03UWx0SVRYZks5SUpFYjgxMEtLOF9xNnM?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-01T23:30:02+00:00",
-      "snippet": "Tether Brings USDT to LayerZero's Zero Chain With Built-In Cross-Chain Transfers CoinMarketCap",
-      "author": "",
-      "query": "USDT stablecoin",
-      "engagement": 0,
-      "entities": [
-        "Tether",
-        "USDT"
-      ],
-      "sentiment": "neutral",
-      "score": 31.5
-    },
-    {
-      "title": "Japan Lawmakers Review U.S. Registration Plan for Yen Stablecoin - www.tokenpost.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9QR05MU21iaTJpTEdjaE9OS25aQ2hPVVh0djM4WWlqU1Q0U2xKWjlNcG5UcWQzZXV2eW9DaEFLSGxUX3BKTHU1NnpnNXVYcU54aHdndnp0Y3FIQjg?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T11:22:36+00:00",
-      "snippet": "Japan Lawmakers Review U.S. Registration Plan for Yen Stablecoin www.tokenpost.com",
-      "author": "",
-      "query": "stablecoin regulation",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "neutral",
-      "score": 31.43
-    },
-    {
-      "title": "What Is the USDT Premium in Turkey? How It Works and Why It Changes - The Crypto Times",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5SY0E0azZHRVkzZndfbDhaSXRKa2kwR1RqbDcyd2tNOW5Ddkd1dzZHSWJ4QnM1RjU3MkU0bmloOE94QXRQZWtzODU5RWhHR0h5NEp2NTV1WDB4c3p0QXhtOE56WTFFeXNsX3BYVld3?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T11:12:23+00:00",
-      "snippet": "What Is the USDT Premium in Turkey? How It Works and Why It Changes The Crypto Times",
-      "author": "",
-      "query": "Tether USDT",
-      "engagement": 0,
-      "entities": [
-        "USDT"
-      ],
-      "sentiment": "neutral",
-      "score": 31.32
-    },
-    {
-      "title": "Upbit lists MEME2 in KRW and USDT markets on December 2 - Cryptonews.net",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9ucGZKNW1YU0xTUDUxdGxhVWlIN2lveVplN2pRUVBOOGk5NkhhbFZYMWFzbWNQMkNkM1I2R09ZZFJxMTEzbG4tTkNrakl3Q0xqdDZxVEV3WQ?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T11:07:45+00:00",
-      "snippet": "Upbit lists MEME2 in KRW and USDT markets on December 2 Cryptonews.net",
-      "author": "",
-      "query": "Tether USDT",
-      "engagement": 0,
-      "entities": [
-        "USDT"
-      ],
-      "sentiment": "neutral",
-      "score": 31.27
-    },
-    {
-      "title": "Circle Mints 250 Million USDC on Solana - TradingView",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOZjhHNWxvbzdVRVprc1lvc1BwMDREQzhSb2pRSVItNkxrSnh3ZmFRc0UxcVpNUHVvUGlDRVhjWVZlcGFLNkc5czhPN3hzQkVYWllmOGk0TTEtdEQtZDV0aXY5TXZ5b3Y3R1hITzNaLXVpSlJkTDBPcndqWE40b3NLMW1IS1BEa3dmcUhNRktWa2FITEF4M3l5a21SbV9sb0pQb1h3Vg?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-01T23:03:14+00:00",
-      "snippet": "Circle Mints 250 Million USDC on Solana TradingView",
-      "author": "",
-      "query": "Circle USDC",
-      "engagement": 0,
-      "entities": [
-        "Circle",
-        "USDC"
-      ],
-      "sentiment": "neutral",
-      "score": 31.23
-    },
-    {
-      "title": "FDIC Chair Says Fund Should Not Cover Uninsured Stablecoin Bank Failures - www.tokenpost.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9EQ3RwNlg5dzUyVUJIVXRydUJKUXpYZVQtS1VXMEJIM0VUMzR2d3NxVGFCVmxLMmVHbG42VlRCVWY1VjZVbW9nU0p2TTJXcG4wQ0tMcFZsWHd3dFE?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T10:58:45+00:00",
-      "snippet": "FDIC Chair Says Fund Should Not Cover Uninsured Stablecoin Bank Failures www.tokenpost.com",
-      "author": "",
-      "query": "stablecoin regulation",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "neutral",
-      "score": 31.18
-    },
-    {
-      "title": "FDIC chair says insurance fund should not cover uninsured stablecoin-issuing bank failures - The Block",
-      "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOd3V1QzhaNzJWZjY5dE40VzBQQnBfUXU1UEpqdDFqQTV3ZnVoRlI0SldvZEhBRG9iaVRnSi1CT0NiUEotcWtNakZhc0hhYlR1MU9UdFJQR09hVVhoLVEyUGFTczlVaEstQmJ1U3ZPaGdfZ19kUjlpbGtfNTN5enlpUlFva2pfTG14QWxFYWI1dW1faWE0WmU0Smc5cjMwaGE3VDV4eXJ2OUczYkczTkV5Z2V2RmlrN25BaVk4dWVzNjFfV24ycXpQVDNQOWNid3RxMU9PbzY2Y1RRc0NJak5wTzV3?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T10:37:00+00:00",
-      "snippet": "FDIC chair says insurance fund should not cover uninsured stablecoin-issuing bank failures The Block",
-      "author": "",
-      "query": "stablecoin regulation",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "neutral",
-      "score": 30.95
-    },
-    {
-      "title": "Tether’s USDT trades at a 7% premium in Argentina amid peso volatility - Cryptonews.net",
-      "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1NMlgtaVBORWNPMjVPOE0wOXo4UlpNYk1SQ1V1QURhdXdLZGRMVW84c0gyaFQwQ0VZbHFBS0pqamFpS1ctLUJ0OEZ3WHNrZ3FuQ0FNMENYWQ?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-01T22:31:54+00:00",
-      "snippet": "Tether’s USDT trades at a 7% premium in Argentina amid peso volatility Cryptonews.net",
-      "author": "",
-      "query": "Tether USDT",
-      "engagement": 0,
-      "entities": [
-        "Tether",
-        "USDT"
-      ],
-      "sentiment": "neutral",
-      "score": 30.9
-    },
-    {
-      "title": "Tether Launches USDT on LayerZero's Zero Chain - KuCoin",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPaW9WNHFJQlhNNExaLW1QR0dGYkNuR09wYjZJVHJRdWY2c1lCNkJQVkVsOW84LUc3ZW1rUzlQWXI1QnBSN2hnQ0tYTGsweU9zYzRzcTJUbzJMekplLUhNS3prbkV1QndFLUp4LUE4eEVJRGRBSWYwZ3pvdlVyc0s3aVF2X2Vrc1k?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-01T19:18:05+00:00",
-      "snippet": "Tether Launches USDT on LayerZero's Zero Chain KuCoin",
-      "author": "",
-      "query": "Tether USDT",
-      "engagement": 0,
-      "entities": [
-        "Tether",
-        "USDT"
-      ],
-      "sentiment": "positive",
-      "score": 30.76
-    },
-    {
-      "title": "Coinbase Seeks Lower Bank Capital Weight for Treasury-Backed Stablecoins - www.tokenpost.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqNDUyQ0w3d2lwdnM1U0tiZHF0NjNFdUtXQnM4RG9sOHkzTkphOUIydGpYZVdCYlRQNWpvb0NyTUNaWFVhWjM1aEZZcm91QnFHdVBmX3I3ZHUtQ2c?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T09:54:28+00:00",
-      "snippet": "Coinbase Seeks Lower Bank Capital Weight for Treasury-Backed Stablecoins www.tokenpost.com",
-      "author": "",
-      "query": "stablecoin regulation",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "neutral",
-      "score": 30.51
-    },
-    {
-      "title": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date - Cryptonews.net",
-      "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE92S3d2ZXA2bFVSTS1xT3NGRzhTSUNUaTY2RWN6eVpQU2lZX1c5X1N5RlZSZFRidjJKUTY1RFZHQ19vQ2JnUk9lZGFxdUdRbE0zN0VXV1hn?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T01:48:20+00:00",
-      "snippet": "Fed’s Bowman warns stablecoin rules may miss GENIUS Act start date Cryptonews.net",
-      "author": "",
-      "query": "stablecoin regulation",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "risk",
-      "score": 30.45
-    },
-    {
-      "title": "Trump-linked USD1’s administrator moves $28 million out of Binance hacker’s wallet",
-      "url": "https://www.coindesk.com/markets/2026/12/02/trump-linked-usd1-s-administrator-moves-usd28-million-out-of-binance-hacker-s-wallet",
-      "source": "CoinDesk",
-      "platform": "RSS Feed",
-      "published": "2026-12-02T13:45:23+00:00",
-      "snippet": "The frozen stablecoins moved to a Binance-labeled address through controls that bypass the wallet holder’s key.",
-      "author": "Shaurya Malwa",
-      "query": "",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "neutral",
-      "score": 30.28
-    },
-    {
-      "title": "Jamaica Eyes JAM-DEX Rule for Stablecoin Cash-Outs and Spending",
-      "url": "https://thedefiant.io/converge/regulation/jamaica-eyes-jam-dex-rule-for-stablecoin-cash-outs-and-spending",
-      "source": "The Defiant",
-      "platform": "RSS Feed",
-      "published": "2026-12-02T20:13:10+00:00",
-      "snippet": "The central bank governor told Reuters that Jamaica is preparing legislation to curb the use of dollar-pegged tokens as a parallel currency.",
-      "author": "The Defiant",
-      "query": "",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "risk",
-      "score": 30.21
-    },
-    {
-      "title": "Fed Signals Possible Miss on Stablecoin Rules - Wisevoter",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPMnc4VDAzdzVTWG1RaU9NTDhGbnNxdUFZQ2NqdGxkNjNZcTBfS3JWS2hpVzlQdnBtbC1rVmpFeWFVQndpakZfM252VmNVT0VjVUUxTjBELWhFZlY5UWdiNEhZd0NvYjMzaVdOcUpITXRPVUlDTXd2ZS1iUTBSMVFTUUV0N21MNERpM0diSWt3?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T09:24:50+00:00",
-      "snippet": "Fed Signals Possible Miss on Stablecoin Rules Wisevoter",
-      "author": "",
-      "query": "stablecoin regulation",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "neutral",
-      "score": 30.2
-    },
-    {
-      "title": "OCC Chief ‘Would Plan to Look Into’ USD1 Dip: Terrett",
-      "url": "https://thedefiant.io/converge/regulation/occ-chief-would-plan-to-look-into-usd1-dip-terrett",
-      "source": "The Defiant",
-      "platform": "RSS Feed",
-      "published": "2026-12-02T20:10:18+00:00",
-      "snippet": "USD1 traded as low as 0.94 USDT on Binance before recovering to nearly one USDT. Its issuer, BitGo Bank & Trust, is a federally chartered trust bank.",
-      "author": "The Defiant",
-      "query": "",
-      "engagement": 0,
-      "entities": [
-        "USDT"
-      ],
-      "sentiment": "risk",
-      "score": 30.19
-    },
-    {
-      "title": "Trump-backed World Liberty faces OCC review over USD1 depeg",
-      "url": "https://cointelegraph.com/news/occ-trump-usd1-world-liberty-scrutiny?utm_source=rss_feed&utm_medium=rss&utm_campaign=rss_partner_inbound",
-      "source": "Cointelegraph",
-      "platform": "RSS Feed",
-      "published": "2026-12-02T10:32:23+00:00",
-      "snippet": "The OCC plans to review Trump family-backed World Liberty Financial’s USD1 depeg as the company seeks to take over stablecoin issuance from BitGo.",
-      "author": "Cointelegraph by Helen Partz",
-      "query": "",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "risk",
-      "score": 30.16
-    },
-    {
-      "title": "Italy’s Bancomat Plans Euro Stablecoin for Early 2027",
-      "url": "https://thedefiant.io/converge/tradfi-and-fintech/italy-s-bancomat-plans-euro-stablecoin-for-early-2027",
-      "source": "The Defiant",
-      "platform": "RSS Feed",
-      "published": "2026-12-02T20:01:34+00:00",
-      "snippet": "FlowPay would issue Bancomat Coin, with Arbitrum providing the blockchain infrastructure. Banks could offer the token in their own apps.",
-      "author": "The Defiant",
-      "query": "",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "risk",
-      "score": 30.12
-    },
-    {
-      "title": "Sherman Says USD1 Depeg Exposes Stablecoin Yield Workarounds - www.tokenpost.com",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XZldrWElScXBnMFhFUUJCVVAyYkpkTmtkZWFHWmVPSG15RTJld1dYODU2bWpQN3JIMVNaQ1hyb1BEQS1TTEtPNFhrQjN2bmp3SnYwVzE4Y0xjVUU?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T00:23:00+00:00",
-      "snippet": "Sherman Says USD1 Depeg Exposes Stablecoin Yield Workarounds www.tokenpost.com",
-      "author": "",
-      "query": "stablecoin regulation",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "risk",
-      "score": 29.56
-    },
-    {
-      "title": "Nigeria to exempt stablecoin payments from withholding tax - Mariblock",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMmF4c25LSkdVLTBjbHN2UGEwY3JLZTBJQy1QUDNNaEJfa1hnTjBfV2J5MlU0QTBjTktiYnN1b1NySEV2cTJ3dzlYV1gwb0NCendvaTZGTXVSTlEydmp3ZFBnOENLX3hwLTRERVpQTFJ5ck8wRThBc3BZbnpDbFFtVUZCNHNRbEFZN0FIeW1Fa1ZOdXpnZ2Nv?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T08:00:25+00:00",
-      "snippet": "Nigeria to exempt stablecoin payments from withholding tax Mariblock",
-      "author": "",
-      "query": "stablecoin regulation",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "neutral",
-      "score": 29.32
-    },
-    {
-      "title": "OCC to 'Look Into' World Liberty's USD1 Depeg, Comptroller Tells Congress",
-      "url": "https://decrypt.co/384406/occ-to-look-into-world-libertys-usd1-depeg-comptroller-tells-congress",
-      "source": "Decrypt",
-      "platform": "RSS Feed",
-      "published": "2026-12-02T10:53:15+00:00",
-      "snippet": "Jonathan Gould said the regulator would examine the Trump-linked stablecoin's slide to $0.94, as lawmakers also questioned its bank charter.",
-      "author": "Decrypt Agent",
-      "query": "",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "risk",
-      "score": 28.9
-    },
-    {
-      "title": "Sky Says USDS-USDC 1:1 Exchange Remains Intact as Loan Product Withdrawal Capacity Improves - bloomingbit",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5wNTVKanFaWTIwREsxLW5FTEo4dktNZXp2enRWR0hlTVhPTU1HcERlU0xrV0dxUHpqUVFQaXFQUlI1VlRrZnFXWGVfQWRZLTZKamlNWQ?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T07:17:13+00:00",
-      "snippet": "Sky Says USDS-USDC 1:1 Exchange Remains Intact as Loan Product Withdrawal Capacity Improves bloomingbit",
-      "author": "",
-      "query": "USDC stablecoin",
-      "engagement": 0,
-      "entities": [
-        "USDC"
-      ],
-      "sentiment": "neutral",
-      "score": 28.87
-    },
-    {
-      "title": "Jamaica Prepares Legislation on Dollar Stablecoin Conversion to JAM-DEX - TOKENPOST",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBENXd0RFNfOUdaQjZiUHNWZjNTX2hqMEtORlRjZTNCdkVxcHY3emVpVzZnNGN0MWtCTUY1Z2EzZnhNaUNFd3ZrRXd0eHRPNGJPcWROZk1wQ0w4TkE?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-01T23:10:07+00:00",
-      "snippet": "Jamaica Prepares Legislation on Dollar Stablecoin Conversion to JAM-DEX TOKENPOST",
-      "author": "",
-      "query": "stablecoin regulation",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "risk",
-      "score": 28.8
-    },
-    {
-      "title": "Fed’s Bowman Says Stablecoin Rules Unlikely to Be Finalized Before GENIUS Act Takes Effect - bloomingbit",
-      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5lY0w5VTdjMXlmT3dYbldOZHg4NGp1bk5ZbWt1YnF4MGRFc3BhMW9ZUjRlSEZTci10TEZrNnFDbW51Ukk3S1p4cU15Um8tUkdnQzlLVw?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-01T22:39:33+00:00",
-      "snippet": "Fed’s Bowman Says Stablecoin Rules Unlikely to Be Finalized Before GENIUS Act Takes Effect bloomingbit",
-      "author": "",
-      "query": "stablecoin regulation",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "risk",
-      "score": 28.48
-    },
-    {
-      "title": "x402's AI Payment Server Now Supports Yen-Denominated Stablecoin JPYC - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5wdkttd3FkSlFYT0VrQ0JNZkdFNzF2LU8wblNuaWxpdmdMQlRMSFlaTDcwQm52aWpWSjQ2TE4zZ0N6c0pyLXQxMVpOc2plRUNtbEh1aU9QbHQ4VUlWRHVFYVFwS2NfTGtkTVlBVHdxTURmRGxkVVE?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T06:36:00+00:00",
-      "snippet": "x402's AI Payment Server Now Supports Yen-Denominated Stablecoin JPYC BigGo Finance",
-      "author": "",
-      "query": "USDC stablecoin",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "neutral",
-      "score": 28.44
-    },
-    {
-      "title": "Fed May Miss GENIUS Act Deadline for Stablecoin Rules - TOKENPOST",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA5ZUxCakhLT1RURF9BM2Y5WmdFOFk3bzlSQWtHcFRHSi00TTZOUTdicEFIUGdjcHBHNkl5cl9PZ3NGQnRSMkhTaDFMczU5VGIycldMQUJxRkxYWnM?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-01T22:27:59+00:00",
-      "snippet": "Fed May Miss GENIUS Act Deadline for Stablecoin Rules TOKENPOST",
-      "author": "",
-      "query": "stablecoin regulation",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "risk",
-      "score": 28.36
-    },
-    {
-      "title": "AMC’s Adam Aron Tells SEC ‘Silence Is Not Consent’ on Stock Tokens, Renews Robinhood Attack",
-      "url": "https://unchainedcrypto.com/amcs-adam-aron-tells-sec-silence-is-not-consent-on-stock-tokens-renews-robinhood-attack/",
-      "source": "Unchained",
-      "platform": "RSS Feed",
-      "published": "2026-12-02T15:45:29+00:00",
-      "snippet": "In a formal comment letter, AMC's CEO asked the SEC to replace the 30-day objection window in its tokenized stock exemption with opt-in consent and to stop U.S. firms from routing token trading offshore. The post AMC’s Adam Aron Tells SEC ‘Silence Is Not Consent’ on Stock Tokens, Renews Robinhood Attack appeared first on Unchained .",
-      "author": "Unchained",
-      "query": "",
-      "engagement": 0,
-      "entities": [
-        "Robinhood"
-      ],
-      "sentiment": "risk",
-      "score": 28.2
-    },
-    {
-      "title": "Binance Confirms Recovery of $27.8 Million in USD1",
-      "url": "https://thedefiant.io/news/hacks/binance-confirms-recovery-of-27-8-million-in-usd1",
-      "source": "The Defiant",
-      "platform": "RSS Feed",
-      "published": "2026-12-02T14:56:28+00:00",
-      "snippet": "Binance credited issuer BitGo with the return of stablecoins frozen after the October hack. Ethereum records show an administrator moved the tokens out of the frozen wallet.",
-      "author": "The Defiant",
-      "query": "",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "risk",
-      "score": 27.83
-    },
-    {
-      "title": "Tether’s USAT stablecoin lands on HashKey Exchange in Hong Kong - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNM0k0V3FFRmpseTlZQ21Vc3UxLXpfdUJDLXlFc0lDTm5Nd3VXVE12WDBhNnB3MnpJeHhnWmJIY1lQS2gxRGNKTWo4SmdJdHhBT3RWejFJcWN5bkxhNEV4X2x6VDd5ZjY5WnA3U0c3VGJtcUQxbXprSy1MLWtNcHI0eA?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-01T17:30:15+00:00",
-      "snippet": "Tether’s USAT stablecoin lands on HashKey Exchange in Hong Kong Crypto Briefing",
-      "author": "",
-      "query": "Tether USDT",
-      "engagement": 0,
-      "entities": [
-        "Tether",
-        "Stablecoin"
-      ],
-      "sentiment": "neutral",
-      "score": 27.76
-    },
-    {
-      "title": "Upbit will add RITUAL, SXT, TRB and SUSHI to its KRW, BTC and USDT markets on Dec. 2. - Pluang",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdDYya08tR2NyemRfWnVmN0VPbkw3MVgzY29scU1WZkZfSW92NEVLM2hubnNoT282d25fVXpUeWFTNXd1d2ptSzZOaDJlSmxPWTgzUFlIMUYwSEp4S2o4VTR4aUtHc3RaY3RoN2MxMkVERElaSkRjMzdiZjk4U2lLRHMwXzQtdmJGckFadE5OcXBQUQ?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T05:04:53+00:00",
-      "snippet": "Upbit will add RITUAL, SXT, TRB and SUSHI to its KRW, BTC and USDT markets on Dec. 2. Pluang",
-      "author": "",
-      "query": "Tether USDT",
-      "engagement": 0,
-      "entities": [
-        "USDT"
-      ],
-      "sentiment": "neutral",
-      "score": 27.49
-    },
-    {
-      "title": "Convert 1 USDT (Tether USDT) to USD (United States Dollar) - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5aQkZLNzJkQTRObm9wQlVieDdjNjdOdE9CRzMweTV0YncwSVV0NWpXSzVBNG84NDZ6dl9wekJ0V19HTUhBZ0FSS1U5d2ZwOHhIQzFrUlBsQVY?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-01T16:55:57+00:00",
-      "snippet": "Convert 1 USDT (Tether USDT) to USD (United States Dollar) Bybit",
-      "author": "",
-      "query": "Tetrher USDT",
-      "engagement": 0,
-      "entities": [
-        "Tether",
-        "USDT"
-      ],
-      "sentiment": "neutral",
-      "score": 27.4
-    },
-    {
-      "title": "Tether Ranks Behind Paxos and Ripple in Institutional Stablecoin Index - Yahoo Finance",
-      "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxNSUptcjB4TlBUN1MtMHlOMThEeU9TdHc3NmFub1gxOXRtSDB0ZnNYbUp6TFp1SGFDTHR6R1VLekhTVjNRVERpSVFDR1NGNmMxT3hRSVF4bHlVU2xUcTNEeFNiZnQ0VDZCamtiWEZjeXNVeHk4ZU9LRW9SdE5xdTUxQWZWM3ZGTjRyWEZocFAtcXVCdmkxQWJORFRxUFR5dw?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-01T16:06:08+00:00",
-      "snippet": "Tether Ranks Behind Paxos and Ripple in Institutional Stablecoin Index Yahoo Finance",
-      "author": "",
-      "query": "USDC stablecoin",
-      "engagement": 0,
-      "entities": [
-        "Tether",
-        "Stablecoin"
-      ],
-      "sentiment": "neutral",
-      "score": 26.88
+      "score": 15.06
     },
     {
       "title": "Aave USDC Borrow Rate Jumps After 600 Million Exit",
@@ -1507,487 +1803,30 @@
         "USDC"
       ],
       "sentiment": "neutral",
-      "score": 26.66
-    },
-    {
-      "title": "Fidelity Keeps Its Hours as Nasdaq and NYSE Arca Add Overnight Trading",
-      "url": "https://thedefiant.io/converge/tradfi-and-fintech/fidelity-keeps-its-hours-as-nasdaq-and-nyse-arca-add-overnight-trading",
-      "source": "The Defiant",
-      "platform": "RSS Feed",
-      "published": "2026-12-02T20:02:45+00:00",
-      "snippet": "TradeStation says it will add overnight trading on Dec. 6. Robinhood and Webull already offer it off-exchange, a separate service from the new exchange sessions.",
-      "author": "The Defiant",
-      "query": "",
-      "engagement": 0,
-      "entities": [
-        "Robinhood"
-      ],
-      "sentiment": "neutral",
-      "score": 26.53
-    },
-    {
-      "title": "Luno and Circle Explore Stablecoin Use in Africa - Cryptonews.net",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1XWVA0YzdKTDYwQnF5aWhlY0tsWDdUQzB6UFNRTVJYbFk2TFFIdkF2SnRpYTBFRklWenFKa3o5SzRUNzJqWnpfRGVOc014cXR4UkNNZnhiblA?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-01T15:28:20+00:00",
-      "snippet": "Luno and Circle Explore Stablecoin Use in Africa Cryptonews.net",
-      "author": "",
-      "query": "Circle stablecoin",
-      "engagement": 0,
-      "entities": [
-        "Circle",
-        "Stablecoin"
-      ],
-      "sentiment": "neutral",
-      "score": 26.49
-    },
-    {
-      "title": "Convert 1 USDT (Tether USDT) to PLN (Poland Złoty) - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lbUVOb0hrQ0VpT1Z2TE1ab0oxblpIU1Z5TVBWWUdhWV90NFFFTjJfUkE0U0cycHZ1TjllNjhYTXp3VlVrS0FzSF9hZDNQUEpqWDlHT2tPLXU?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-01T15:24:39+00:00",
-      "snippet": "Convert 1 USDT (Tether USDT) to PLN (Poland Złoty) Bybit",
-      "author": "",
-      "query": "Tetrher USDT",
-      "engagement": 0,
-      "entities": [
-        "Tether",
-        "USDT"
-      ],
-      "sentiment": "neutral",
-      "score": 26.45
-    },
-    {
-      "title": "Russia launches legal crypto trading on an exchange, but USDT sees no trades on the first day - Meduza",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPd3hyYUFpNmZpdGU5N0ZRLUxrQjl4WnJWb1NlUmtpWi1JQmN5Um9fdEZiOHFyUFM4OGFSVjRvWVQ3NUdld3pkNWpLSUlxa1VJOERaSG5wVlZkM0tGX3h5RWk4QXZLUUNWOFRmNzBBckJadDZrODM0azNQNmpWd1M1aktwS3dVU2pESWFHM01waFdISW9HRzMzQXFLYUltaTlIVmQ3ZV9PQUtUZEtCMUp2a091amJOamF5NHlaeUxQeDVGSkt6dTVicdIBzgFBVV95cUxQNFNkZFl5bHc1d1NCb0paaEtSTHp3R082eDFrV05HNkVMaTlGelJ0OENlNGxnZklXUEoweVYwRE1aOEdxazZnc1Y0T0xRSXAyYVhleUl0YVBtYzhoazloektlZmg2RnFycVlHbmlUNTU5N2JMRWhSUkZnbGFhTGtaNDRhV0F3dy1ZMFJHSGY1NlQtWTAzMFZQYXVaTXZmR3ZZNXNUWE9VX0Y0UHVoSXAzOXBwcHd3MEllUW9nUFh0OWRUVGtMNkR6N3VlMUZYZw?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T00:03:00+00:00",
-      "snippet": "Russia launches legal crypto trading on an exchange, but USDT sees no trades on the first day Meduza",
-      "author": "",
-      "query": "USDT stablecoin",
-      "engagement": 0,
-      "entities": [
-        "USDT"
-      ],
-      "sentiment": "positive",
-      "score": 26.22
-    },
-    {
-      "title": "Circle stock tests key support as USDC supply contracts in crypto winter - Invezz",
-      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRzZiMlhpVEtWaU43Y2pUVE5DWWZOcVVRQkZwZmY3UVM4ZEVCUTM4QVZoVHFfbTZYMW53Ykg2eG82TWhLY28ydDUyemRraFJnTmQzZnBaNU54RzR2Z1dfdWRvSmRjRFM5RXFWRUJDYml2cVEtZ20wRm1HaVk0Z2ZudGExYk1QSDhwcGhvcFFpa0szMVR5NmJ3VXdfWW1ka1hSVUZEVjNSRVBWRGFp?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-01T15:00:03+00:00",
-      "snippet": "Circle stock tests key support as USDC supply contracts in crypto winter Invezz",
-      "author": "",
-      "query": "Robinhood crypto USDC",
-      "engagement": 0,
-      "entities": [
-        "Circle",
-        "USDC"
-      ],
-      "sentiment": "neutral",
-      "score": 26.19
-    },
-    {
-      "title": "Convert 1 USDT (Tether USDT) to EUR (EUR) - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1pQ1lmVkdMRzdZLWJjY1M1b3U0bjlNd1dyY1pUbFJyMjdGMmROa0pYanJFY3k0bWlIUkFueVVodzRPelNUSVZBdXVhcHdPTUUyWXRWQXg3Smk?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-01T14:57:31+00:00",
-      "snippet": "Convert 1 USDT (Tether USDT) to EUR (EUR) Bybit",
-      "author": "",
-      "query": "Tetrher USDT",
-      "engagement": 0,
-      "entities": [
-        "Tether",
-        "USDT"
-      ],
-      "sentiment": "neutral",
-      "score": 26.17
-    },
-    {
-      "title": "South Korea's National Assembly Hearing Pits Won-Backed Stablecoin Rules Against Exchange Ownership Caps - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4zWHZ3cWlVUVp6TGw3andWYlJ5RFNkNWFicElMTzRHUHhvRG9IazFTWml5cVJXR0EyMGswcDY2dkczWEJRS01CTEhfck8xUlQtRWtpdWlIaVdHMXVfUEN6MnV1dlpjVkQzLVV0RnR5NGNDQklRcVE?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T02:45:00+00:00",
-      "snippet": "South Korea's National Assembly Hearing Pits Won-Backed Stablecoin Rules Against Exchange Ownership Caps BigGo Finance",
-      "author": "",
-      "query": "stablecoin regulation",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "neutral",
-      "score": 26.04
-    },
-    {
-      "title": "The GENIUS Act Turns One, but the Stablecoin Gold Rush Is Just Beginning - CoinMarketCap",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOMEV0bjUzX3FyU2lZYmtXYURtZjd4ZnUxOXF0QW5LSHJiQ2thQWlxVm9OQzVYWVBRZ0xfdmtIMUo4TXA3U1BqRFZkTXVubWhHbGpSUDNYVmZ0QWNBamZ1NW1wUlFoclJLdTJkQkhiRlhkWnA5emswS1RPRjRoYkZYZThOVENpVXlaRmEzSXBR?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-01T18:35:48+00:00",
-      "snippet": "The GENIUS Act Turns One, but the Stablecoin Gold Rush Is Just Beginning CoinMarketCap",
-      "author": "",
-      "query": "Circle stablecoin",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "risk",
-      "score": 25.94
-    },
-    {
-      "title": "Sberbank launches crypto wallets for Bitcoin, Ethereum and USDT - grafa.com",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPb3VtRXZLeXQtTUk5UWpBeXl3WWt3aUliWWtQQ0djRDFRNE9aTTNQb09HU3RRRFgwWEhBOUlTWlhsU1k0S0F5YW5XUU81bDVkQmhWRU5WR2tIUnphbVh2RDNEcS1pb1dZZUtDbFk3MmRBM2ExRkpPekd3VjNaVi1TalNBMzVtYVRKYS1tT2Q3NzFuTWZNSVU0TDNtOA?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-01T23:27:02+00:00",
-      "snippet": "Sberbank launches crypto wallets for Bitcoin, Ethereum and USDT grafa.com",
-      "author": "",
-      "query": "Tether USDT",
-      "engagement": 0,
-      "entities": [
-        "USDT"
-      ],
-      "sentiment": "positive",
-      "score": 25.85
-    },
-    {
-      "title": "Tether Values Investment Portfolio at More Than $20 Billion - www.tokenpost.com",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE0yZTBEckppbFoyeEN1TFQ4RklYMHBhdFRiX3NoaGJka0dqMGJ1WS1yaWVxMjFuOTEyQTFrSHhjeDNfNmlra1RzVVBVNkx1STBtRmNxT3Q4d0o?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T02:25:00+00:00",
-      "snippet": "Tether Values Investment Portfolio at More Than $20 Billion www.tokenpost.com",
-      "author": "",
-      "query": "Tether USDT",
-      "engagement": 0,
-      "entities": [
-        "Tether"
-      ],
-      "sentiment": "neutral",
-      "score": 25.83
-    },
-    {
-      "title": "Paolo Ardoino on Tether's $20 billion-plus investment portfolio and what's next - The Block",
-      "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPTThVbU9xOWhjYWc2SkJwZDNaLThSeUFwQlhpcm96MG53Tk14MFZTZElTMFVGUzF5M01MRFBEdVBPajJxVzh6V0ZEQW15bXN4S2xHNXFfcmktNkVkbVlrWnhxbEI3ZFNqclVsN3VvRmcyRVpVZDVYUjZOTlhzQ3BPWDJ2TzBqOENIY3RrSENPdHhTUGNyOE1RYlUxS1kyMFo4cG9tcE5UbllKTkd5Q0FieDF4Q21FVTkzckdFWFlhZGtiRVFmSU5fMEFrdUI1UQ?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-02T02:19:00+00:00",
-      "snippet": "Paolo Ardoino on Tether's $20 billion-plus investment portfolio and what's next The Block",
-      "author": "",
-      "query": "Tether USDT",
-      "engagement": 0,
-      "entities": [
-        "Tether"
-      ],
-      "sentiment": "neutral",
-      "score": 25.76
-    },
-    {
-      "title": "AI agents are already customers of Circle's stablecoins - Observatorio Blockchain",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSzBOcG41TVJ2ODFMRmJ3cUdfSWZrWnBkbHAwUFNPXzdhb2dyTzhQXzFTaWdxUWV1NHNmY2wxLTNxRmZiOEJvZzZsS0ZwWHREWlB5SllqMXcwSUdsWlZ4Tm8zd0FVeml3SGJ3dFNKNktUT253eU1KbUd6WG84VWc5TURneHhOWkxOY1JQZEdSUjAyR2M?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-01T14:00:00+00:00",
-      "snippet": "AI agents are already customers of Circle's stablecoins Observatorio Blockchain",
-      "author": "",
-      "query": "Circle stablecoin",
-      "engagement": 0,
-      "entities": [
-        "Circle",
-        "Stablecoin"
-      ],
-      "sentiment": "neutral",
-      "score": 25.57
-    },
-    {
-      "title": "CTC Chain Halts USD1 Bridging After Unbacked Mint",
-      "url": "https://thedefiant.io/news/hacks/ctc-chain-halts-usd1-bridging-after-unbacked-mint",
-      "source": "The Defiant",
-      "platform": "RSS Feed",
-      "published": "2026-12-02T16:38:09+00:00",
-      "snippet": "Onchain records show 1 billion tokens were created on CTC Chain and roughly $33,000 in Tether reached Ethereum.",
-      "author": "The Defiant",
-      "query": "",
-      "engagement": 0,
-      "entities": [
-        "Tether"
-      ],
-      "sentiment": "neutral",
-      "score": 24.99
-    },
-    {
-      "title": "$27.8 Million in USD1 Leaves Binance Exploiter Address Hours After Abu Dhabi Hearing",
-      "url": "https://unchainedcrypto.com/27-8-million-in-usd1-leaves-binance-exploiter-address-hours-after-abu-dhabi-hearing/",
-      "source": "Unchained",
-      "platform": "RSS Feed",
-      "published": "2026-12-02T16:15:50+00:00",
-      "snippet": "A multisig at the top of the stablecoin's controls pulled the full balance from an address frozen after the Binance hack into one Etherscan tags as Binance's, while an Abu Dhabi case over the stolen funds plays out. The post $27.8 Million in USD1 Leaves Binance Exploiter Address Hours After Abu Dhabi Hearing appeared first on Unchained .",
-      "author": "Unchained",
-      "query": "",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "neutral",
-      "score": 24.83
-    },
-    {
-      "title": "Circle partners with Luno to expand USDC adoption across South Africa, Nigeria, Kenya - Crypto News",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1mVmVEVEVWQjg0UVJIN1gyTjBUMVpHU2NHNHN0SXBHQU41TXktZGN1c09ZM2FTQ0VhWW5sYzlYSjQ3QW03Wm1VSjRIeHdrbUlwXy1qSVdCOGlDdHgyeFJoa2p4OXVRVU1iZ0huSnVwNFl2QQ?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-01T09:10:00+00:00",
-      "snippet": "Circle partners with Luno to expand USDC adoption across South Africa, Nigeria, Kenya Crypto News",
-      "author": "",
-      "query": "Circle USDC",
-      "engagement": 0,
-      "entities": [
-        "Circle",
-        "USDC"
-      ],
-      "sentiment": "positive",
-      "score": 24.42
-    },
-    {
-      "title": "Tether USDt price: Moscow Exchange USDT trades face 22% VAT in December - ad-hoc-news.de",
-      "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPS21SOEpLbHBrMTBybUV3cl9qUHhWWWVDYW5vbzlEb2ZpcXRjYkdmbWw3UzZlc3N0RmFfYlR4SmZZdjJFZzM3dzdKdlFLcXg0dE1JSmR3WUFjOW95dXdJakJqMlRqWk5vZlRXQXo4WGVYYnhkYlFFYVpMbGplLWlYY0VWNWg4M3MwSC1CeGJmMFBBVmhhTjZ5NDZPNGJVMXNSTTRwaG5yX245dXVyTFN2NU5XOHFhaEdMUUNYX3V5NHBDcXZsanZobTZ0MA?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-01T12:03:54+00:00",
-      "snippet": "Tether USDt price: Moscow Exchange USDT trades face 22% VAT in December ad-hoc-news.de",
-      "author": "",
-      "query": "Tether USDT",
-      "engagement": 0,
-      "entities": [
-        "Tether",
-        "USDT"
-      ],
-      "sentiment": "neutral",
-      "score": 24.36
-    },
-    {
-      "title": "FDIC Chair Rejects Using Deposit Fund for Stablecoin Bank Failures - CryptoRank",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOFFHd2xZZ1BqVHFiUlRBWUx2OUFLR2JEQkhVNWFjZzZOYnZkNmdMRjVQaUNCSWdqRE1ERXlUc1BLRWlXYXh2MXdZRE15SC02cW1HLXJlVzRhM0lnNGxXdlV5UVZsejd6d29sUzh4bHRZVVF0dGd5SjY2QjgyU1FPcTk5QTFsbjhodE5abml6TV9lRXlWOF8xMVlJQjRSeFM1UDdWNUF5NA?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-01T23:24:45+00:00",
-      "snippet": "FDIC Chair Rejects Using Deposit Fund for Stablecoin Bank Failures CryptoRank",
-      "author": "",
-      "query": "stablecoin regulation",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "neutral",
-      "score": 23.95
-    },
-    {
-      "title": "Jamaica plans law requiring stablecoin conversion to JAM-DEX - Crypto Briefing",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE56TkpIQTU2bl9BR0JVQk1ROTB4UU1WUTFmMDgzSlJSdjV1a0lCaDVEbjl2WVFxeTloUUdGUWdaZm5QWWVsbDRHV1NxWHhaQ3VKelZra01JMmxmT3NJcmU4bGJXR0FCLXp0WlNkZnNOM3JQSHlWNVp5UA?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-01T23:05:39+00:00",
-      "snippet": "Jamaica plans law requiring stablecoin conversion to JAM-DEX Crypto Briefing",
-      "author": "",
-      "query": "stablecoin regulation",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "neutral",
-      "score": 23.75
-    },
-    {
-      "title": "Circle Shares Climb 7% After Luno Pact Opens USDC Push Into Nigeria, Kenya and South Africa - BigGo Finance",
-      "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE15OVg2U2M3eVpVM3daaWswT2lJZkNZdV81SnA0Sm9qRlEzcncyY2stV0g1eHIwaWFLaE05WnRNN1FpNzNaYk9faTFPY2dxeHAybjlyUlFlZVJoLV8wZG96bi1fS2JoSXFCQWxxRTNEeHNrTFNjSlE?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-01T10:56:00+00:00",
-      "snippet": "Circle Shares Climb 7% After Luno Pact Opens USDC Push Into Nigeria, Kenya and South Africa BigGo Finance",
-      "author": "",
-      "query": "Circle USDC",
-      "engagement": 0,
-      "entities": [
-        "Circle",
-        "USDC"
-      ],
-      "sentiment": "neutral",
-      "score": 23.65
-    },
-    {
-      "title": "Binance SAFU plan: 7,500 BTC out, 500M USDC in - NeoTeo",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOYWo4VURFT2taZWRuUklKU2pSU2FSNkdpbDBEQkpQVzBBRGQ3THVBeEYzbmx6RXpIU3A5OGRwSUg5WVNrRTBybzZJSU9seGx2UlFUcE9HUV82T3BJS0pXc3dwYmtQLUI4UFRybDB6ZTBqTFFMTDJ0eUlsajhDMFQ2N0RaY09UVXA0eDFOUnprdzRSVnBuZ29sVlR4eW5ldmFNU1U4RDR3?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-01T22:43:27+00:00",
-      "snippet": "Binance SAFU plan: 7,500 BTC out, 500M USDC in NeoTeo",
-      "author": "",
-      "query": "USDC stablecoin",
-      "engagement": 0,
-      "entities": [
-        "USDC"
-      ],
-      "sentiment": "neutral",
-      "score": 23.52
-    },
-    {
-      "title": "Convert 1 USDT (Tether USDT) to GEL (Georgian Lari) - Bybit",
-      "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5ydTBUS001LVNOY1lwWkh5XzdiT0xnN25NWHpzZ2h2eUJLRDg3N2FnVXhqMFBaa05FNW1Fc1l5ZGxGU1pYaFd2c000Ym5RM0hlMzNCNDJndno?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-01T10:33:50+00:00",
-      "snippet": "Convert 1 USDT (Tether USDT) to GEL (Georgian Lari) Bybit",
-      "author": "",
-      "query": "Tetrher USDT",
-      "engagement": 0,
-      "entities": [
-        "Tether",
-        "USDT"
-      ],
-      "sentiment": "neutral",
-      "score": 23.42
-    },
-    {
-      "title": "Tether co-led a funding round for Debifi, which... - Pluang",
-      "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNVGg2QTI0MWZHZm82ZlNCbEZvSWNtZkdlSnEwcjFRNzVxbGpjLWNEQVQwWF9BSHBmY1J3b2V5S1czd25TSWxCOVlDd0pXYkJtVGg5WVdKbTVUdDlXUVZZRU9jaENMNjBDZjFXWGV5OTRvQjh1S1FNdnQwWDZvUEpkc01TSVBSdjFlV1U4aHFzLV9WUQ?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-01T22:06:59+00:00",
-      "snippet": "Tether co-led a funding round for Debifi, which... Pluang",
-      "author": "",
-      "query": "Tether USDT",
-      "engagement": 0,
-      "entities": [
-        "Tether"
-      ],
-      "sentiment": "neutral",
-      "score": 23.14
-    },
-    {
-      "title": "Predict.fun Pledges Payouts After Stale-Price Settlements",
-      "url": "https://thedefiant.io/news/defi/predict-fun-pledges-payouts-after-stale-price-settlements",
-      "source": "The Defiant",
-      "platform": "RSS Feed",
-      "published": "2026-12-02T12:13:57+00:00",
-      "snippet": "The platform says it will distribute about 110,000 USDT within 48 hours to users who took net losses in affected crypto up/down markets.",
-      "author": "The Defiant",
-      "query": "",
-      "engagement": 0,
-      "entities": [
-        "USDT"
-      ],
-      "sentiment": "neutral",
-      "score": 23.01
-    },
-    {
-      "title": "Trump’s Stablecoin Slow to Comply With the President’s Own Law - Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNTGtXbTNKNGZTenZKZF9URlU1QW1ZVkJEQ205bU01bkFtVm1OWEZaTjJpc1FickZRM2dtRGVzeDZCSWYyMVhyeDBMVTlXTUlycEhhWFVHQ3RKZDNGTDBCa1ZqUFJDUWRDSjZic0hVdjhyYUdWQ2NQeXI2RHNEa0FPUXlKMExjQnpCSm9tdlpxdkJ6aWc2anhtSjFOQllHWm4wYmI5Y3ZnYU5XS0t6LUNZTldUQQ?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-01T20:55:54+00:00",
-      "snippet": "Trump’s Stablecoin Slow to Comply With the President’s Own Law Bloomberg.com",
-      "author": "",
-      "query": "stablecoin regulation",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "neutral",
-      "score": 22.4
-    },
-    {
-      "title": "Sberbank Launches Crypto Wallet in App for Bitcoin, Ether and USDT: 7 outlets compared - NewsCord",
-      "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxPU1NfS045clllNkNLZUZKNXJpWHVpUGV4ZG1qU21LVjlYSzg3SE16NFBnX3lvS1FBZEM2Vm5PT19DbVRUc0RhS2QtdzBOLTNnNHZ0TVlORDcwUUJjdzVlcGVpSmN4TjdtOWZoSmdtYU1mYnhjSDJiSmV6TTY3emNHWHhoVFZsMndaeW4wRnZCODUxZUNYUndOQldRTUdUYVhzVnZheXVOSjAxbEpxMkNZNUx0M2NnUVlyMXlMQlgwQXQxeFhQY2NUUU4xVVpYWmJSaFVWLTRn?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-01T17:41:13+00:00",
-      "snippet": "Sberbank Launches Crypto Wallet in App for Bitcoin, Ether and USDT: 7 outlets compared NewsCord",
-      "author": "",
-      "query": "Tether USDT",
-      "engagement": 0,
-      "entities": [
-        "USDT"
-      ],
-      "sentiment": "positive",
-      "score": 22.25
-    },
-    {
-      "title": "Fed's Bowman: Stablecoin Rules May Not Align With GENIUS Act Start - MENAFN.com",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPOE9BczlkLW9BUERSV1pGc2pweWltZWF1UDJpMWJwb1pINTdRNnoxeUxwTVc5NGM1bWdGSTJPOURkRHdSbmtjTDV3YzlPdUdmNGxKMnE5ZW5JbFRCRjZxaG9LRFdPOGNUNUJ2TFl1Ti1Fa3E1N21sSGtkZi1wV2E1WmJrejM3cTdKTVlVNzB0V1NvUjFJM1p4OWNn?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-01T12:00:18+00:00",
-      "snippet": "Fed's Bowman: Stablecoin Rules May Not Align With GENIUS Act Start MENAFN.com",
-      "author": "",
-      "query": "stablecoin regulation",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "risk",
-      "score": 21.82
-    },
-    {
-      "title": "RITUAL Surges 778% Ahead of Scheduled Upbit Debut",
-      "url": "https://thedefiant.io/news/markets/ritual-surges-778-ahead-of-scheduled-upbit-debut",
-      "source": "The Defiant",
-      "platform": "RSS Feed",
-      "published": "2026-12-02T08:01:24+00:00",
-      "snippet": "The South Korean exchange pushed the scheduled start of won, bitcoin and USDT trading back an hour. Bitcoin slipped 0.18% during RITUAL’s rally.",
-      "author": "The Defiant",
-      "query": "",
-      "engagement": 0,
-      "entities": [
-        "USDT"
-      ],
-      "sentiment": "neutral",
-      "score": 21.12
-    },
-    {
-      "title": "ARACORE and Bloquo Partner to Bridge Brazil-Asia Trade via Pix-Linked Stablecoin Payments - FF News",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQNmIzY3dMQXZ3Z2JHalpmS1BrNU05SjBNaldQQi1udXhZbHM2MkVmWEUtQkdMODZDQnBQcHVRdDJxSzZyMWtwLUlXSlptUzBUdzFxeVFiNklackVGS3ZXRXE3Q1NYTk9ybzBZblQyVWcwM2ZrbFN2LUdJNUUzdUJCYUhxdHJfTDZMTnFNWFdUakpvM1VPLWtaNi1TekNpYlJxSmJZZWh5WTNiSkNlZTRrWUh2UQ?oc=5",
-      "source": "Google News",
-      "platform": "News RSS",
-      "published": "2026-12-01T18:49:37+00:00",
-      "snippet": "ARACORE and Bloquo Partner to Bridge Brazil-Asia Trade via Pix-Linked Stablecoin Payments FF News",
-      "author": "",
-      "query": "USDC stablecoin",
-      "engagement": 0,
-      "entities": [
-        "Stablecoin"
-      ],
-      "sentiment": "neutral",
-      "score": 21.08
+      "score": 14.2
     }
   ],
   "summary": {
     "entity_counts": {
-      "Circle": 16,
-      "USDC": 23,
+      "Circle": 41,
+      "USDC": 33,
       "Tether": 19,
-      "USDT": 34,
-      "Stablecoin": 69,
-      "Robinhood": 2
+      "USDT": 27,
+      "Stablecoin": 47,
+      "Robinhood": 0
     },
     "platform_counts": {
       "News RSS": 101,
-      "RSS Feed": 19
+      "RSS Feed": 8
     },
-    "risk_count": 29,
+    "risk_count": 25,
     "top_risks": [
       {
         "title": "Circle’s USDC captures 95% of Europe’s measurable regulated stablecoin market - Cryptonews.net",
         "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HRjMydVdaNXdSbjU0OTBHZVh2ZDlWT3hCZGFRbE5aTWJybWIxa01IRFNxTDRyNGJhMl8xdFZhQzF0RlVYd3QxV29aTzk1dWI3cnF6U0dVWVFRQQ?oc=5",
         "source": "Google News",
         "platform": "News RSS",
-        "published": "2026-12-02T19:33:40+00:00",
+        "published": "2026-12-03T05:01:00+00:00",
         "snippet": "Circle’s USDC captures 95% of Europe’s measurable regulated stablecoin market Cryptonews.net",
         "author": "",
         "query": "USDT stablecoin",
@@ -1998,50 +1837,15 @@
           "Stablecoin"
         ],
         "sentiment": "risk",
-        "score": 56.54
+        "score": 45.14
       },
       {
-        "title": "Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA",
-        "url": "https://www.coindesk.com/policy/2026/12/02/dollar-stablecoins-lead-in-eu-as-2-3-of-mica-licensed-stablecoins-are-inactive-eba",
-        "source": "CoinDesk",
-        "platform": "RSS Feed",
-        "published": "2026-12-02T15:52:58+00:00",
-        "snippet": "Circle's USDC dominates Europe's regulated stablecoin market, with over 95% of total capitalization, while all euro tokens combined hold roughly 1%.",
-        "author": "Francisco Rodrigues",
-        "query": "",
-        "engagement": 0,
-        "entities": [
-          "Circle",
-          "USDC",
-          "Stablecoin"
-        ],
-        "sentiment": "risk",
-        "score": 56.23
-      },
-      {
-        "title": "USDC Captures 95% of EU's Measurable MiCA Stablecoin Market as EBA Flags Data Gaps - BigGo Finance",
-        "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTFA5NEZzZkhERVFISFppN1VDMEVmZUpkVE1xMzhjbWlhSUVmNlZUY2tHWjl4ejNQZDEwZEEybEozNnZQQ2ktcmxBZ1NsQ3VoYlZ5U1dTTzZzOGJIbVVfdy1jTzJWT1R2QkxBYjJFektXZXY5QjNQLUE?oc=5",
+        "title": "Circle, Nairobi Securities Exchange Explore Stablecoins for Kenyan Markets - Yahoo Finance",
+        "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcHR4YzM1bHF1ZnNLQzJhOVA1UkJSUmE1VTBwaWdFakI5Uk9nUHdxdWMwLS1XY0o3a1BERGpQTWJWZEcyZUY3OXZRRjhUSzF1VV9HZ0s2Rm5QbnBZUjNTWnMxZktzQktBMXlLM2VUTElNdnotaURfakVPX1hBVmJlNlhKN2FqUGhhTFBKeE1DbXRSNHI5b3VoUzNYUWk5b3ZoTHJkQkJYT241R2M?oc=5",
         "source": "Google News",
         "platform": "News RSS",
-        "published": "2026-12-02T19:38:18+00:00",
-        "snippet": "USDC Captures 95% of EU's Measurable MiCA Stablecoin Market as EBA Flags Data Gaps BigGo Finance",
-        "author": "",
-        "query": "Circle USDC",
-        "engagement": 0,
-        "entities": [
-          "USDC",
-          "Stablecoin"
-        ],
-        "sentiment": "risk",
-        "score": 49.09
-      },
-      {
-        "title": "COIN and CRCL Stock Outlook as Fed’s Bowman Signals GENIUS Act Stablecoin Rules Delay - Cryptonews.net",
-        "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE42aG5DaGE0REZoM1BteXpBSG9uVGlkRlBxaTI2X3F1M0Z1Z3pFaEd1d01vRHM2TW00SkdITkVNSEMwa1RBb0tvX0c3bWw3NVdPa1Fndm5RTU8?oc=5",
-        "source": "Google News",
-        "platform": "News RSS",
-        "published": "2026-12-02T19:23:08+00:00",
-        "snippet": "COIN and CRCL Stock Outlook as Fed’s Bowman Signals GENIUS Act Stablecoin Rules Delay Cryptonews.net",
+        "published": "2026-12-03T16:02:00+00:00",
+        "snippet": "Circle, Nairobi Securities Exchange Explore Stablecoins for Kenyan Markets Yahoo Finance",
         "author": "",
         "query": "Circle stablecoin",
         "engagement": 0,
@@ -2050,175 +1854,207 @@
           "Stablecoin"
         ],
         "sentiment": "risk",
-        "score": 48.93
+        "score": 44.53
       },
       {
-        "title": "USDC holds 95% of the EU’s tracked MiCA stablecoin market - Crypto News",
-        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1ekNSUE45T09yRkpOVXRfbGpNZVVtQWZwSGVhRl80Qm5aUzNPeW9lS2gzQ01abkdjOTNpYzBCSjc3RzEwSkV0TGVOeVBCSkU3cmRHYi1icVE1UHdtbk5OWHJiTGFLZw?oc=5",
+        "title": "Circle Partners With Nairobi Securities Exchange to Explore USDC and Arc Integration - CoinGape",
+        "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ2RDaXRfejBOdmRtbDItckd3bkZ6dVBrNnhwcXdfbUt2d0RrUk81Zl9yRVMxQnZpZ00zcG9lTkYxV1dfbXdrekEzcndsT3B3YXlDU0xCbFhkREQzT2pWYmt4YmhOZkk4U0wzVkZtSzFJQS1jNW14aHpMb2lfSGc4S2ttMEwtU2VpSTVsSnJTd2g5V2RtOUFOYTZNdGdDa2xfeHc3N0hIVVlGQQ?oc=5",
         "source": "Google News",
         "platform": "News RSS",
-        "published": "2026-12-02T18:13:04+00:00",
-        "snippet": "USDC holds 95% of the EU’s tracked MiCA stablecoin market Crypto News",
+        "published": "2026-12-03T11:54:13+00:00",
+        "snippet": "Circle Partners With Nairobi Securities Exchange to Explore USDC and Arc Integration CoinGape",
         "author": "",
         "query": "Circle USDC",
         "engagement": 0,
         "entities": [
+          "Circle",
+          "USDC"
+        ],
+        "sentiment": "risk",
+        "score": 43.82
+      },
+      {
+        "title": "INSTITUTIONAL | The Nairobi Securities Exchange (NSE) and Circle Sign MoU to Explore USDC Use in Kenya’s Capital Markets - BitKE",
+        "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJRW5jOGNTeUZ2dDNoblJxQ2RUMnRlOHp3N0h0RkNseEQzc1dSZTVqaERZaDMyYjhILU9lNjVwUU4tVEVramEyVlZTWkpfMXU4OC1KeExPRkdHeFgwTDlvQ0o4cmRwQQ?oc=5",
+        "source": "Google News",
+        "platform": "News RSS",
+        "published": "2026-12-03T12:00:44+00:00",
+        "snippet": "INSTITUTIONAL | The Nairobi Securities Exchange (NSE) and Circle Sign MoU to Explore USDC Use in Kenya’s Capital Markets BitKE",
+        "author": "",
+        "query": "Circle USDC",
+        "engagement": 0,
+        "entities": [
+          "Circle",
+          "USDC"
+        ],
+        "sentiment": "risk",
+        "score": 42.02
+      },
+      {
+        "title": "Circle partners with Nairobi Securities Exchange to explore USDC and Arc for Kenya’s capital markets - Crypto News",
+        "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5LamhkZ2hGVTlNVnFHX0pyRmNZaE55NEJYRVZRam1oNDE1aVVPTDdJOE5zazEyNDR6WUdTRzRyZnNmcXUwVEZiMlVaMV8waVRPWEg4R1gtdmhwMnpVSHRFaFVqNG93aWZOWXVRcEo4aXJ4dkxrTWl4VTR3?oc=5",
+        "source": "Google News",
+        "platform": "News RSS",
+        "published": "2026-12-03T11:38:19+00:00",
+        "snippet": "Circle partners with Nairobi Securities Exchange to explore USDC and Arc for Kenya’s capital markets Crypto News",
+        "author": "",
+        "query": "Circle USDC",
+        "engagement": 0,
+        "entities": [
+          "Circle",
+          "USDC"
+        ],
+        "sentiment": "risk",
+        "score": 41.78
+      },
+      {
+        "title": "Circle signs MOU with Nairobi Securities Exchange to explore USDC and Arc for Kenya's capital markets - Crypto Briefing",
+        "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzQkpyX3Zubk1uakNQdHNhaVRIOThYbGxxQTBFNFljell6X0lyeHY4MXNDeEJfU0F0OVBlUzY4bW9JTTFKcjRtNDhlRHI2TDc1MGhDdmFOdklTSDUtWHJ2aENuS3B0dlNkQ2pxTE92WWRUaDRZeTZvdnNNYw?oc=5",
+        "source": "Google News",
+        "platform": "News RSS",
+        "published": "2026-12-03T11:06:13+00:00",
+        "snippet": "Circle signs MOU with Nairobi Securities Exchange to explore USDC and Arc for Kenya's capital markets Crypto Briefing",
+        "author": "",
+        "query": "Circle USDC",
+        "engagement": 0,
+        "entities": [
+          "Circle",
+          "USDC"
+        ],
+        "sentiment": "risk",
+        "score": 41.45
+      },
+      {
+        "title": "Circle USDC Holds 95% Of MiCA Stablecoin Market As Euro Tokens Stay At 1% - OneBullEx",
+        "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQcHpTSzdLTUlyYWNKVEhZdHg3YjMtQjlLb0ZCbVhxY2cyRkZ1LXYwcHpka05lZ01iSlduQjJjdG1qcVNLSUFKRWlfbzZVaTA1QWg2a3pEek1BdzA3ZktrVmZVN1lXbWdjMmhQQXlzbm5aZWVNSThja0FYZVl6VmptWlRZSnAxU2hWYWVLd0xrdXhCa3BTS2w5d2FoV3hLbFFnTWlyTFVBOFJuc0hXUzU4RA?oc=5",
+        "source": "Google News",
+        "platform": "News RSS",
+        "published": "2026-12-02T21:14:23+00:00",
+        "snippet": "Circle USDC Holds 95% Of MiCA Stablecoin Market As Euro Tokens Stay At 1% OneBullEx",
+        "author": "",
+        "query": "Circle USDC",
+        "engagement": 0,
+        "entities": [
+          "Circle",
           "USDC",
           "Stablecoin"
         ],
         "sentiment": "risk",
-        "score": 48.2
+        "score": 40.28
       },
       {
-        "title": "USDC stablecoin accounts for 95% of the EU regulated market capitalization — CoinDesk - UA.NEWS",
-        "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPZ1dHLU45dWE5QTBIUTlrTjZnZEtmSWxfWl9ZRlh4eXhUUVkteUNSTlpaZXlFd2RNSXVhcUFhOUM5Zi1FT0k4LXRnMnkyQkRLcVNoOWxaa09pNm9LV25ra2dNMGhLZmtzMTkwdUJqLVlPTEpKRXRCZjBTQ0lXcDZYOEltd1hmNEs1VFZieUJnbG9TRGdxWG1vZkdOSHQ0MXk4VmgxWGZIUQ?oc=5",
+        "title": "Stablecoins: The Dollar Crushes the Euro Despite MiCA Regulation - Cointribune",
+        "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxQNmNNclMxUmNZOTFRVmQzR2FzR0JVaGNiUmRqRDIzcnA5aE5CekpqNjNxTEtFaEtjdVlEbERvNkUxZ2JQd2VLR2tfZktBbjVzeDdiQ1g0QU5QSmJremRSOExqUDh5bndXTV9zSTliMl9yMGxDcHVFakhyN3RmZ0hKYVFRRW5RRE1SWVpZUzZKbGc4bVdjdUdaa0xqTFp0dw?oc=5",
         "source": "Google News",
         "platform": "News RSS",
-        "published": "2026-12-02T16:14:23+00:00",
-        "snippet": "USDC stablecoin accounts for 95% of the EU regulated market capitalization — CoinDesk UA.NEWS",
-        "author": "",
-        "query": "Circle USDC",
-        "engagement": 0,
-        "entities": [
-          "USDC",
-          "Stablecoin"
-        ],
-        "sentiment": "risk",
-        "score": 46.97
-      },
-      {
-        "title": "Europe's Euro Stablecoins Capture Just 1% of the Regulated Market Despite MiCA - CryptoRank",
-        "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOd2Q3S1k3ME82eWNhYndKcEJCNTg4TjZvNFNEWVdSOWhZTGk2MW4tZ1E5aWlkM0x0Z05qTklyUE1zMEZSUnVicFlfcTU3MXg4NDdRLVNUTTAxemFBU1JBRjh3U3VHbndKaWlTT0tGSGJMdVdsUWc5N1NYUnd3OVlkNkkxQ2RuMld3bHdzNFEyVUJ6V0RVWXF2UTAzNGkyQVRpVzdTcDBkZ0NoNGR3UkZYNWYxOVBoUEE?oc=5",
-        "source": "Google News",
-        "platform": "News RSS",
-        "published": "2026-12-02T19:59:56+00:00",
-        "snippet": "Europe's Euro Stablecoins Capture Just 1% of the Regulated Market Despite MiCA CryptoRank",
-        "author": "",
-        "query": "Circle USDC",
-        "engagement": 0,
-        "entities": [
-          "Stablecoin"
-        ],
-        "sentiment": "risk",
-        "score": 46.82
-      },
-      {
-        "title": "OCC Comptroller Jonathan Gould Outlines 2027 Priorities for Stablecoins and Bank Regulation - FF News",
-        "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPR1pveG94cUFpQ0tkbGVMMEpJNTdMMDJVSG93WWxvVDhXbjBLZDNiRlFrc2ZUQ2prWjJBWElKLWVpQ0psTGpRYlZCSmxxczA4WWN6d1JhN3JIbVlaOVJaUE9QWWdQUkR6allLeHl0MDhEQWRQVkhNN2NjN0oycjJEb05DNTFRLW50?oc=5",
-        "source": "Google News",
-        "platform": "News RSS",
-        "published": "2026-12-02T18:49:43+00:00",
-        "snippet": "OCC Comptroller Jonathan Gould Outlines 2027 Priorities for Stablecoins and Bank Regulation FF News",
-        "author": "",
-        "query": "stablecoin regulation",
-        "engagement": 0,
-        "entities": [
-          "Stablecoin"
-        ],
-        "sentiment": "risk",
-        "score": 41.08
-      },
-      {
-        "title": "USDC made up 95.03% of observable MiCA e-money token value in the EU as of Sept. 30, 2026, the EBA reported. - Pluang",
-        "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE56MDM4bmVqQ1oyUTRETk9iYkFHSHAydU1wU09OOU5jcnhYbDRndmlta0NHUlVvU3BWWHp6bWxsTjhlclJNTEVCbkc3V0J4Nk1weTZpYV9CNHZVYU5qeHpGN0tCeFNhMTZCQVNIR0R5NVNwbDlFTlEtcG5ldExBZw?oc=5",
-        "source": "Google News",
-        "platform": "News RSS",
-        "published": "2026-12-02T18:35:27+00:00",
-        "snippet": "USDC made up 95.03% of observable MiCA e-money token value in the EU as of Sept. 30, 2026, the EBA reported. Pluang",
+        "published": "2026-12-03T12:05:00+00:00",
+        "snippet": "Stablecoins: The Dollar Crushes the Euro Despite MiCA Regulation Cointribune",
         "author": "",
         "query": "USDC stablecoin",
+        "engagement": 0,
+        "entities": [
+          "Stablecoin"
+        ],
+        "sentiment": "risk",
+        "score": 39.56
+      },
+      {
+        "title": "EBA Report Finds USDC Holds Over 95% of MiCA Stablecoin Market Value - Cryptonews.net",
+        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xZnJVeEpiNmRXYkgzUTlBSUE0WC1YeXdpd3BtejljQnBwdFhQMTRNd0lrZmhoVVVrUXJfakozMkkwVkdoWTFXOVY2enduOWhSaHltSnEzLWl0QQ?oc=5",
+        "source": "Google News",
+        "platform": "News RSS",
+        "published": "2026-12-03T02:33:40+00:00",
+        "snippet": "EBA Report Finds USDC Holds Over 95% of MiCA Stablecoin Market Value Cryptonews.net",
+        "author": "",
+        "query": "USDC stablecoin",
+        "engagement": 0,
+        "entities": [
+          "USDC",
+          "Stablecoin"
+        ],
+        "sentiment": "risk",
+        "score": 36.11
+      },
+      {
+        "title": "Circle’s USDC held 95.03% of observable MiCA-re... - Pluang",
+        "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPanRLTk40bWNHUFlyd3FxdDI3c2xyY3F1blhtcW9WTUlTa1R1NnN1NWY4X21uN0VyQ000SlRMNWJoXy1rQ0p6WHNvSF9xQWpyMXBmVGpjZnlYSmJQOHBtS3VGNVcyVmwydDQ1Y1BuU0ZXeEdYa24tOUgyOEMxWEpybDI5MDk1cXRBTzhjQUdPSTQ?oc=5",
+        "source": "Google News",
+        "platform": "News RSS",
+        "published": "2026-12-03T00:05:59+00:00",
+        "snippet": "Circle’s USDC held 95.03% of observable MiCA-re... Pluang",
+        "author": "",
+        "query": "Circle stablecoin",
+        "engagement": 0,
+        "entities": [
+          "Circle",
+          "USDC"
+        ],
+        "sentiment": "risk",
+        "score": 34.57
+      },
+      {
+        "title": "Nairobi Securities Exchange and Circle Collaborate to Explore Onchain Infrastructure for Capital Markets in Kenya - Circle",
+        "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeTFSMUFnMzlaSzU4WDFuTERmQlhJb0xuMngtYUdNdUxQX1VrZUViaVdHajZpUDRKaXh1ZVJLaFJ3NHNvdWF2ZXpGNUZWZ2FlTjJFYWhaM2N1c1I1eERKZExzMWM0S0prN3h2UWN4cnl4Xy1pMDR0ZlFNdTNHaUEyZFpueFBqLUJ3UWotbWxiZmoyVG1ZdV9YdFB6RDl1OVp6THplcmhNYlg4RE1qUzE4dnZRX3haMFZmNlRxUlFBUkE1bkYtNDk4YS02dUtqYmY5RDB5ZGFNQjljT2lHXzBB?oc=5",
+        "source": "Google News",
+        "platform": "News RSS",
+        "published": "2026-12-03T11:06:21+00:00",
+        "snippet": "Nairobi Securities Exchange and Circle Collaborate to Explore Onchain Infrastructure for Capital Markets in Kenya Circle",
+        "author": "",
+        "query": "Circle USDC",
+        "engagement": 0,
+        "entities": [
+          "Circle"
+        ],
+        "sentiment": "risk",
+        "score": 33.95
+      },
+      {
+        "title": "Plume’s pUSD Rebounds From 89.5 Cents in Rooster Pool",
+        "url": "https://thedefiant.io/news/defi/plume-s-pusd-rebounds-from-89-5-cents-in-rooster-pool",
+        "source": "The Defiant",
+        "platform": "RSS Feed",
+        "published": "2026-12-03T12:49:22+00:00",
+        "snippet": "The pool’s latest recorded swap was below $1 at 7:10 a.m. ET, before Blockaid said the liquidity issue had been fixed and USDC redemptions remained available.",
+        "author": "The Defiant",
+        "query": "",
         "engagement": 0,
         "entities": [
           "USDC"
         ],
         "sentiment": "risk",
-        "score": 40.94
-      },
-      {
-        "title": "OCC Plans Review of USD1 Issuer After Stablecoin Briefly Depegs - www.tokenpost.com",
-        "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1hWGRvdm9xRlR3RkxoV3RtYWZqS3BZUXFUcDhHeVZkcHM5QW81d01QeWJvaWxweEh0b0FsenRTeTlNNXMxWUtUNV9QQl9GQlpTT18yLUhETWZ3bmc?oc=5",
-        "source": "Google News",
-        "platform": "News RSS",
-        "published": "2026-12-02T07:18:21+00:00",
-        "snippet": "OCC Plans Review of USD1 Issuer After Stablecoin Briefly Depegs www.tokenpost.com",
-        "author": "",
-        "query": "stablecoin regulation",
-        "engagement": 0,
-        "entities": [
-          "Stablecoin"
-        ],
-        "sentiment": "risk",
-        "score": 38.88
-      },
-      {
-        "title": "What US Stablecoin Rules Require of Issuers From 2027 - Altcoin Buzz",
-        "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPYnlPbnYtSWdidVNQRFF2VmRyQnB0aUNLQzUwN3ZSMkJhUjYyTV95OXhtcGlmNVV5ZDhZazNYNFhib2d4UDA4dGVpTGp6cHk5SWtDRWpWVkVWN1hGeHc4eHhaOGVTbFhldmFzTUxkYW45SGY2ajBLamNFYjZtNkNOOVVqbVhKT3c?oc=5",
-        "source": "Google News",
-        "platform": "News RSS",
-        "published": "2026-12-02T13:19:13+00:00",
-        "snippet": "What US Stablecoin Rules Require of Issuers From 2027 Altcoin Buzz",
-        "author": "",
-        "query": "Tether USDT",
-        "engagement": 0,
-        "entities": [
-          "Stablecoin"
-        ],
-        "sentiment": "risk",
-        "score": 37.64
-      },
-      {
-        "title": "Why crypto companies are rushing to get national bank status",
-        "url": "https://www.coindesk.com/news-analysis/2026/12/01/why-crypto-companies-are-rushing-to-get-national-bank-status",
-        "source": "CoinDesk",
-        "platform": "RSS Feed",
-        "published": "2026-12-02T14:00:00+00:00",
-        "snippet": "Fifteen crypto firms are still vying for the nationwide status of U.S. bank charters just as stablecoin issuance, custody and regulation are being ironed out.",
-        "author": "Jesse Hamilton",
-        "query": "",
-        "engagement": 0,
-        "entities": [
-          "Stablecoin"
-        ],
-        "sentiment": "risk",
-        "score": 35.02
+        "score": 32.42
       }
     ],
     "narratives": [
       {
         "entity": "Stablecoin",
-        "count": 69,
-        "headline": "Circle’s USDC captures 95% of Europe’s measurable regulated stablecoin market - Cryptonews.net",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HRjMydVdaNXdSbjU0OTBHZVh2ZDlWT3hCZGFRbE5aTWJybWIxa01IRFNxTDRyNGJhMl8xdFZhQzF0RlVYd3QxV29aTzk1dWI3cnF6U0dVWVFRQQ?oc=5"
+        "count": 47,
+        "headline": "NSE, Circle to Study USDC Stablecoin Rails for Kenyan Markets - https://streamlinefeed.co.ke/",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNl8yeFZPck1kLTFKSGxLTnZEVjlOZ0FobmI1dXd6blZZYmlnaXpWNTBuQ2lmWTNZQlpPMzU0cHlDTm1IWDVZWU9XVkdXU1Jad01XVFBPOV8xX2htU1dWN25GU1gzRFdId2tRTEJWVlZid3dWaEMySzFUbV9XbFBSc0ZkTW14LXhXa1c2ZUZQZTlDOXQxRmN0Y2tB?oc=5"
       },
       {
-        "entity": "USDT",
-        "count": 34,
-        "headline": "Aptos stablecoin supply tops $1 billion as USDC and USDT surge - Crypto Briefing",
-        "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE9lbFUyYUhUUUh5elUxZi0yZHptaFQyQ3BOdmdXMUFKZExiYnFGbjBEbTBFWDU1akExQThCbFJDX2twXzFUaF92a0FoZFFtdEdGN0RXMGxBSmdzeWl5SWFiWXhLYzcyVERhQ19yRmdEVU9yOF9m?oc=5"
+        "entity": "Circle",
+        "count": 41,
+        "headline": "NSE, Circle to Study USDC Stablecoin Rails for Kenyan Markets - https://streamlinefeed.co.ke/",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNl8yeFZPck1kLTFKSGxLTnZEVjlOZ0FobmI1dXd6blZZYmlnaXpWNTBuQ2lmWTNZQlpPMzU0cHlDTm1IWDVZWU9XVkdXU1Jad01XVFBPOV8xX2htU1dWN25GU1gzRFdId2tRTEJWVlZid3dWaEMySzFUbV9XbFBSc0ZkTW14LXhXa1c2ZUZQZTlDOXQxRmN0Y2tB?oc=5"
       },
       {
         "entity": "USDC",
-        "count": 23,
-        "headline": "Circle’s USDC captures 95% of Europe’s measurable regulated stablecoin market - Cryptonews.net",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HRjMydVdaNXdSbjU0OTBHZVh2ZDlWT3hCZGFRbE5aTWJybWIxa01IRFNxTDRyNGJhMl8xdFZhQzF0RlVYd3QxV29aTzk1dWI3cnF6U0dVWVFRQQ?oc=5"
+        "count": 33,
+        "headline": "NSE, Circle to Study USDC Stablecoin Rails for Kenyan Markets - https://streamlinefeed.co.ke/",
+        "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPNl8yeFZPck1kLTFKSGxLTnZEVjlOZ0FobmI1dXd6blZZYmlnaXpWNTBuQ2lmWTNZQlpPMzU0cHlDTm1IWDVZWU9XVkdXU1Jad01XVFBPOV8xX2htU1dWN25GU1gzRFdId2tRTEJWVlZid3dWaEMySzFUbV9XbFBSc0ZkTW14LXhXa1c2ZUZQZTlDOXQxRmN0Y2tB?oc=5"
+      },
+      {
+        "entity": "USDT",
+        "count": 27,
+        "headline": "Which Wallets and Crypto Exchanges Support Tether (USDT)? - RESIDENT™ | A Luxury Lifestyle Magazine",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZGhtQmN5YWw1RkZiT0pKNUpodVNBNGNVY3pZcHRPWUhaRWJ5TjB1d2wtMlZYdXpLVzhvUDc4c0ZsYTJIcUxJR3BaMngwN0o4dEFja241djJFdUVHeGdGTFplOVY3cWRIamk0OEVHcEpRT3I1cnVuZmptRll0RGpyS04yTHUzaEpJYzREd0JydkhfLXlyS1liZjNrZXZIa2hCeXFjcG91UW9TVzlCbFc4MnN0QkZjUlhI?oc=5"
       },
       {
         "entity": "Tether",
         "count": 19,
-        "headline": "139.9 Million Tether USDt Transfer Reaches Bitfinex - www.tokenpost.com",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBPd1RCTG1XVlUwUy1fS1pHVFlvNVNyTVpveTVXUFVhNEhncVpGSUQyaEw0V21zbFBSdHlLLVRPZ282cHl1b2FoUnJfVzBCbFpWcWNTNThlOG93dw?oc=5"
-      },
-      {
-        "entity": "Circle",
-        "count": 16,
-        "headline": "Circle’s USDC captures 95% of Europe’s measurable regulated stablecoin market - Cryptonews.net",
-        "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HRjMydVdaNXdSbjU0OTBHZVh2ZDlWT3hCZGFRbE5aTWJybWIxa01IRFNxTDRyNGJhMl8xdFZhQzF0RlVYd3QxV29aTzk1dWI3cnF6U0dVWVFRQQ?oc=5"
-      },
-      {
-        "entity": "Robinhood",
-        "count": 2,
-        "headline": "AMC’s Adam Aron Tells SEC ‘Silence Is Not Consent’ on Stock Tokens, Renews Robinhood Attack",
-        "url": "https://unchainedcrypto.com/amcs-adam-aron-tells-sec-silence-is-not-consent-on-stock-tokens-renews-robinhood-attack/"
+        "headline": "Which Wallets and Crypto Exchanges Support Tether (USDT)? - RESIDENT™ | A Luxury Lifestyle Magazine",
+        "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZGhtQmN5YWw1RkZiT0pKNUpodVNBNGNVY3pZcHRPWUhaRWJ5TjB1d2wtMlZYdXpLVzhvUDc4c0ZsYTJIcUxJR3BaMngwN0o4dEFja241djJFdUVHeGdGTFplOVY3cWRIamk0OEVHcEpRT3I1cnVuZmptRll0RGpyS04yTHUzaEpJYzREd0JydkhfLXlyS1liZjNrZXZIa2hCeXFjcG91UW9TVzlCbFc4MnN0QkZjUlhI?oc=5"
       }
     ]
   },
@@ -2226,7 +2062,7 @@
     {
       "name": "Google News",
       "ok": true,
-      "fetched": 803,
+      "fetched": 701,
       "kept": 101,
       "message": ""
     },
@@ -2269,14 +2105,14 @@
       "name": "CoinDesk",
       "ok": true,
       "fetched": 25,
-      "kept": 4,
+      "kept": 1,
       "message": ""
     },
     {
       "name": "Cointelegraph",
       "ok": true,
       "fetched": 30,
-      "kept": 2,
+      "kept": 1,
       "message": ""
     },
     {
@@ -2290,14 +2126,14 @@
       "name": "The Defiant",
       "ok": true,
       "fetched": 100,
-      "kept": 9,
+      "kept": 5,
       "message": ""
     },
     {
       "name": "Unchained",
       "ok": true,
       "fetched": 10,
-      "kept": 3,
+      "kept": 0,
       "message": ""
     },
     {
