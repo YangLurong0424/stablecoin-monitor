@@ -1,0 +1,2520 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>稳定币海外舆情日报</title>
+  <style>
+    :root {
+      --bg: #f7f8fb;
+      --surface: #ffffff;
+      --text: #18202a;
+      --muted: #5e6a78;
+      --border: #dfe5ee;
+      --blue: #1f5f99;
+      --blue-soft: #e8f2fb;
+      --green: #2f7d5c;
+      --green-soft: #e8f6ef;
+      --orange: #b95f24;
+      --orange-soft: #fff0e5;
+      --purple: #6750a4;
+      --purple-soft: #f0edfb;
+      --rose: #a94461;
+      --rose-soft: #fdebf1;
+      --gold: #95720a;
+      --gold-soft: #fff7cf;
+      --shadow: 0 1px 2px rgba(24, 32, 42, 0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+      line-height: 1.55;
+    }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 28px 20px 20px;
+      text-align: center;
+    }
+    .wrap {
+      width: min(1180px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 30px;
+      font-weight: 760;
+      letter-spacing: 0;
+    }
+    .subline {
+      color: var(--muted);
+      margin: 0;
+      font-size: 14px;
+    }
+    .actions {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 16px;
+    }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 36px;
+      padding: 7px 12px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--surface);
+      color: var(--text);
+      font-size: 14px;
+      font-family: inherit;
+      box-shadow: var(--shadow);
+      cursor: pointer;
+    }
+    .button.primary {
+      border-color: #b7cee5;
+      background: var(--blue-soft);
+      color: var(--blue);
+    }
+    main { padding: 24px 0 40px; }
+    section {
+      margin: 0 0 26px;
+      border-top: 1px solid var(--border);
+      padding-top: 22px;
+    }
+    section:first-child {
+      border-top: 0;
+      padding-top: 0;
+    }
+    h2 {
+      margin: 0 0 14px;
+      font-size: 19px;
+      text-align: center;
+      letter-spacing: 0;
+    }
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .metric {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      background: var(--surface);
+      min-height: 96px;
+      text-align: center;
+    }
+    .metric:nth-child(1) { background: var(--blue-soft); }
+    .metric:nth-child(2) { background: var(--green-soft); }
+    .metric:nth-child(3) { background: var(--orange-soft); }
+    .metric:nth-child(4) { background: var(--purple-soft); }
+    .metric .value {
+      display: block;
+      font-size: 30px;
+      font-weight: 780;
+      font-variant-numeric: tabular-nums;
+    }
+    .metric:nth-child(1) .value { color: var(--blue); }
+    .metric:nth-child(2) .value { color: var(--green); }
+    .metric:nth-child(3) .value { color: var(--orange); }
+    .metric:nth-child(4) .value { color: var(--purple); }
+    .metric .label {
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .chips {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+    }
+    .metric-chip {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      border-radius: 999px;
+      padding: 4px 9px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .metric-chip b {
+      color: var(--text);
+      font-variant-numeric: tabular-nums;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(280px, 0.8fr);
+      gap: 18px;
+      align-items: start;
+    }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+      font-size: 14px;
+    }
+    th, td {
+      border-bottom: 1px solid var(--border);
+      padding: 10px 12px;
+      vertical-align: middle;
+      text-align: center;
+      overflow-wrap: anywhere;
+    }
+    th {
+      background: var(--blue-soft);
+      color: #173e63;
+      font-weight: 700;
+      position: sticky;
+      top: 0;
+      z-index: 1;
+    }
+    tbody tr:nth-child(even) { background: #fbfcfe; }
+    tbody tr:hover { background: var(--gold-soft); }
+    .notes {
+      margin: 0;
+      padding: 14px 18px 14px 34px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .notes li + li { margin-top: 8px; }
+    .filters {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    select {
+      min-width: 150px;
+      min-height: 36px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--surface);
+      color: var(--text);
+      padding: 6px 9px;
+      font-size: 14px;
+    }
+    .items {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--blue);
+      border-radius: 8px;
+      padding: 14px;
+      box-shadow: var(--shadow);
+      min-height: 170px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .item.risk { border-left-color: var(--rose); }
+    .item.positive { border-left-color: var(--green); }
+    .item.neutral { border-left-color: var(--blue); }
+    .item.empty {
+      grid-column: 1 / -1;
+      min-height: 80px;
+      text-align: center;
+      justify-content: center;
+      color: var(--muted);
+    }
+    .item h3 {
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.42;
+      letter-spacing: 0;
+    }
+    .meta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .snippet {
+      margin: 0;
+      color: #334150;
+      font-size: 14px;
+      flex: 1;
+    }
+    .zh-summary {
+      margin: 0;
+      padding: 9px 10px;
+      border-radius: 6px;
+      background: #fbfcfe;
+      border: 1px solid var(--border);
+      color: #253243;
+      font-size: 14px;
+    }
+    .zh-summary strong {
+      color: var(--purple);
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 999px;
+      padding: 3px 8px;
+      font-size: 12px;
+      line-height: 1.3;
+      border: 1px solid transparent;
+    }
+    .badge.entity {
+      background: var(--purple-soft);
+      color: var(--purple);
+      border-color: #d9d0f2;
+    }
+    .badge.sentiment-risk {
+      background: var(--rose-soft);
+      color: var(--rose);
+      border-color: #efc8d2;
+    }
+    .badge.sentiment-positive {
+      background: var(--green-soft);
+      color: var(--green);
+      border-color: #c7ead8;
+    }
+    .badge.sentiment-neutral {
+      background: var(--blue-soft);
+      color: var(--blue);
+      border-color: #c8dff3;
+    }
+    .status {
+      display: inline-block;
+      min-width: 72px;
+      border-radius: 999px;
+      padding: 3px 9px;
+      font-size: 12px;
+    }
+    .status.ok {
+      background: var(--green-soft);
+      color: var(--green);
+    }
+    .status.warn {
+      background: var(--orange-soft);
+      color: var(--orange);
+    }
+    footer {
+      color: var(--muted);
+      font-size: 12px;
+      text-align: center;
+      padding: 0 0 32px;
+    }
+    @media (max-width: 860px) {
+      .metrics, .items, .grid-2 {
+        grid-template-columns: 1fr;
+      }
+      h1 { font-size: 24px; }
+      th, td { padding: 9px 8px; font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>稳定币海外舆情日报</h1>
+      <p class="subline">生成时间：2026-12-04 08:46（北京时间） · 免费公开源 · 每日 08:00 自动更新</p>
+      <div class="actions">
+        <a class="button" href="data/latest.json" target="_blank" rel="noopener">latest.json</a>
+        <a class="button" href="archive/2026-12-04.json" target="_blank" rel="noopener">archive.json</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <div class="metrics">
+        <div class="metric"><span class="value">109</span><span class="label">匹配条目</span></div>
+        <div class="metric"><span class="value">5</span><span class="label">活跃主题</span></div>
+        <div class="metric"><span class="value">25</span><span class="label">风险/监管信号</span></div>
+        <div class="metric"><span class="value">8</span><span class="label">可用来源</span></div>
+      </div>
+      <div class="chips"><span class="metric-chip">News RSS <b>101</b></span><span class="metric-chip">RSS Feed <b>8</b></span></div>
+    </section>
+
+    <section class="grid-2">
+      <div>
+        <h2>核心叙事</h2>
+        <div class="panel">
+          <table>
+            <thead><tr><th style="width: 20%">主题</th><th style="width: 16%">数量</th><th>代表链接</th></tr></thead>
+            <tbody>
+        <tr>
+          <td>Stablecoin</td>
+          <td>47</td>
+          <td><a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxPNl8yeFZPck1kLTFKSGxLTnZEVjlOZ0FobmI1dXd6blZZYmlnaXpWNTBuQ2lmWTNZQlpPMzU0cHlDTm1IWDVZWU9XVkdXU1Jad01XVFBPOV8xX2htU1dWN25GU1gzRFdId2tRTEJWVlZid3dWaEMySzFUbV9XbFBSc0ZkTW14LXhXa1c2ZUZQZTlDOXQxRmN0Y2tB?oc=5" target="_blank" rel="noopener">NSE, Circle to Study USDC Stablecoin Rails for Kenyan Markets - https://streamlinefeed.co.ke/</a></td>
+        </tr>
+        
+
+        <tr>
+          <td>Circle</td>
+          <td>41</td>
+          <td><a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxPNl8yeFZPck1kLTFKSGxLTnZEVjlOZ0FobmI1dXd6blZZYmlnaXpWNTBuQ2lmWTNZQlpPMzU0cHlDTm1IWDVZWU9XVkdXU1Jad01XVFBPOV8xX2htU1dWN25GU1gzRFdId2tRTEJWVlZid3dWaEMySzFUbV9XbFBSc0ZkTW14LXhXa1c2ZUZQZTlDOXQxRmN0Y2tB?oc=5" target="_blank" rel="noopener">NSE, Circle to Study USDC Stablecoin Rails for Kenyan Markets - https://streamlinefeed.co.ke/</a></td>
+        </tr>
+        
+
+        <tr>
+          <td>USDC</td>
+          <td>33</td>
+          <td><a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxPNl8yeFZPck1kLTFKSGxLTnZEVjlOZ0FobmI1dXd6blZZYmlnaXpWNTBuQ2lmWTNZQlpPMzU0cHlDTm1IWDVZWU9XVkdXU1Jad01XVFBPOV8xX2htU1dWN25GU1gzRFdId2tRTEJWVlZid3dWaEMySzFUbV9XbFBSc0ZkTW14LXhXa1c2ZUZQZTlDOXQxRmN0Y2tB?oc=5" target="_blank" rel="noopener">NSE, Circle to Study USDC Stablecoin Rails for Kenyan Markets - https://streamlinefeed.co.ke/</a></td>
+        </tr>
+        
+
+        <tr>
+          <td>USDT</td>
+          <td>27</td>
+          <td><a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZGhtQmN5YWw1RkZiT0pKNUpodVNBNGNVY3pZcHRPWUhaRWJ5TjB1d2wtMlZYdXpLVzhvUDc4c0ZsYTJIcUxJR3BaMngwN0o4dEFja241djJFdUVHeGdGTFplOVY3cWRIamk0OEVHcEpRT3I1cnVuZmptRll0RGpyS04yTHUzaEpJYzREd0JydkhfLXlyS1liZjNrZXZIa2hCeXFjcG91UW9TVzlCbFc4MnN0QkZjUlhI?oc=5" target="_blank" rel="noopener">Which Wallets and Crypto Exchanges Support Tether (USDT)? - RESIDENT™ | A Luxury Lifestyle Magazine</a></td>
+        </tr>
+        
+
+        <tr>
+          <td>Tether</td>
+          <td>19</td>
+          <td><a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZGhtQmN5YWw1RkZiT0pKNUpodVNBNGNVY3pZcHRPWUhaRWJ5TjB1d2wtMlZYdXpLVzhvUDc4c0ZsYTJIcUxJR3BaMngwN0o4dEFja241djJFdUVHeGdGTFplOVY3cWRIamk0OEVHcEpRT3I1cnVuZmptRll0RGpyS04yTHUzaEpJYzREd0JydkhfLXlyS1liZjNrZXZIa2hCeXFjcG91UW9TVzlCbFc4MnN0QkZjUlhI?oc=5" target="_blank" rel="noopener">Which Wallets and Crypto Exchanges Support Tether (USDT)? - RESIDENT™ | A Luxury Lifestyle Magazine</a></td>
+        </tr>
+        </tbody>
+          </table>
+        </div>
+      </div>
+      <div>
+        <h2>覆盖说明</h2>
+        <div class="panel"><ul class="notes"><li>X/Twitter direct monitoring is not enabled because official API read access is paid. This dashboard avoids scraping or bypassing access controls.</li><li>Bluesky search uses the public endpoint when available. If it returns 403, add free-account BSKY_IDENTIFIER and BSKY_APP_PASSWORD repository secrets.</li><li>Reddit RSS and Mastodon public search may be rate-limited or incomplete depending on the platform.</li><li>YouTube search is optional and only runs when a free-quota YOUTUBE_API_KEY secret is configured.</li></ul></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>重点发言与文章</h2>
+      <div class="filters">
+        <select id="entityFilter" aria-label="主题筛选"><option value="">全部主题</option><option value="Circle">Circle</option><option value="USDC">USDC</option><option value="Tether">Tether</option><option value="USDT">USDT</option><option value="Stablecoin">Stablecoin</option><option value="Robinhood">Robinhood</option></select>
+        <select id="sentimentFilter" aria-label="信号筛选">
+          <option value="">全部信号</option>
+          <option value="risk">风险/监管</option>
+          <option value="positive">积极进展</option>
+          <option value="neutral">中性</option>
+        </select>
+        <select id="platformFilter" aria-label="来源筛选"><option value="">全部来源</option><option value="News RSS">News RSS</option><option value="RSS Feed">RSS Feed</option></select>
+      </div>
+      <div class="items" id="items">
+      <article class="item neutral" data-entities="Circle|USDC|Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 21:48</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMimgFBVV95cUxPNl8yeFZPck1kLTFKSGxLTnZEVjlOZ0FobmI1dXd6blZZYmlnaXpWNTBuQ2lmWTNZQlpPMzU0cHlDTm1IWDVZWU9XVkdXU1Jad01XVFBPOV8xX2htU1dWN25GU1gzRFdId2tRTEJWVlZid3dWaEMySzFUbV9XbFBSc0ZkTW14LXhXa1c2ZUZQZTlDOXQxRmN0Y2tB?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">NSE, Circle to Study USDC Stablecoin Rails for Kenyan Markets - https://streamlinefeed.co.ke/</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 Circle、USDC、Stablecoin。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">NSE, Circle to Study USDC Stablecoin Rails for Kenyan Markets https://streamlinefeed.co.ke/</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">USDC</span><span class="badge entity">Stablecoin</span>
+          <span>score 45.64</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Circle|USDC|Stablecoin" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 13:01</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE5HRjMydVdaNXdSbjU0OTBHZVh2ZDlWT3hCZGFRbE5aTWJybWIxa01IRFNxTDRyNGJhMl8xdFZhQzF0RlVYd3QxV29aTzk1dWI3cnF6U0dVWVFRQQ?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币监管和立法进展成为讨论重点">Circle’s USDC captures 95% of Europe’s measurable regulated stablecoin market - Cryptonews.net</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：稳定币监管和立法进展成为讨论重点，涉及 Circle、USDC、Stablecoin。后续关注合规、立法和跨境影响。</p>
+        <p class="snippet">Circle’s USDC captures 95% of Europe’s measurable regulated stablecoin market Cryptonews.net</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">USDC</span><span class="badge entity">Stablecoin</span>
+          <span>score 45.14</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Circle|Stablecoin" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-04 00:02</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxNcHR4YzM1bHF1ZnNLQzJhOVA1UkJSUmE1VTBwaWdFakI5Uk9nUHdxdWMwLS1XY0o3a1BERGpQTWJWZEcyZUY3OXZRRjhUSzF1VV9HZ0s2Rm5QbnBZUjNTWnMxZktzQktBMXlLM2VUTElNdnotaURfakVPX1hBVmJlNlhKN2FqUGhhTFBKeE1DbXRSNHI5b3VoUzNYUWk5b3ZoTHJkQkJYT241R2M?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币监管和立法进展成为讨论重点">Circle, Nairobi Securities Exchange Explore Stablecoins for Kenyan Markets - Yahoo Finance</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：稳定币监管和立法进展成为讨论重点，涉及 Circle、Stablecoin。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Circle, Nairobi Securities Exchange Explore Stablecoins for Kenyan Markets Yahoo Finance</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">Stablecoin</span>
+          <span>score 44.53</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle|Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-04 07:55</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE43RURsRUhKdlJnOS1DdzJQOEJZZEFwUnZFbnJxR01iZTU1UUo5RzBlQUYzVmNNd0k5Z0hOOWFuWnNqRjg0UVVxMW5qV05pdTNwTk4zLU5KUXZvaktzR1UyRnNNVE9WalFvODBmVk9oS0xoVTlxN0E?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Circle Rolls Out Euro Stablecoin EURC on Kraken&#x27;s Ink, Widening Cross-Chain Reach - BigGo Finance</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 Circle、Stablecoin。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Circle Rolls Out Euro Stablecoin EURC on Kraken&#x27;s Ink, Widening Cross-Chain Reach BigGo Finance</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">Stablecoin</span>
+          <span>score 44.46</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle|Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-04 07:20</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxPcE1zd19pMjNIR29qYURkQzV2NExoaVdwWjgtMFRjcXI5eGVuTVhZTUhHSDE4X194Z2hjY1FuNC1RYjdiS005VWtmNlpNU2NLX2hsbzRhN2k2aFRZMDlXOHExWDZ3SDFROUdjc09vSU02ektMSGZ4MDdlVWhfNE5oWWdGQ0FyWnZMdEo4UjVSbGVvMTRtNU85Z1Nuaw?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Kraken’s Ink Adds Circle’s Euro Stablecoin EURC and Cross-Chain Transfers - Blockonomi</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 Circle、Stablecoin。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Kraken’s Ink Adds Circle’s Euro Stablecoin EURC and Cross-Chain Transfers Blockonomi</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">Stablecoin</span>
+          <span>score 44.09</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-04 07:03</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZGhtQmN5YWw1RkZiT0pKNUpodVNBNGNVY3pZcHRPWUhaRWJ5TjB1d2wtMlZYdXpLVzhvUDc4c0ZsYTJIcUxJR3BaMngwN0o4dEFja241djJFdUVHeGdGTFplOVY3cWRIamk0OEVHcEpRT3I1cnVuZmptRll0RGpyS04yTHUzaEpJYzREd0JydkhfLXlyS1liZjNrZXZIa2hCeXFjcG91UW9TVzlCbFc4MnN0QkZjUlhI?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币支付、结算和钱包接入场景继续扩展">Which Wallets and Crypto Exchanges Support Tether (USDT)? - RESIDENT™ | A Luxury Lifestyle Magazine</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币支付、结算和钱包接入场景继续扩展，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Which Wallets and Crypto Exchanges Support Tether (USDT)? RESIDENT™ | A Luxury Lifestyle Magazine</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 43.92</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Circle|USDC" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 19:54</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxNQ2RDaXRfejBOdmRtbDItckd3bkZ6dVBrNnhwcXdfbUt2d0RrUk81Zl9yRVMxQnZpZ00zcG9lTkYxV1dfbXdrekEzcndsT3B3YXlDU0xCbFhkREQzT2pWYmt4YmhOZkk4U0wzVkZtSzFJQS1jNW14aHpMb2lfSGc4S2ttMEwtU2VpSTVsSnJTd2g5V2RtOUFOYTZNdGdDa2xfeHc3N0hIVVlGQQ?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币监管和立法进展成为讨论重点">Circle Partners With Nairobi Securities Exchange to Explore USDC and Arc Integration - CoinGape</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：稳定币监管和立法进展成为讨论重点，涉及 Circle、USDC。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Circle Partners With Nairobi Securities Exchange to Explore USDC and Arc Integration CoinGape</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">USDC</span>
+          <span>score 43.82</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item positive" data-entities="Tether|USDT" data-sentiment="positive" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-04 02:49</span>
+          <span class="badge sentiment-positive">积极进展</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxOT2lHM3hNUWlwaHhVb2pYbGtFSW1jRVo3OER1VE40ak9LT2kwSi0yTThoTExMNnE1NnZFaXZ1VUxnMTJwazQzRk5sR19ZS1l0V00yODdlTWVHZDRETWpnVkFGSGhSUXhYWllPckZVb21QWUpNQmVjNW5ReVRrX25RZDg4NU8tenNjb0dtZS1WVHVidzhTM3lOeFRaeUQ?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币相关合作或产品发布继续推进">Tether integrated USDT into Morpho Midnight, al... - Pluang</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>积极进展：稳定币相关合作或产品发布继续推进，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Tether integrated USDT into Morpho Midnight, al... Pluang</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 43.15</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle|USDC" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-04 05:36</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE5BYTdrLXNWZE5UYzhJeENrQzFZRnhXTmNDRlNwQ05WMXNEbGtXbzY5LU9yTjhMcVpyaEotWE9sc0JyU1RjbVNyQVNwWVVwa3h6SVYzOExUV1NxTllycWRtZ0JLblozeVF3ZGdsekdhVnBfNjYtMVRkSTdn?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Circle readies USDC and CCTP for a post-quantum future - Crypto Briefing</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 Circle、USDC。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Circle readies USDC and CCTP for a post-quantum future Crypto Briefing</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">USDC</span>
+          <span>score 43.02</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Circle|USDC" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 20:00</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFBJRW5jOGNTeUZ2dDNoblJxQ2RUMnRlOHp3N0h0RkNseEQzc1dSZTVqaERZaDMyYjhILU9lNjVwUU4tVEVramEyVlZTWkpfMXU4OC1KeExPRkdHeFgwTDlvQ0o4cmRwQQ?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币监管和立法进展成为讨论重点">INSTITUTIONAL | The Nairobi Securities Exchange (NSE) and Circle Sign MoU to Explore USDC Use in Kenya’s Capital Markets - BitKE</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：稳定币监管和立法进展成为讨论重点，涉及 Circle、USDC。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">INSTITUTIONAL | The Nairobi Securities Exchange (NSE) and Circle Sign MoU to Explore USDC Use in Kenya’s Capital Markets BitKE</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">USDC</span>
+          <span>score 42.02</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Circle|USDC" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 19:38</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE5LamhkZ2hGVTlNVnFHX0pyRmNZaE55NEJYRVZRam1oNDE1aVVPTDdJOE5zazEyNDR6WUdTRzRyZnNmcXUwVEZiMlVaMV8waVRPWEg4R1gtdmhwMnpVSHRFaFVqNG93aWZOWXVRcEo4aXJ4dkxrTWl4VTR3?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币监管和立法进展成为讨论重点">Circle partners with Nairobi Securities Exchange to explore USDC and Arc for Kenya’s capital markets - Crypto News</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：稳定币监管和立法进展成为讨论重点，涉及 Circle、USDC。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Circle partners with Nairobi Securities Exchange to explore USDC and Arc for Kenya’s capital markets Crypto News</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">USDC</span>
+          <span>score 41.78</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Circle|USDC" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 19:06</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMie0FVX3lxTFBzQkpyX3Zubk1uakNQdHNhaVRIOThYbGxxQTBFNFljell6X0lyeHY4MXNDeEJfU0F0OVBlUzY4bW9JTTFKcjRtNDhlRHI2TDc1MGhDdmFOdklTSDUtWHJ2aENuS3B0dlNkQ2pxTE92WWRUaDRZeTZvdnNNYw?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币监管和立法进展成为讨论重点">Circle signs MOU with Nairobi Securities Exchange to explore USDC and Arc for Kenya&#x27;s capital markets - Crypto Briefing</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：稳定币监管和立法进展成为讨论重点，涉及 Circle、USDC。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Circle signs MOU with Nairobi Securities Exchange to explore USDC and Arc for Kenya&#x27;s capital markets Crypto Briefing</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">USDC</span>
+          <span>score 41.45</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle|Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-04 02:03</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiXEFVX3lxTE1PazZwMnNQNktvZVE1d04wQ3JwWWxQRVdseVlzdk0wdnhaUmd4Q3RRUUdtRjJLZVBNMDh1TXhjZWcyc0dVdU95cm53QWxiWFZPZ2hmelh4dEtjU1dv?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Circle brings EURC to Ink, extending crosschain transfers to its euro stablecoin - Cryptonews.net</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 Circle、Stablecoin。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Circle brings EURC to Ink, extending crosschain transfers to its euro stablecoin Cryptonews.net</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">Stablecoin</span>
+          <span>score 40.8</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle|Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-04 01:46</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxNTUhLUmU2anZjS1d2Smp6SmhWcXc3ZWktbk9sNHBJbnptMVpLbWhPSU9ad0RFbHlSRW9ySVRGVFhJZFlVa2drTjk1N19EUXU0anAwNGpkdTNYQ2Jia28tVnBoRWZ5QkxJMnJqLUtSRzRsYnRTa3c0bUpzeU9PY0NMcndjU0NFUUdvYlZreDQ5cGlVdDNEc3p4amdTTXVYS2J0UnFxUg?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Circle Brings Euro Stablecoin EURC and Cross-Chain Transfers to Kraken’s Ink - Coin Edition</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 Circle、Stablecoin。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Circle Brings Euro Stablecoin EURC and Cross-Chain Transfers to Kraken’s Ink Coin Edition</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">Stablecoin</span>
+          <span>score 40.62</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="USDC|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-04 01:28</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxNdVdDZEVSVGRWckZ2VF9xMlJsRlBDeGZZYzFSdjhZWmZhY0pFM1d5ZV8wQi1zam1xb3FZYU5kX0ZKQjJXUV9MMXNnckZKck5qUDMwZHFMaVdSNjVNZzhac3MzdFZmaC1WdGU5QjZkWDQ0MkxkWkZLY2dhZ3NGZm82QjZtMmp5dTA?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Aave App Adds USDC and USDT Deposits From Solana - The Defiant</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 USDC、USDT。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Aave App Adds USDC and USDT Deposits From Solana The Defiant</p>
+        <div class="meta">
+          <span class="badge entity">USDC</span><span class="badge entity">USDT</span>
+          <span>score 40.43</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Circle|USDC|Stablecoin" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 05:14</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQcHpTSzdLTUlyYWNKVEhZdHg3YjMtQjlLb0ZCbVhxY2cyRkZ1LXYwcHpka05lZ01iSlduQjJjdG1qcVNLSUFKRWlfbzZVaTA1QWg2a3pEek1BdzA3ZktrVmZVN1lXbWdjMmhQQXlzbm5aZWVNSThja0FYZVl6VmptWlRZSnAxU2hWYWVLd0xrdXhCa3BTS2w5d2FoV3hLbFFnTWlyTFVBOFJuc0hXUzU4RA?oc=5" target="_blank" rel="noopener" title="中文标题：欧盟 MiCA 框架下的稳定币合规项目继续推进">Circle USDC Holds 95% Of MiCA Stablecoin Market As Euro Tokens Stay At 1% - OneBullEx</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：欧盟 MiCA 框架下的稳定币合规项目继续推进，涉及 Circle、USDC、Stablecoin。后续关注合规、立法和跨境影响。</p>
+        <p class="snippet">Circle USDC Holds 95% Of MiCA Stablecoin Market As Euro Tokens Stay At 1% OneBullEx</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">USDC</span><span class="badge entity">Stablecoin</span>
+          <span>score 40.28</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle|USDC" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-04 00:57</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxOdnRyVTgzQkw1YVF6Rkh2RFYwdkQ4eW83X0JOY2Rnbmd3dmZVRWdpaDVPRG5iQU50QnVvOTJNeWhHYzRlMV9KOEJvNkFUN3o0Vk12OHp3Z25kbURBZ2ZKMXBkaUV0Q0lBMWs0THJQWjJfeWVYalNIU1FCLW1RVk15aWtDekVGeHZfUXNIanJSZk9LYnhBOFh4QWNuVmdnSVByX2pUN094RzEyc1ZYSmo2VUg3MGFDc21GNW5oVUNuY3A?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Seaport cuts Circle rating to Neutral, cites USDC circulation weakness - scanx.trade</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 Circle、USDC。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Seaport cuts Circle rating to Neutral, cites USDC circulation weakness scanx.trade</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">USDC</span>
+          <span>score 40.11</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-04 00:29</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE4zV3I2R2ozWGI2c3Vjc3pybHg4Szl2Zl8wUndFQlhMSlRqTFRJODFrR1BHN240aVBUcnowa05wSHl1V1J6Ri1HcEZuV1JfQmlfREVjdVE3LTUtMklTT0xaaGxjV0UzdWxwODFRc3pTS3VfVWJJRjk0?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">Tether USDT Live On Morpho Midnight: $400M Bold Credit Push - TronWeekly</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Tether USDT Live On Morpho Midnight: $400M Bold Credit Push TronWeekly</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 39.81</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle|USDC" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-04 00:06</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxNbUFlMkgtbHNjVWY5RlUza0xIUnFLRVpvNTN3TS1qWnhiUm5CZnB2MnV6RU44NlEyUmFjU1lZUFNSRVRCcU5qaWVEeHVsTGVteVFJWmNqeGZVRWFFdVVJT1NHQllpLWxyR1JwVkxuOUFKdlQ5UFpKVWVRRXYzN0FtWXVBVXEyVHQ3M2RoVnpoX2tmX1c0QnhEU3VuelJKQ0ZqWC1QaUpNelo2SWFGOV9xQk9fbFFGSWhCVDI1ZU1BcHNWNE81b2c?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Seaport Global Cuts Circle Rating, Cites Weakening USDC Circulation - Benzinga</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 Circle、USDC。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Seaport Global Cuts Circle Rating, Cites Weakening USDC Circulation Benzinga</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">USDC</span>
+          <span>score 39.58</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Stablecoin" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 20:05</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMingFBVV95cUxQNmNNclMxUmNZOTFRVmQzR2FzR0JVaGNiUmRqRDIzcnA5aE5CekpqNjNxTEtFaEtjdVlEbERvNkUxZ2JQd2VLR2tfZktBbjVzeDdiQ1g0QU5QSmJremRSOExqUDh5bndXTV9zSTliMl9yMGxDcHVFakhyN3RmZ0hKYVFRRW5RRE1SWVpZUzZKbGc4bVdjdUdaa0xqTFp0dw?oc=5" target="_blank" rel="noopener" title="中文标题：欧盟 MiCA 框架下的稳定币合规项目继续推进">Stablecoins: The Dollar Crushes the Euro Despite MiCA Regulation - Cointribune</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：欧盟 MiCA 框架下的稳定币合规项目继续推进，涉及 Stablecoin。后续关注合规、立法和跨境影响。</p>
+        <p class="snippet">Stablecoins: The Dollar Crushes the Euro Despite MiCA Regulation Cointribune</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 39.56</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle|USDC" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 23:35</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE9DWXoyNXFfWFRPdk5IbFQtYmRudFA2UFctUmtaVnZqS2VsNFlWQW5fSC1ZcHZCOUc2ZTVHTkd5MFFYNk50VmxTRVZCQmQ0S216Wld3d0RPS2JPSUVzdjdLV2ZUMWFsa0ZJa3dtZ0VQWGpjaVgzclE?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币支付、结算和钱包接入场景继续扩展">NSE Taps Circle to Study USDC Funding, Settlement for Foreign Investors - BigGo Finance</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币支付、结算和钱包接入场景继续扩展，涉及 Circle、USDC。后续关注支付结算和应用落地。</p>
+        <p class="snippet">NSE Taps Circle to Study USDC Funding, Settlement for Foreign Investors BigGo Finance</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">USDC</span>
+          <span>score 39.25</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 23:31</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMinwJBVV95cUxQZVMwazhWVUxsWVV2UFk1OWVqYkVhb3U1TVc5cElBUDlBcUhhMnloXzBMaWdHUDExcmlvcFdJTW9kbkVNUl9yMDdTd1BBeWx5cl9GNzZOVlBGRXV4eS1yaFQ0eGlUZXlvVklHcmlCeE5zVUVRMlJwdUphNDV1RWdDeDVQWHJ3aDlPQmhhMG9hcmZLSTRCYTB5bnBXTndKLUc2aUV1bW8xQmFkTl9Od1hGdkZxbEdiWXh5WS0yS2tmWTlWYjVfVHdaNEstVC1GOEwxRUt1RWhwSUpaV095Ym5WTUZ4R1NVd1loSW8xWEZXcjFKckxRaTg5RlE4NWM5UnI1STRGcFAweDZuSTlXSlo0Ry1MN2VUMFFLUHFER2R5UQ?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">Tether (USDT) Price Today | Quotes &amp; News - Moomoo</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Tether (USDT) Price Today | Quotes &amp; News Moomoo</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 39.22</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle|Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 22:37</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMi5gFBVV95cUxPeVhWYnpVV1oyMXNGZzNjb1dseHhpWVVfSE9SeVp5ZEZzUURXSlNZSGlWbE4zNm5aT1NxNlMwQ0x0eUxTU0ZXZEt3dGk2ejNGOWdOYm44bmhFMEJsbDVYWWowTlE0NVJXWmxHZnZ3TWwxUnhsemFBZUNlU3dXUGNfTkxJNEtPSDZIZnRxNjR0MWRJTEtRM3U1cDVGYzU1dEQzZVc4Ymxoa0FEbW9fTnloUlREaDZDc1E5VWRuZjdPSTRBRVVqUGVfZndVMU53WWFlUzFFbjlCTnB5TXdQTl9HTlRfSmw2QQ?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Circle and Kenya’s bourse to explore stablecoin and blockchain use- Bloomberg News - TradingView</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 Circle、Stablecoin。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Circle and Kenya’s bourse to explore stablecoin and blockchain use- Bloomberg News TradingView</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">Stablecoin</span>
+          <span>score 38.65</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item positive" data-entities="Circle|USDC" data-sentiment="positive" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 19:28</span>
+          <span class="badge sentiment-positive">积极进展</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxQd1JzellaSnNPVks5dDYyZ1gybFJnVWdfMzZQSzRFUWw3aHhsR0pMZFQzbzRQeE0xSVFJQW1RX0dFQnJpcWJWMUdOM2hRZ2dmS2g0U21EaU8zX1hzOEdzOTZZNW9OVWNmV21zcFEyUEFVQUZ4ejg1TzREV0dxaXdZRVlGWkp5RjJHQXhub0hKUzNZTnBQaDJQUU12cDVvWnBfVy1lUVhoVUZXT1BMZHpDSmR3TUNGWW0zemRzVlJXeTFrVjFDeDFYZw?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Seaport Global cuts Circle Internet stock rating on slow USDC growth - Investing.com Canada</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>积极进展：USDC 生态和 Circle 业务动态受到关注，涉及 Circle、USDC。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Seaport Global cuts Circle Internet stock rating on slow USDC growth Investing.com Canada</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">USDC</span>
+          <span>score 38.56</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 21:14</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMi2AFBVV95cUxPclhKa3J6SGpjeFRWM1hOSmZBcUExLXNEUmw5Vmxya1RJN3gwMGhGMTJYNnVDUkFFRVMtSllDLVhfR0plVVdMX1RqeEU4d3U2QU9CZnBhek5yWEY5eWpuYXVHZzktT0stSkRGSWlPT1Bna2d2QzUyUmg2ejRldTFlVVkyaEtNZk1jTEtoZkl2dzZvTF82eWkwd1ZuVUxKc0NQN3R5eGNfb2ZraHNQTkdJZG0zZEV1cWl2bFphLWRRNzYwMmhUeGJYUGJOOWRWenlka1BGTE1IU3U?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币支付、结算和钱包接入场景继续扩展">Binance Pay, DK Bank and Tether Sign Non-Binding MoU to Bring USDT Payments to Bhutan&#x27;s Merchants - Disruption Banking</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币支付、结算和钱包接入场景继续扩展，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Binance Pay, DK Bank and Tether Sign Non-Binding MoU to Bring USDT Payments to Bhutan&#x27;s Merchants Disruption Banking</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 37.79</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="USDC|Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 20:19</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxObUIxWW51TmZuM2k0dkpyZTVsYy03SGZ1UUpLTHlLRFlidTllRXAzWEZHeXhjallJSFQ0MnUza21lekhaYlNVbmFYa0RzYnlzUEhjM0hLOEl1eHU2UGlFalVMZmhsY0U4MU5PYmhWcTRUcm1wSU9QNE1vdnl3WEFxMDFqeFFIUkw0SFQ1WEoteFdZNWpPYzlZbQ?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">EBA’s report says USDC is 95% of EU stablecoin market cap. Is it? - Ledger Insights</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 USDC、Stablecoin。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">EBA’s report says USDC is 95% of EU stablecoin market cap. Is it? Ledger Insights</p>
+        <div class="meta">
+          <span class="badge entity">USDC</span><span class="badge entity">Stablecoin</span>
+          <span>score 37.21</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="USDC|Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 08:00</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rQi12U0llc3ZCcHNxc1RIQnA3anYtdWNhYXByNE1Gbm1kenhVcE1yVklpQkhJRDFselpJb19CRGNPU0JVaVVPYkhQRUtHdnJ3UElCWUdBeDBQUQ?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Convert 1 USDT (Tether USDT) to USDC (USD Coin) - Bybit</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 USDC、Tether、USDT。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Convert 1 USDT (Tether USDT) to USDC (USD Coin) Bybit</p>
+        <div class="meta">
+          <span class="badge entity">USDC</span><span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 37.01</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle|Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 19:46</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE5fVFk5XzJiUU9pWHEzbWFFWHpuSDdSVjdBZGlIU19jek9UczY1UndaUjJ0Tzh2NlRpaFR1aXNwOHo0aW8wc1pNSjJYVWNMbTRKVjhmSFFFN2ktd1N1WTZUZmtFX0RMYjdtSXBZ?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Fed Stablecoin Delay Puts Coinbase and Circle Stocks in Focus - cwibc.co.id</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 Circle、Stablecoin。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Fed Stablecoin Delay Puts Coinbase and Circle Stocks in Focus cwibc.co.id</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">Stablecoin</span>
+          <span>score 36.87</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle|USDC" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 19:34</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxPd3lENmlMTGZHb0h3Mmo3S0JSS25aRk9ZT25nT21pNklXdHBBNUdMby1ZUXNoSTJSdFJ6M0c4RzRYRW1OTWNsN3R4NHAxd0FYbm9wMzAzV0ktcHcweUtac3JWVWtla0tkVHRDUW10SHJJU3NzRDY2TUVYUEN0bDVQUGVhV2JvUS1taVRaamNZTmlhNUJac1hNcFhCX1FTaVpq?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">NSE and Circle explore using USDC for Kenya’s capital markets - TechTrendsKE</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 Circle、USDC。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">NSE and Circle explore using USDC for Kenya’s capital markets TechTrendsKE</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">USDC</span>
+          <span>score 36.75</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle|Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 19:29</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxQbGlJT21JcnBvcUhfcUoySzJPRURrRVlZWGVaVW1penIzWjN0T0JYakZJdDRzMng2RWVWV0REQUdXZDlZeVNIUDJqSi12NThKaS1nUzZBZGhJalFPaUp2N2g1Zy1TMW1UYlZ3R19XdlRSSkp1V3ZlSjNkSEhBbFBVZnREU2tKcFowUHlNa0pNSXNwQ3VMZEhjNUZoWk9sUDE2RE5rQUpyd1RIc3VlVHc?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Circle and Kenya’s Bourse to Explore Stablecoin and Blockchain Use - Bloomberg</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 Circle、Stablecoin。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Circle and Kenya’s Bourse to Explore Stablecoin and Blockchain Use Bloomberg</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">Stablecoin</span>
+          <span>score 36.69</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 19:25</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxNbmY3RzJhZjRKdl83QXFVQ1c4bUNqcVl6a1g1dmhQM2pqbzVSeXhEZTRLUVg3UlBKUEZOR2gwVEt5cUZGTm16b0RRaldTb3dfc2pXbm5zMm1jWEdSRDZTcGpNYnhPcDgxUWJYOVJwd2s3bkJoMDFHV0lyUjlrV2pPVjkyQ3JDSVJ0OUZEODZoSDhNa2NWbVg2RzFNdw?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">Tether’s USDT is now available on Morpho Midnig... - Pluang</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Tether’s USDT is now available on Morpho Midnig... Pluang</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 36.65</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 19:08</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE04UncyUVUzS0h6NGFhQjg5dG5fZDJGUzFTbnRRUHF1RGpXQnJQQVloVzhVbzkzM1ZSSHZQNXNENUdyLS1rcWVQa3I3dGNYRUNkelFvRHNUc1JMUGZlRTFDNkxZMWpheG4zQVlKM0tIaTN0dXVzcnc?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">Tether’s USDT goes live on Morpho Midnight for fixed-rate fintech lending - Crypto News</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Tether’s USDT goes live on Morpho Midnight for fixed-rate fintech lending Crypto News</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 36.48</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="USDC|USDT|Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 07:07</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE5GSXhsRUpKa2hzeGpzM0dpd2FHbnNuY3Y5d3RnN3BDcGQwZl9PWUM4OTg4dnhXUExYU3VvSFNLY2FqT2xuaE9HRkllTk41ZWZTUzR0NjM1dldlUQ?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应量创出新高，稳定币需求仍在上升">Aptos stablecoin supply tops $1 billion as USDC and USDT surge - Cryptonews.net</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应量创出新高，稳定币需求仍在上升，涉及 USDC、USDT、Stablecoin。后续关注供应、流动性和市场份额。</p>
+        <p class="snippet">Aptos stablecoin supply tops $1 billion as USDC and USDT surge Cryptonews.net</p>
+        <div class="meta">
+          <span class="badge entity">USDC</span><span class="badge entity">USDT</span><span class="badge entity">Stablecoin</span>
+          <span>score 36.46</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="USDC|Stablecoin" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 10:33</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE9xZnJVeEpiNmRXYkgzUTlBSUE0WC1YeXdpd3BtejljQnBwdFhQMTRNd0lrZmhoVVVrUXJfakozMkkwVkdoWTFXOVY2enduOWhSaHltSnEzLWl0QQ?oc=5" target="_blank" rel="noopener" title="中文标题：欧盟 MiCA 框架下的稳定币合规项目继续推进">EBA Report Finds USDC Holds Over 95% of MiCA Stablecoin Market Value - Cryptonews.net</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：欧盟 MiCA 框架下的稳定币合规项目继续推进，涉及 USDC、Stablecoin。后续关注合规、立法和跨境影响。</p>
+        <p class="snippet">EBA Report Finds USDC Holds Over 95% of MiCA Stablecoin Market Value Cryptonews.net</p>
+        <div class="meta">
+          <span class="badge entity">USDC</span><span class="badge entity">Stablecoin</span>
+          <span>score 36.11</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item positive" data-entities="Circle" data-sentiment="positive" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-04 03:28</span>
+          <span class="badge sentiment-positive">积极进展</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE9nYVBDVkhBdUNoa3RrWVJXeFlvbU14ejJ1N0J6bTl0SUZRakF6VWZvMUdoSWlaeTR5X2lUWTlyNGVaTUl2T29CTUJ4UGRuQ2Fwd0hBbFA4NlVCLWgxd0Z3cFpocmpDQ3doNnBJbF9LOHozZkQ3RkF3ckdnM1ltMGs?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币相关合作或产品发布继续推进">Circle Launches EURC on Ink Network - Wisevoter</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>积极进展：稳定币相关合作或产品发布继续推进，涉及 Circle。后续关注USDC 生态和机构采用，后续需结合原文链接继续核验。</p>
+        <p class="snippet">Circle Launches EURC on Ink Network Wisevoter</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span>
+          <span>score 36.06</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-04 06:01</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMi9gFBVV95cUxPbmMxSHktQl9SdnB1SHlFUHYya2poSkhpNTg2WEExbkJDRnU2TlZZd1NFQ2pQWlhtcURYRW00WktLbXRjdFFnXzRnQnNQU2I2TTd3Zy1hZm9NZ1dya0lzTUtMNzg1MW9Ba2FqR1Q2MDQxRTlIcnBUV3E2enJmYXBuV1Z3SEhObXBLdTd2RWNUcm5IbHBYVlQ2SUQ1Q29IUXU3cTZSb3ptZUltYk1mTjRWX1dWRHh4VHpXeUpnUWYyRXVZUGwzLTY5Q1M0cnpvcE5IMW1jNV90cHVqX180YVdhQUlGYl83R0RBZldZNkxKdlpKdko5cEE?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币相关海外讨论出现新动态">TRON Academy and Blockchain Chicago Host Workshop on Decentralized Finance, Stablecoins and the Justin Sun Prize - The Block</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币相关海外讨论出现新动态，涉及 Stablecoin。后续关注市场叙事和后续进展，后续需结合原文链接继续核验。</p>
+        <p class="snippet">TRON Academy and Blockchain Chicago Host Workshop on Decentralized Finance, Stablecoins and the Justin Sun Prize The Block</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 35.77</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item positive" data-entities="Circle" data-sentiment="positive" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-04 01:12</span>
+          <span class="badge sentiment-positive">积极进展</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE9jNEd5TklLR3pTRFU1VVFWM0ZQYkVfaEtRdHFpaFozUTdWWll3Wi1rcEVkT0ZyS2NENlFRNDVzWnpXa01Ba3o1dWlpYzNSOHZIb0RCaDh4SVVncU41aUJnbUE2MmZxakNuWl8xMEl5U0VSRE5jQThQNw?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币相关合作或产品发布继续推进">Circle Launches EURC, CCTP, and Bridge Kit on Ink Blockchain - Blockchain News</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>积极进展：稳定币相关合作或产品发布继续推进，涉及 Circle。后续关注USDC 生态和机构采用，后续需结合原文链接继续核验。</p>
+        <p class="snippet">Circle Launches EURC, CCTP, and Bridge Kit on Ink Blockchain Blockchain News</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span>
+          <span>score 34.63</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Circle|USDC" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 08:05</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxPanRLTk40bWNHUFlyd3FxdDI3c2xyY3F1blhtcW9WTUlTa1R1NnN1NWY4X21uN0VyQ000SlRMNWJoXy1rQ0p6WHNvSF9xQWpyMXBmVGpjZnlYSmJQOHBtS3VGNVcyVmwydDQ1Y1BuU0ZXeEdYa24tOUgyOEMxWEpybDI5MDk1cXRBTzhjQUdPSTQ?oc=5" target="_blank" rel="noopener" title="中文标题：欧盟 MiCA 框架下的稳定币合规项目继续推进">Circle’s USDC held 95.03% of observable MiCA-re... - Pluang</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：欧盟 MiCA 框架下的稳定币合规项目继续推进，涉及 Circle、USDC。后续关注合规、立法和跨境影响。</p>
+        <p class="snippet">Circle’s USDC held 95.03% of observable MiCA-re... Pluang</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">USDC</span>
+          <span>score 34.57</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-04 03:50</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMifEFVX3lxTFA0bnIwMVZQOW9FQmR5MElPS0twcTZIRmc1SU0wZHhrb0F1RG9vdjJUell1T2oxOGhfbERPcEVHOHZQRndyZHk5aGlXaVUwUUdRNVN2U1E4cmdxc2tDREpOTC1Cenp2RXN2RTRmNFlFMXVkVS1pd2Q2RHBRb3E?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币相关海外讨论出现新动态">BIS: Stablecoins strengthen the dollar but push yields the opposite way - Cryptopolitan</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币相关海外讨论出现新动态，涉及 Stablecoin。后续关注合规、立法和跨境影响，后续需结合原文链接继续核验。</p>
+        <p class="snippet">BIS: Stablecoins strengthen the dollar but push yields the opposite way Cryptopolitan</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 34.41</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 15:46</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxNaEtKM08wRVplek5PU0pLY0lVcWRVdGE2RDNxWjAwQXBOZ1hjcVUwY3lUZFhTS0ttMWE0endFTUZYUm56dmJ0blFKT2gyanNzbl82MVl6TExndkxyRUEyVDk4RG43cmJIenIyY1ZpSWJ2Z1JNSmQ1d1FFVXRXR3NsTXdCU3RTZmZyVjRWVWtHN1VNdF85OFpNMFZjTjNrbDdpVGlQU2dlUGI5cC1ScllWWUNWNlJSekE?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币支付、结算和钱包接入场景继续扩展">Binance Pay, DK Bank, and Tether sign MOU for USDT payments in Bhutan - The Paypers</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币支付、结算和钱包接入场景继续扩展，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Binance Pay, DK Bank, and Tether sign MOU for USDT payments in Bhutan The Paypers</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 34.37</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-04 03:25</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTFBHMlhDNUhFb3IxM2pPMVVfSXh3Qmkyb2pJZXpuQm50WFRKVjhwd25iamRFcXo3M1Bnem04eUd3WlZTb0s5QlhGWE1nR200VU1xUGd4elh0bzdwYUZuUU53c3NQcnBVZEhnSUxLU0tsT2xTWUJGQ3c?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">Russia Moves to Scrap 22% VAT on USDT Trades, Retroactive to September - BigGo Finance</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Russia Moves to Scrap 22% VAT on USDT Trades, Retroactive to September BigGo Finance</p>
+        <div class="meta">
+          <span class="badge entity">USDT</span>
+          <span>score 34.14</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-04 03:23</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE1vX2lvVFkxOXpkb0NteURobnNMZDd3cGZEbXM3OHZJZl84NXE2RDJJV2xaYjNuMWoweUoyXy1OcFBoZmE4amxBemVlbjhseDVaQUJINUJseFlDUQ?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Circle Internet Group Shares Fall 10.3% in 24 Hours - www.tokenpost.com</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 Circle。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Circle Internet Group Shares Fall 10.3% in 24 Hours www.tokenpost.com</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span>
+          <span>score 34.12</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-04 03:19</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxPQUpkd0VZc240ZTYweXd5Zk5qQzhSZTU5amZqN3ZFa2JCYzh2X1lWemdZbm1IY0NQY1dVMVB0ZkRySGZ1QVB5Z1FscjAwbUxiRWZZN0ZjOE9Dc3dIVll1Qlp4eUtoT0hVeGY2MW52bl9aeDh2b3VpWjFWTXFyT202a2lDQWRSYWdyQlJrMTllSFFMNzhENUtIc09VeHFIN3pyY01WNFF5aHhOQzZUdWJTTUNGbjBDaVlBU2RTakdCRQ?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Circle (NYSE:CRCL) Stock Sinks 8% as Crypto Shares Retreat on the NSA&#x27;s Post-Quantum Call - Kalkine</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 Circle。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Circle (NYSE:CRCL) Stock Sinks 8% as Crypto Shares Retreat on the NSA&#x27;s Post-Quantum Call Kalkine</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span>
+          <span>score 34.08</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Circle" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 19:06</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMi3wFBVV95cUxNeTFSMUFnMzlaSzU4WDFuTERmQlhJb0xuMngtYUdNdUxQX1VrZUViaVdHajZpUDRKaXh1ZVJLaFJ3NHNvdWF2ZXpGNUZWZ2FlTjJFYWhaM2N1c1I1eERKZExzMWM0S0prN3h2UWN4cnl4Xy1pMDR0ZlFNdTNHaUEyZFpueFBqLUJ3UWotbWxiZmoyVG1ZdV9YdFB6RDl1OVp6THplcmhNYlg4RE1qUzE4dnZRX3haMFZmNlRxUlFBUkE1bkYtNDk4YS02dUtqYmY5RDB5ZGFNQjljT2lHXzBB?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币监管和立法进展成为讨论重点">Nairobi Securities Exchange and Circle Collaborate to Explore Onchain Infrastructure for Capital Markets in Kenya - Circle</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：稳定币监管和立法进展成为讨论重点，涉及 Circle。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Nairobi Securities Exchange and Circle Collaborate to Explore Onchain Infrastructure for Capital Markets in Kenya Circle</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span>
+          <span>score 33.95</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-04 02:44</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMingFBVV95cUxQYmtfeGE0UXJySGhwOERTOTZELUpYWmFuNVZXbFBFMDZqSm1PWk0xWE9hZmVXdHR2Rk5sYU5PV2NzRW4wQ0JZazFXTjZheng0ajBUem1ZbTRXbWo3aVNsRUxzckUwWnpHanZtV0YxNmdCb1NKWjFFQnlyMXdOdmo5VU1ZZXhsS0RPS1JuTXhWb0hrM3loUXB1QXNIZnRvZw?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Crypto Stocks Crash: Strategy Falls 17% as Coinbase and Circle Slide 12% - Coinpaper</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 Circle。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Crypto Stocks Crash: Strategy Falls 17% as Coinbase and Circle Slide 12% Coinpaper</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span>
+          <span>score 33.73</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-04 02:43</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE9MRDZXUHEzLXl2aWI0NUpJQ3VrZ3pRbmp3aDZYZjB1aTJ3clVIZHMxcWNVdlREOVh3bjE1Sjd2Z203ZkRFM2pVQ1J6UV92ek1oZTlEUFEzRlgxZw?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">Russia drafts amendments to scrap 22% VAT on USDT trades - Crypto News</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Russia drafts amendments to scrap 22% VAT on USDT trades Crypto News</p>
+        <div class="meta">
+          <span class="badge entity">USDT</span>
+          <span>score 33.71</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 14:04</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxOZDR6M2RMcHdjU1kyZDM3SUJsTGEzNXBpOVJBMnVTRDJ3QzI5enQ2Ukc5Q1BvcUJVenRGaS1uT2ozVUhFc2VOOGZaQlA0T1BzcTg2d2x3S2VvWkU0ZW96VHM5dFdkTG5EYUt4cEx4VWtTeGpYR0VNTnJIaHpKVkduR3BFb3N4UFZVRHlzdFdZX1gySDM1SXlhQjdYdnNxTmFfOHVhT0hxb0Q0aVo5bHVNWlAwZ2dUQ1NaUWtXXw?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">Tether USDt price: Tether increases Elemental Royalty stake - AD HOC NEWS</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Tether USDt price: Tether increases Elemental Royalty stake AD HOC NEWS</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 33.31</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-04 02:04</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE5WWk5waGxCQl9Oc3RvT2hhTm50QUlQU0xKN3ZTc2duUlpSODh2OExWZXhEcmJIZ2VsM204M21yaFN4RXBzTFhBMFRQYWQ5SHJLbERya2VTY0E?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币相关海外讨论出现新动态">BIS estimates 67% to 75% of dollar stablecoins are held outside the US - Cryptonews.net</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币相关海外讨论出现新动态，涉及 Stablecoin。后续关注合规、立法和跨境影响，后续需结合原文链接继续核验。</p>
+        <p class="snippet">BIS estimates 67% to 75% of dollar stablecoins are held outside the US Cryptonews.net</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 33.3</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-04 01:21</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxOT0NuZ0FVbjFRaTRmRmtJS2FXNW91VUNrWU1vYXU2SkZ6NHc1LW5vX0RRVjhUa0kyc3lURDdtQ0JPa19MY1FucWtIbnh4RDkzRm5zSFhZLVBLZVJERmVlUEszQklVbGhUTktvdUc2aVZaRmwzWENuMnJvcUZ1WnNIZ1lJWG5vNFRfQnhxaHFHZTI3eHdDWGFYaWk0YTM4ZGhvV3I3Uk05MVFLQjl0?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币相关海外讨论出现新动态">Who gets paid when stablecoins reach Jamaica? - TradingView</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币相关海外讨论出现新动态，涉及 Stablecoin。后续关注市场叙事和后续进展，后续需结合原文链接继续核验。</p>
+        <p class="snippet">Who gets paid when stablecoins reach Jamaica? TradingView</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 32.86</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 13:10</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE5tWS1MeHl5TFNNRnJTTjVrT3hUVGJPbHo3NGNtVl82SWxQcXo2ZWRsc29FQmtJSEFDeWFKdnVTajRFdGNJZUlGc2RMODhRWGstbXV6cUl4VTNzMWxXOGl1SzRPdXpnRmxKRDgzbVlQREFHc3Q5?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">Tether: USDT Live on Morpho Midnight - Blockchain News</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Tether: USDT Live on Morpho Midnight Blockchain News</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 32.74</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="USDC" data-sentiment="risk" data-platform="RSS Feed">
+        <div class="meta">
+          <span>RSS Feed</span>
+          <span>The Defiant</span>
+          <span>2026-12-03 20:49</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://thedefiant.io/news/defi/plume-s-pusd-rebounds-from-89-5-cents-in-rooster-pool" target="_blank" rel="noopener" title="中文标题：市场关注稳定币储备透明度和赎回稳定性">Plume’s pUSD Rebounds From 89.5 Cents in Rooster Pool</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：市场关注稳定币储备透明度和赎回稳定性，涉及 USDC。后续关注供应、流动性和市场份额。</p>
+        <p class="snippet">The pool’s latest recorded swap was below $1 at 7:10 a.m. ET, before Blockaid said the liquidity issue had been fixed and USDC redemptions remained available.</p>
+        <div class="meta">
+          <span class="badge entity">USDC</span>
+          <span>score 32.42</span>
+          <span>@The Defiant</span>
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Stablecoin" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 15:57</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE1GV2YwcnZDX2xVUU5Odk5lZEtZbnJpU3hjYWdLbWRFS25UUGxJaEt5MVdGQWloS0tSdmNJMlhEbUp4cGo1Q0o1SHMyZlp3Zi00d2Y2YjZybHNKcG9ORnRkdUs1dWJPZ1lOZV80bFBKemI5LWR4amc?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币监管和立法进展成为讨论重点">Indonesia&#x27;s 300 Million-Person Market: The Keys to Commercializing Stablecoins Are &quot;Regulation, Religion, and Existing Networks&quot; - BigGo Finance</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：稳定币监管和立法进展成为讨论重点，涉及 Stablecoin。后续关注合规、立法和跨境影响。</p>
+        <p class="snippet">Indonesia&#x27;s 300 Million-Person Market: The Keys to Commercializing Stablecoins Are &quot;Regulation, Religion, and Existing Networks&quot; BigGo Finance</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 31.98</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="USDC|Stablecoin" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 03:35</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTFA5NEZzZkhERVFISFppN1VDMEVmZUpkVE1xMzhjbWlhSUVmNlZUY2tHWjl4ejNQZDEwZEEybEozNnZQQ2ktcmxBZ1NsQ3VoYlZ5U1dTTzZzOGJIbVVfdy1jTzJWT1R2QkxBYjJFektXZXY5QjNQLUE?oc=5" target="_blank" rel="noopener" title="中文标题：欧盟 MiCA 框架下的稳定币合规项目继续推进">USDC Captures 95% of EU&#x27;s Measurable MiCA Stablecoin Market as EBA Flags Data Gaps - BigGo Finance</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：欧盟 MiCA 框架下的稳定币合规项目继续推进，涉及 USDC、Stablecoin。后续关注合规、立法和跨境影响。</p>
+        <p class="snippet">USDC Captures 95% of EU&#x27;s Measurable MiCA Stablecoin Market as EBA Flags Data Gaps BigGo Finance</p>
+        <div class="meta">
+          <span class="badge entity">USDC</span><span class="badge entity">Stablecoin</span>
+          <span>score 31.75</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Circle|Stablecoin" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 03:23</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE42aG5DaGE0REZoM1BteXpBSG9uVGlkRlBxaTI2X3F1M0Z1Z3pFaEd1d01vRHM2TW00SkdITkVNSEMwa1RBb0tvX0c3bWw3NVdPa1Fndm5RTU8?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币监管和立法进展成为讨论重点">COIN and CRCL Stock Outlook as Fed’s Bowman Signals GENIUS Act Stablecoin Rules Delay - Cryptonews.net</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：稳定币监管和立法进展成为讨论重点，涉及 Circle、Stablecoin。后续关注合规、立法和跨境影响。</p>
+        <p class="snippet">COIN and CRCL Stock Outlook as Fed’s Bowman Signals GENIUS Act Stablecoin Rules Delay Cryptonews.net</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">Stablecoin</span>
+          <span>score 31.63</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle|USDC" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 11:05</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxONWw3TUhpXzlxcjJjaUgtNTZyZmdLaVFGV2lfQzh5empZSW5IaU4zQVcwVmtHZEc3ZWlGclA4WFhlV0VSZXNhWVJIOGd2R3dRVWwzYTkxS2VSdjJxWW1fV1RoXzY4WXdSMFRCdmE3VndyUW43Ti1tUjdtYVZoTGxqc1h0Q0JuWVg1Q2hITHpocUl3aWp4?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Circle Brings USDC, EURC to SAP Customers through SAP-Backed Tereina - CoinMarketCap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 Circle、USDC。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Circle Brings USDC, EURC to SAP Customers through SAP-Backed Tereina CoinMarketCap</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">USDC</span>
+          <span>score 31.44</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="RSS Feed">
+        <div class="meta">
+          <span>RSS Feed</span>
+          <span>CoinDesk</span>
+          <span>2026-12-03 14:46</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://www.coindesk.com/markets/2026/12/03/japan-s-next-technology-has-sold-1-300-bitcoin-in-eight-days-to-pay-for-ai-work" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">Japan&#x27;s Next Technology has sold 1,300 bitcoin in eight days to pay for AI work</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">The Nasdaq-listed company sold at nearly double what it paid, took the money in tether&#x27;s USDT and says more sales may follow.</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 31.04</span>
+          <span>@Shaurya Malwa</span>
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 22:25</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMi3AFBVV95cUxPNnozTXU1alhQR3FMcVFvNndTSlgxUmc1Z2Q5ektpS2wwZXUweWp4c1RWRXhORm1sbjlRZlBNNG9HcExvb2ZWWmpHbmtkUkNBbWFuRnl6eXRGcU1GRlpISHF2UENJTVp2dFNoMzE4dml1QnRacGNVWnpTMDJyRVlCWll3NXJtYURiVUlIQzJOMm9qNVhGa1gtNC0tUWpnRXlZVW52NWgxY0NKNDZPUmx2dXFaaTRjQnJUY0QzdmhHM2trX2NMaVJudzYwUmljUVpiQ1ZhQ3dzSi1EVTBt?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Strategy Sinks 17%, Circle Down 12%, Coinbase Down 12% Premarket as Bitcoin Slides - TIKR.com</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 Circle。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Strategy Sinks 17%, Circle Down 12%, Coinbase Down 12% Premarket as Bitcoin Slides TIKR.com</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span>
+          <span>score 31.02</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="USDC|Stablecoin" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 02:13</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFA1ekNSUE45T09yRkpOVXRfbGpNZVVtQWZwSGVhRl80Qm5aUzNPeW9lS2gzQ01abkdjOTNpYzBCSjc3RzEwSkV0TGVOeVBCSkU3cmRHYi1icVE1UHdtbk5OWHJiTGFLZw?oc=5" target="_blank" rel="noopener" title="中文标题：欧盟 MiCA 框架下的稳定币合规项目继续推进">USDC holds 95% of the EU’s tracked MiCA stablecoin market - Crypto News</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：欧盟 MiCA 框架下的稳定币合规项目继续推进，涉及 USDC、Stablecoin。后续关注合规、立法和跨境影响。</p>
+        <p class="snippet">USDC holds 95% of the EU’s tracked MiCA stablecoin market Crypto News</p>
+        <div class="meta">
+          <span class="badge entity">USDC</span><span class="badge entity">Stablecoin</span>
+          <span>score 30.9</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 22:05</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMifEFVX3lxTFBMSjhsVUtSRkN3WXkzQmdtR0JYQ1p2bWk0SWFYdldtOWM2Z0J4UlZJeS0zZktPVThvSGhrOHdkVmVGTXlzTlJ4Z2VUWlpBX0pYU25vN0R3bWoyREVRVWM4cmpvWTRjOFpPS1N2N09RX1lkSi1JaHpWSmJRdm8?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币相关海外讨论出现新动态">FDIC: insurance fund shouldn&#x27;t rescue stablecoin banks - Cryptonews</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币相关海外讨论出现新动态，涉及 Stablecoin。后续关注市场叙事和后续进展，后续需结合原文链接继续核验。</p>
+        <p class="snippet">FDIC: insurance fund shouldn&#x27;t rescue stablecoin banks Cryptonews</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 30.82</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Stablecoin" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 05:49</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMirAFBVV95cUxOOTRIM0dNUEdDOF9BNVh4enhIeERfQWNkOHhYcm9uZWwtckZMaFF1MWZKTEViZXRuT1J1QVFldEw1TXJ3WWdVN0t5ZWgtV0RhUEJDQkhhZERIRE5jLXBUVEFVMTdxSjV0c1FTVF91VWlLaDhTVUpfWnU4elNRQ3ZoUG1uRS1nQjE5U0Y3V3h3dXEwS1RuSkFkMTZlYmhNQmxPV3haTC1sNi1PUmx2?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币监管和立法进展成为讨论重点">US Stablecoin Regulation: The Race to Meet the GENIUS Act 2027 Deadline - FF News</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：稳定币监管和立法进展成为讨论重点，涉及 Stablecoin。后续关注合规、立法和跨境影响。</p>
+        <p class="snippet">US Stablecoin Regulation: The Race to Meet the GENIUS Act 2027 Deadline FF News</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 30.65</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle|USDC" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 09:10</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMi5wFBVV95cUxPcDVFWmdKQ1BTNk9Yc01PSm1kYVFYNDhabHpPaW93aG4zaEZFTFJ0MXF0RFV5eWdzZ0E0V3dMXzJOLUdOa2VLZmg1WDdtczVqVVlOd1pHaWJRZlhVeVZVWXczV0pia0wtd1RfcS1EVUQ4eXd0YVNMVGYxV3ZRdndMd21zN2g4SFIxU1lPSXZGX2Zoa0toejJ5djNkVXFrdk1Way1WY3k4Z0lOVURudzduNXhvLXdnRE5GSFdwanl2Q2lpR21yWHQ4TzJIY3FYQWFYc0Y5WTVjeHIzZlcxazkxNjk1NDM5dHM?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">What Is Circle Internet Group (CRCL) Testing In Africa With Its USDC Push? - Simply Wall St</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 Circle、USDC。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">What Is Circle Internet Group (CRCL) Testing In Africa With Its USDC Push? Simply Wall St</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">USDC</span>
+          <span>score 30.24</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 21:08</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxQM3ZIRDNDa21jSkZUUHhER1FkSVcwZ0IxY0VGTkxIdWQwYXpkZTF2MEJFQURmNEJRVUktNmlEMGNnZ3pZNXM2ekw2SDI5YTFKY19UYjBYYVhoVUdnN1ZEZFRXcXEzQ1k0Snh0dzJEdnR3WnlVNGpQLU42aTlrZG5YRWh2TXJSOE13eWgycGlaRU5aaE4tTTFaQnlmOVNNa3FvZzJqSWc2NEkwU1RzOERieFhZMzMzUmNyRjFnRVNRN0JSY1ZwVlN1bGhB?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币相关海外讨论出现新动态">Stablecoin demand bolsters dollar, lowers Treasury yields, BIS study shows - StreetInsider</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币相关海外讨论出现新动态，涉及 Stablecoin。后续关注供应、流动性和市场份额。</p>
+        <p class="snippet">Stablecoin demand bolsters dollar, lowers Treasury yields, BIS study shows StreetInsider</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 30.22</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 21:04</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMi2wFBVV95cUxNRlFrRTdvQm1GNnczc25Ud3NrSUszQ19sNWxsRm8xcEFOQkZkRFJ3NnFKWGNIWnlFby1DUE9CT2lYM3dzT2RqQ1RFM2tXdHdZd1VCVDlXdmhjcTg5RWJHWW0taElmRlFRTllpZ3dkZE9NR2hINm1DMWhsTGhJYVhmdzY3ZjdXS3ZVNjNCWXBvdDBJM1RlZlk2Uk1lOFYwWXlfTXRjYVB0ZDdBTWFqUlI5akUzc2ZQTTZsU1pocWFaTFNucHZIajRxQlBmTUpYZEt4a1dhOWc5WHpIajQ?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Circle Internet, Kenya&#x27;s exchange to explore onchain infrastructrure for capital markets (CRCL:NYSE) - Seeking Alpha</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 Circle。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Circle Internet, Kenya&#x27;s exchange to explore onchain infrastructrure for capital markets (CRCL:NYSE) Seeking Alpha</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span>
+          <span>score 30.18</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 21:04</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMi5AFBVV95cUxOakhMaUEyeWxXa2p1TWp4djBwNzdpZkFqVDNXYy1BWms0Y1FMSlpodmdSbVkzNFhSYUczMUw0SkxvOGFrRTBWMzI5VFdtM2hVcFdRZDJPNjlCdHhzTi1rRV8tMnR4OHBleXJOamJPTmUzMG5aS0JvbmdMWTlZM0RIUjFScFpocktldTlvck9fcV8xRDEwUjg3WmFUa1Z4MEJzYk9FcDQxM0NqNkpjZzdBbjItSko1Mzd1WUpfYnNxN0Q0WEh3V00zcUJ6WG1wS0xMNkRwaDEtRTRkMnBqSHlocmJ5YWw?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Circle Internet, Kenya&#x27;s exchange to explore onchain infrastructrure for capital markets - TradingView</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 Circle。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Circle Internet, Kenya&#x27;s exchange to explore onchain infrastructrure for capital markets TradingView</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span>
+          <span>score 30.18</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Stablecoin" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 12:04</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxPaHIxNFoweHVSN2NZRjNCNTRMNXRIWjBsaWtIckU5QTM0ZlI4dFl1MmdyeVZWZzNhSXhJemhmdm5EV3ZjWlVzR3BiaHVCT2lLMVdWcGJYUXFUdVRFVGRYZUpBc0dYX3FMZUpHSXFPUDMybVhtcDBUYU51NTNBanB3NV95dldnTjQ4ajlnT3dVWEYwZmM?oc=5" target="_blank" rel="noopener" title="中文标题：欧盟 MiCA 框架下的稳定币合规项目继续推进">Only 16 of 45 MiCA Stablecoins Have Observable Market Caps, EBA Says - CoinMarketCap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：欧盟 MiCA 框架下的稳定币合规项目继续推进，涉及 Stablecoin。后续关注合规、立法和跨境影响。</p>
+        <p class="snippet">Only 16 of 45 MiCA Stablecoins Have Observable Market Caps, EBA Says CoinMarketCap</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 29.56</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 08:00</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE9lYmFKcjc2LXZYVE5lZ2FxOVNkb01FaWc1OWQtWi1raFllS05ESllDS0phMTRhQzhrcFc1T2EwUnJ0dmpmazM5X1BPZXRwWjBBN3I4RGdQMXNPbEhscEc4?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">Convert 1000 CAD (Canadian Dollar) to USDT (Tether USDT) - Bybit</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Convert 1000 CAD (Canadian Dollar) to USDT (Tether USDT) Bybit</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 29.51</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Stablecoin" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 03:59</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxOd2Q3S1k3ME82eWNhYndKcEJCNTg4TjZvNFNEWVdSOWhZTGk2MW4tZ1E5aWlkM0x0Z05qTklyUE1zMEZSUnVicFlfcTU3MXg4NDdRLVNUTTAxemFBU1JBRjh3U3VHbndKaWlTT0tGSGJMdVdsUWc5N1NYUnd3OVlkNkkxQ2RuMld3bHdzNFEyVUJ6V0RVWXF2UTAzNGkyQVRpVzdTcDBkZ0NoNGR3UkZYNWYxOVBoUEE?oc=5" target="_blank" rel="noopener" title="中文标题：欧盟 MiCA 框架下的稳定币合规项目继续推进">Europe&#x27;s Euro Stablecoins Capture Just 1% of the Regulated Market Despite MiCA - CryptoRank</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：欧盟 MiCA 框架下的稳定币合规项目继续推进，涉及 Stablecoin。后续关注合规、立法和跨境影响。</p>
+        <p class="snippet">Europe&#x27;s Euro Stablecoins Capture Just 1% of the Regulated Market Despite MiCA CryptoRank</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 29.51</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 19:55</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxPMEE4WWVyWThTZEQ5OWRKdkh6Umk5emdzaXlSdHhETFk4bzhrY18tLXNCYUQ3bkJnb1VoTVVyVjVpM3ptbWVCSXhjY3lNanJ2ZUU3bWFQbkplbmRsZ1VaMzVCd1k3QlY0SHVYMnlIMlVnZ3RuQ2hPRE9yN1ZkLTdNVm4tLU9mUGMxRExJMm9QcENuSmh0cUttMm5MbHJuRmM?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Why Is Circle Internet Stock Sliding Today? - Yahoo Finance</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 Circle。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Why Is Circle Internet Stock Sliding Today? Yahoo Finance</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span>
+          <span>score 29.46</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="USDC" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 19:53</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMinAFBVV95cUxQNFYyUHFVemJzWFRxczhKWU1tTmpONVZOV09EaDFlV0Y0d0JiMGxFVmRuaE9vTmhXSzdRTmVsN2F5UEFrY3ZVd29rYVNUbnJTU1JraE90aW9iZEpsVktiYUNvQ05oTTkySnFSX1YwNk4ybVMxYUdtYXJ5bjBoN2NXNU53SkNJY2VtU0ViY0E2LTYwUnZTVFFad0VoVC0?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">crvUSD Briefly Trades Near 0.98 USDC in Curve Pool During Liquidations - The Defiant</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 USDC。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">crvUSD Briefly Trades Near 0.98 USDC in Curve Pool During Liquidations The Defiant</p>
+        <div class="meta">
+          <span class="badge entity">USDC</span>
+          <span>score 29.44</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 19:35</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTFBHZW11MlBINGtTeXJIOVhQWUt2MTJ6azlqNTZzaW5YTk5uSU8xaDB2Q1JlLVRkcEhHeDNhR01STFJyQUpSRzBiMWxXc2tIcmF0T3c5RDlUb1liNk5HNGptbTN2WEdLVHA2QnhFYkJDME9ZTVFsTHc?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币监管和立法进展成为讨论重点">BIS Puts a Number on Stablecoin Demand: $3.5 Billion Trims T-Bill Yields by 4 Basis Points - BigGo Finance</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币监管和立法进展成为讨论重点，涉及 Stablecoin。后续关注合规、立法和跨境影响。</p>
+        <p class="snippet">BIS Puts a Number on Stablecoin Demand: $3.5 Billion Trims T-Bill Yields by 4 Basis Points BigGo Finance</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 29.25</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle|USDC|Stablecoin" data-sentiment="neutral" data-platform="RSS Feed">
+        <div class="meta">
+          <span>RSS Feed</span>
+          <span>Cointelegraph</span>
+          <span>2026-12-03 04:18</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://cointelegraph.com/news/why-coinbase-stablecoin-rewards-case-fed?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Why Coinbase took its stablecoin rewards case to the Fed</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 Circle、USDC、Stablecoin。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Coinbase spent $129 million on USDC rewards in Q3 as its share of circulation rose to 30%. Its Circle deal explains the stakes.</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">USDC</span><span class="badge entity">Stablecoin</span>
+          <span>score 29.15</span>
+          <span>@Cointelegraph by Adrian Zmudzinski</span>
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 18:21</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE03cElYYlN0UHU1R2dqckctLXp2bjBBNWlDUjZtcm5pTkFDOHhqOXpSNmRoYU1vZG1EczNzNFNJSUk3V1c2cUFCeUluSFE3TmNxVlRzOHdGcHd4NkM1RF83NzE5c2ZGM29rTThKaklPT0RUMEwxQXNyZ1hWRDI?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币相关海外讨论出现新动态">BIS study finds stablecoins strengthen the US dollar and lower Treasury yields - Crypto Briefing</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币相关海外讨论出现新动态，涉及 Stablecoin。后续关注供应、流动性和市场份额。</p>
+        <p class="snippet">BIS study finds stablecoins strengthen the US dollar and lower Treasury yields Crypto Briefing</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 28.48</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 06:09</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTFBJT0QycEhJRC1qVXI4Z3c4TVlaRlJZNW83UmZjdEIwRXNWVm5XT1E2QVdyZThrcDVkZl9DVVdVX0M1ZUhNUkRCaVBoUTEwZ0RzTUxiVWN3RWs?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">Convert 1 USDT (Tether USDT) to COP (Colombian Peso) - Bybit</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Convert 1 USDT (Tether USDT) to COP (Colombian Peso) Bybit</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 28.36</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 06:03</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE1iQmRBTnlSUU4xaXpEeXJEaEZDWExtVUhycDNYRUM5MUFXY2pQSjRfekFEQ2hkTlRmRGNxWFVNY0YtSkhWbDNteXlqT3QwTGZRVHlqZUV6WkU?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">Convert 1 ARS (ARS) to USDT (Tether USDT) - Bybit</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Convert 1 ARS (ARS) to USDT (Tether USDT) Bybit</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 28.3</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 17:52</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxPQ1c2VDBzOFRzLWV4Z0hyTlFEUlRfLVltR0dncVlYVkVIelBGRURtV3IxUmZWd2V0dFZIZ2F3YzVoN1lWajFiZmhMWVc1SGFyZ2VIbThSYXBITTlqTjRQWjlNNHpmVGpuZEQxWEthelFRdXhQSktSSVZVQnRPYVRjeW1nM29icDlZTlNkZXAwVXluQQ?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币支付、结算和钱包接入场景继续扩展">Thunes Buys Januar to Own Stablecoin Payment Rails - FinanceX Magazine</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币支付、结算和钱包接入场景继续扩展，涉及 Stablecoin。后续关注支付结算和应用落地。</p>
+        <p class="snippet">Thunes Buys Januar to Own Stablecoin Payment Rails FinanceX Magazine</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 28.18</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 15:24</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxOLUliRjRXV3d1cWJXRXRBXzNfci02TXp6c3dOQ2x0WWowX0J4eXRVODNmdzZEeEdDaWNsd25kNFI1VC1aTlFiRE1BOEpuTGR4eDlwaW8zTTcyTHE1MVpnQWtfS3lqZHB2R194OG0wcUh5WnRLcDRmdjZnR0VwaldJSkcwaFZCWUI0MWt1Z1pmZG9FZVZrSlk2MmZyUQ?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币支付、结算和钱包接入场景继续扩展">Stablecoin Card Spending Tops $1B as Grocery and Ride-Hail Use Surges - CoinMarketCap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币支付、结算和钱包接入场景继续扩展，涉及 Stablecoin。后续关注支付结算和应用落地。</p>
+        <p class="snippet">Stablecoin Card Spending Tops $1B as Grocery and Ride-Hail Use Surges CoinMarketCap</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 26.64</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 03:08</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE5lbUVOb0hrQ0VpT1Z2TE1ab0oxblpIU1Z5TVBWWUdhWV90NFFFTjJfUkE0U0cycHZ1TjllNjhYTXp3VlVrS0FzSF9hZDNQUEpqWDlHT2tPLXU?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">Convert 1 USDT (Tether USDT) to PLN (Poland Złoty) - Bybit</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Convert 1 USDT (Tether USDT) to PLN (Poland Złoty) Bybit</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 26.48</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 15:03</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxNOV9lOHFtR2o0OVRlNTZ1SW1vaXlKU1hMVUNGckE5b1djZW5rakZyQ1ZfTzFsN0ptNGFvRXJHNW42RWliOC1GY3g5WWlsWmkzaER6N2hKejdnTDQyaHpWX0h2RERSU0wzaFItTkQ4UXRPSGZBUFZhaktjX3pRWl9qN0pwSHRkcERMdGpPWXUxTE5aUnJhS19JUEhjcTQ0Ry16c1dlQ3BHa0FIQQ?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币支付、结算和钱包接入场景继续扩展">Polygon Extends Its Bank-to-Stablecoin Payment Stack to Base - The Defiant</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币支付、结算和钱包接入场景继续扩展，涉及 Stablecoin。后续关注支付结算和应用落地。</p>
+        <p class="snippet">Polygon Extends Its Bank-to-Stablecoin Payment Stack to Base The Defiant</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 26.42</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 03:01</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTFAxN3Z2dm05dm9oTTRXOXZlUEpNOF9YeVRXV0lxT0ZQUU5TUjdFRjB6Nnl6Y01USl90Wm84Zy1PZkFMOVprUk5ueldadEEyYmVwbWNFbVN0Q2Y?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">Convert 1 USDT (Tether USDT) to USD (United States Dollar) - Bybit</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Convert 1 USDT (Tether USDT) to USD (United States Dollar) Bybit</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 26.4</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item positive" data-entities="Stablecoin" data-sentiment="positive" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 11:44</span>
+          <span class="badge sentiment-positive">积极进展</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxPc3F3aUxOTXJmazc3V2x1YkZQWm5NSW9UelVqcDBSXzBkaFJHQzk5X0x3M1F5azJkOWRsTGJwYlk5QUpGWm8zbTdlRUNyQm5XSEozT2Rsc2RnSW5MUVRYLXBMR1lpM0RqbFVsZ0E1Vmk3eWRZeWtoTEVTNk5YX3EwRENFTkVaemV1SU5GMjlJeHdxRWNwVjAzemRFRWx0ZTE0eEVBSXVMMlJkWjQ?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币相关合作或产品发布继续推进">OKX Launches Money App Targeting Emerging Market Stablecoin Users - CoinMarketCap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>积极进展：稳定币相关合作或产品发布继续推进，涉及 Stablecoin。后续关注市场叙事和后续进展。</p>
+        <p class="snippet">OKX Launches Money App Targeting Emerging Market Stablecoin Users CoinMarketCap</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 26.22</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Stablecoin" data-sentiment="risk" data-platform="RSS Feed">
+        <div class="meta">
+          <span>RSS Feed</span>
+          <span>The Defiant</span>
+          <span>2026-12-03 20:00</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://thedefiant.io/news/tradfi-and-fintech/rain-acquires-dipocket-euro-pound-cards-europe" target="_blank" rel="noopener" title="中文标题：英国计划调整支付规则，纳入稳定币和代币化存款">Rain Buys European E-Money Firm Dipocket to Issue Euro and Pound Cards</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：英国计划调整支付规则，纳入稳定币和代币化存款，涉及 Stablecoin。后续关注供应、流动性和市场份额。</p>
+        <p class="snippet">The stablecoin payments company says the deal lets its partners issue locally denominated cards across the European Economic Area and the UK through one integration.</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 26.2</span>
+          <span>@The Defiant</span>
+        </div>
+      </article>
+    
+
+      <article class="item positive" data-entities="USDC" data-sentiment="positive" data-platform="RSS Feed">
+        <div class="meta">
+          <span>RSS Feed</span>
+          <span>Decrypt</span>
+          <span>2026-12-03 22:01</span>
+          <span class="badge sentiment-positive">积极进展</span>
+        </div>
+        <h3><a href="https://decrypt.co/384023/polygon-cross-border-payments-stack-coinbase-base" target="_blank" rel="noopener" title="中文标题：稳定币支付、结算和钱包接入场景继续扩展">Polygon Brings Its Cross-Border Payments Stack to Coinbase’s Base</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>积极进展：稳定币支付、结算和钱包接入场景继续扩展，涉及 USDC。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Businesses paying sellers abroad can now send USDC on Base or deliver local currency to bank accounts through a single integration, as Polygon extends its payments platform to the Coinbase-incubated network.</p>
+        <div class="meta">
+          <span class="badge entity">USDC</span>
+          <span>score 26.12</span>
+          <span>@Decrypt Staff</span>
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Circle" data-sentiment="risk" data-platform="RSS Feed">
+        <div class="meta">
+          <span>RSS Feed</span>
+          <span>The Defiant</span>
+          <span>2026-12-03 19:03</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://thedefiant.io/converge/markets/circle-coinbase-and-strategy-fall-before-the-us-open" target="_blank" rel="noopener" title="中文标题：稳定币监管和立法进展成为讨论重点">Circle, Coinbase and Strategy Fall Before the US Open</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：稳定币监管和立法进展成为讨论重点，涉及 Circle。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Strategy fell nearly 16% before the US open. A federal warning urged faster security upgrades but did not report a break of Bitcoin’s transaction safeguards.</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span>
+          <span>score 25.77</span>
+          <span>@The Defiant</span>
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 01:54</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiWEFVX3lxTE9Ucm9obVc4ZGdmX0dnOHBIa21VQjJGNi1vRFJMdWNteHhEVThkRnV4QzgyNkYyMldtVUt4VFIyRkxUS25zU25haW1QYzNqLWJQNE9sc3Nsb2s?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">Convert 1 USDT (Tether USDT) to TRY (Turkish Lira) - Bybit</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Convert 1 USDT (Tether USDT) to TRY (Turkish Lira) Bybit</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 25.71</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="USDC" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 05:36</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE4xM3J5UU5RZDJ0dDBNaS1JYnhoU01qODE3SEhSVk5RZ2NwUDI5QUJBaUFPZzQ5M2VXS2NOZmFyQ0U4eXpxaFo4bHFFUTBtMDAzZVhheFVIRmZwVkwyZXMxamlDdVJ0bUUzOUdYM2VTSmhFRENRc0E?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Coinbase Asks Fed to Allow USDC Rewards; Banks Push Back, Calling It a GENIUS Act Workaround - BigGo Finance</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：USDC 生态和 Circle 业务动态受到关注，涉及 USDC。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Coinbase Asks Fed to Allow USDC Rewards; Banks Push Back, Calling It a GENIUS Act Workaround BigGo Finance</p>
+        <div class="meta">
+          <span class="badge entity">USDC</span>
+          <span>score 25.51</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 13:13</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxOaHJwYWVGcldmcTlRMktqalB6dFF1ejQxUGlxNzFaUzhZc2ZCMWNfWDRtMUZBOGJncXhiaG45ZlZJZWNRdU9mMXY4d2xsQ2FjemdkOFp4cE11bTVCdWlNMlgxX3pBalNkM1cyUzhaT0p4YlRLM2JWNEt1amFnbUZZTEVzUEJLaWwtb3pBeHFBZTV5NjZyMzBXTlZ3SVpmbEM5QTZweWhNWE4?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币监管和立法进展成为讨论重点">Jamaica Eyes JAM-DEX Rule for Stablecoin Cash-Outs and Spending - The Defiant</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币监管和立法进展成为讨论重点，涉及 Stablecoin。后续关注合规、立法和跨境影响。</p>
+        <p class="snippet">Jamaica Eyes JAM-DEX Rule for Stablecoin Cash-Outs and Spending The Defiant</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 25.28</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Stablecoin" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 01:53</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTFBkcFpLRWYwdy1qNm40WHZsSFRKZDZzV0tDcWk1aWhBUFNodTJCMXFOdTZyclpkcWYtY25iM1ZQdFRzbnFuMmtuazB4NGRxQ012SFM4dktR?oc=5" target="_blank" rel="noopener" title="中文标题：欧盟 MiCA 框架下的稳定币合规项目继续推进">Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA - Cryptonews.net</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：欧盟 MiCA 框架下的稳定币合规项目继续推进，涉及 Stablecoin。后续关注合规、立法和跨境影响。</p>
+        <p class="snippet">Dollar stablecoins lead in EU as 2/3 of MiCA-licensed stablecoins are inactive: EBA Cryptonews.net</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 25.06</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle|Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-02 23:36</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxNeWVxQm1seFlIN09QMTZfRjNFREtKR3dSSUQ3cnVya0xfZnNRQUNaaUtTN19mc0ZmSDJIRHF6VEJoam5YYVRqWjlwNk0zdFVUQ3hKOFVVTU03S21uWGtJVGhJdU1DMkhyazd2VmRheGlSTGhFTGM3bVhVbHN5ZThqWTVqajZjOENYNlUyQl9SM1ZlbHVjcFpWUw?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Luno and Circle sign MoU to explore stablecoin finance in South Africa, Nigeria and Kenya - Yahoo Finance</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 Circle、Stablecoin。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Luno and Circle sign MoU to explore stablecoin finance in South Africa, Nigeria and Kenya Yahoo Finance</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">Stablecoin</span>
+          <span>score 24.26</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle|USDC" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-02 22:03</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxOdDBleTZ2TWlJUzRwRlZmaTJaNXZZVW5SWkFWbnp3UkpIcl84TVFHa0VHeVNZLUdyMTFMWnc5T2NZb2ZaYnZVOU9Ba2s3ODdfUTNBSUI4VG9RQm80c0RXeVZqcmlDLVctZEpZaElHTFRJZ2tYdkx4S0tCQ0VZR0owYjNIci1BUzJKYk44eUJkeGhLWFI0Wk93dGdCbGlIWURNYXUybGhn?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Luno and Circle sign MOU on USDC in Africa - The Paypers</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 Circle、USDC。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Luno and Circle sign MOU on USDC in Africa The Paypers</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">USDC</span>
+          <span>score 23.3</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="USDT" data-sentiment="risk" data-platform="RSS Feed">
+        <div class="meta">
+          <span>RSS Feed</span>
+          <span>The Defiant</span>
+          <span>2026-12-03 14:59</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://thedefiant.io/converge/tradfi-and-fintech/next-technology-sells-about-22-of-its-bitcoin-reserve" target="_blank" rel="noopener" title="中文标题：市场关注稳定币储备透明度和赎回稳定性">Next Technology Sells About 22% of Its Bitcoin Reserve</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：市场关注稳定币储备透明度和赎回稳定性，涉及 USDT。后续关注储备、赎回和稳定性，后续需结合原文链接继续核验。</p>
+        <p class="snippet">The Nasdaq-listed company took in about 76.58 million USDT after fees and says it plans to use the proceeds for AI development and other corporate purposes.</p>
+        <div class="meta">
+          <span class="badge entity">USDT</span>
+          <span>score 22.59</span>
+          <span>@The Defiant</span>
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="USDC" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 08:28</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxQbmdpUkhvSkVWSzBKTUs0WU54MHdZdjNZOEEySm9jNHlZaWNaTFZUZmo1QVJTanpabG5QcWlVOWpFeWtaNEJCa0lqSDVZMzlkblNOM0R4a0lZaWNZU0N1bzRHUE5Pc20yREs4eHV0YTlteGNDRnBjdllJQ0NoVWc5SGd0eGg5azdXTjVz?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Coinbase Moves $268M in USDC Between Institutional Accounts - Coinfomania</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 USDC。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Coinbase Moves $268M in USDC Between Institutional Accounts Coinfomania</p>
+        <div class="meta">
+          <span class="badge entity">USDC</span>
+          <span>score 22.3</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="USDC" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 07:50</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE5qQnZRbUlVX2NodHFFT2tuRlhNNTZ3QkpjaW4wdjg5NTFNcDg0cnAweG54Y2ZFclBxV0RjNEpFUnZhS2hyMWoycGxUdHdLcW43VE9JeWhRem56VS1SZ09JdElVeTBhYUVfNXQzUXZnbVE5RjIzWjRrSVh0WGw3UQ?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币支付、结算和钱包接入场景继续扩展">Cash App Brings USDC Payments to 25% of Its 60M Users - CoinMarketCap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币支付、结算和钱包接入场景继续扩展，涉及 USDC。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Cash App Brings USDC Payments to 25% of Its 60M Users CoinMarketCap</p>
+        <div class="meta">
+          <span class="badge entity">USDC</span>
+          <span>score 21.92</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item positive" data-entities="Circle" data-sentiment="positive" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 04:39</span>
+          <span class="badge sentiment-positive">积极进展</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE9TNlhoaUtna2tHV2wwX1AwUTltWUZNeFNWVjBSb2N5bm5YZGxXR05iOGV0cklJaE54cUtvd2VjN0hoSjh1aXZGdUhEM0NyNFEtMkxEdHpGcVZiUHIteGstZVR3cDZyT0k3?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Circle expands Africa push with Nairobi stock exchange deal - TechCabal</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>积极进展：USDC 生态和 Circle 业务动态受到关注，涉及 Circle。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Circle expands Africa push with Nairobi stock exchange deal TechCabal</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span>
+          <span>score 21.79</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 06:15</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE5EcXpHVU9LYVBrN1hwVmZZNy1oOTJqWGdsTUgxQTFScV9IYno1N3lKNll3V3BpdHpCZkQzOHNiWE9qUTBLdVBhRlAtQkdrNE9YSGtLM2dEVnQyTnBIMFdhS0prczBXRGE1eThvVkdrb25SWENMQ1VB?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">Tether builds USDT0 into USD₮ on Zero: what “free” transfers leave out - 99Bitcoins</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Tether builds USDT0 into USD₮ on Zero: what “free” transfers leave out 99Bitcoins</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span>
+          <span>score 20.92</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 05:53</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiigFBVV95cUxOSks0NDkzamRjSGRBSnFvQUFOOS1OZW84bmNlcnZkN3BmRW1tV3JINnQ0MXpqR283SnJKQ0tjYnlDaUdVaWJSUFdadDhjTXowWDZ2cklTbV9LazRvdkRwUXEwekluOEZHTXREbjYxOUtpSW1aVG15eFFGeHByQjhHMENLa2lWQ2FOYkE?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">USD1 Rebounded From 0.94 USDT on Binance and OKX - The Defiant</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">USD1 Rebounded From 0.94 USDT on Binance and OKX The Defiant</p>
+        <div class="meta">
+          <span class="badge entity">USDT</span>
+          <span>score 20.69</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 05:11</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE05Q01OYWRPMURUX3F0ekp0YXhiWGhpWFVYZUtvd3BEOEE3QnRhUDNsNjBWMUFFNk1hbzgzbkRUTEZFQzFrQVRqeHAtN2NJUW5QTmJScg?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币相关海外讨论出现新动态">Coinbase Asks Fed to Allow Stablecoin Rewards; Banks Object - bloomingbit</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币相关海外讨论出现新动态，涉及 Stablecoin。后续关注市场叙事和后续进展，后续需结合原文链接继续核验。</p>
+        <p class="snippet">Coinbase Asks Fed to Allow Stablecoin Rewards; Banks Object bloomingbit</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 20.25</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Stablecoin" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-02 21:11</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxNX3hnb2tWWDFuOE9JT2xnZTZtTU5wMmxYMVB3c2VXa3doQlBxczdYZml3bGgtb2x5WF9adTl0VTE1bUZqbTNGeHdUaU8xdWJKZUliQUJtaGJlcF9hMFhDb1pMeTVjSldFWTVLWVdkSlZ5dXZZdjJTOExqYlZuYjJBblgwV2tZZWVCODFDZzJIaklBN3ZHMFg3NkFFMlpUanY1akRRYVhfODMxTlFwWE9aMW91UQ?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币支付、结算和钱包接入场景继续扩展">Nigeria&#x27;s New Tax Laws: Impact on Startups and Stablecoin Payments | Legislation - SoloAzar International - www.soloazar.com</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：稳定币支付、结算和钱包接入场景继续扩展，涉及 Stablecoin。后续关注合规、立法和跨境影响。</p>
+        <p class="snippet">Nigeria&#x27;s New Tax Laws: Impact on Startups and Stablecoin Payments | Legislation - SoloAzar International www.soloazar.com</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 20.25</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 03:56</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTFBITmZkVnNKX19objZ2aDRUbC0zTGJ1WFZXcGtHSEcwb3FQQlhCT2ZIM1hhVWFZX2x4SXdzeUc1cmZtUElfMUl2YjJEMWctS2NpZ3J4ajY5X2QxX2l1cTZxaGZBMW9EdzdOVWtpV0tB?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币监管和立法进展成为讨论重点">Bank groups urge Fed to ease stablecoin capital rules - Crypto News</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币监管和立法进展成为讨论重点，涉及 Stablecoin。后续关注合规、立法和跨境影响。</p>
+        <p class="snippet">Bank groups urge Fed to ease stablecoin capital rules Crypto News</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 19.47</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 03:53</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiiwFBVV95cUxNVTZmUW9PQnVsb0gwY0JuR1lETkVGRzRuVGZGbWJvemUtWnpLQVA1b2JkTDN5c2ttbVgtay1jMTZTYmN1V0ktTGl1NHMzWU9BSmJGbjlnQmhERGtLMEFEdDNXbl9xRzk3Sm9OaWppSk16dWwxbl94OElfQkZYZXZqdXk5VUMxRkp3NXZF?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币支付、结算和钱包接入场景继续扩展">7 Best Apps to Create a USDT TRC20 Wallet in Africa - Tech In Africa</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币支付、结算和钱包接入场景继续扩展，涉及 USDT。后续关注支付结算和应用落地，后续需结合原文链接继续核验。</p>
+        <p class="snippet">7 Best Apps to Create a USDT TRC20 Wallet in Africa Tech In Africa</p>
+        <div class="meta">
+          <span class="badge entity">USDT</span>
+          <span>score 19.44</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 03:11</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTFBWUk9rWFMtNVczcTFCN0ZTQnh6dWV2R0p3anFTaExfNnpsc2hlM3l3SkNMVmtTQVJHUC1pTnFuamJXZnZOdXZ6YkZvbFNucXZjN3B4NV9tSElqUWFCakF4bzZRUjJaZEVvNXVDRlV4d1hyVjM1bXc?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币支付、结算和钱包接入场景继续扩展">Solana’s Seeker phone sales see half of payments via stablecoins - Crypto Briefing</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币支付、结算和钱包接入场景继续扩展，涉及 Stablecoin。后续关注市场叙事和后续进展。</p>
+        <p class="snippet">Solana’s Seeker phone sales see half of payments via stablecoins Crypto Briefing</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 19.0</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item positive" data-entities="Stablecoin" data-sentiment="positive" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 00:02</span>
+          <span class="badge sentiment-positive">积极进展</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE1heHQ0bkZoYlVXbTN4bnBSNEtfR0ZhSGlVSzNsU2tYbDNucENxNHZMT3VaYk1rYnB6MzBRTWFlYzJzYnVWS1Zza3FjMTltTGRKc3lnTXZJcmVZYW0zYlB2Z25pYk5fUHpMRlRQc1hhM1FyanRMc0E?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币相关海外讨论出现新动态">EBA report finds nearly two-thirds of EU-licensed stablecoins show little or no activity - Crypto Briefing</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>积极进展：稳定币相关海外讨论出现新动态，涉及 Stablecoin。后续关注市场叙事和后续进展，后续需结合原文链接继续核验。</p>
+        <p class="snippet">EBA report finds nearly two-thirds of EU-licensed stablecoins show little or no activity Crypto Briefing</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 18.92</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item positive" data-entities="Stablecoin" data-sentiment="positive" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-02 23:52</span>
+          <span class="badge sentiment-positive">积极进展</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxQcTZoWko5Nk5LWG5oeTZnd0FWSWd0OEJBNUFoSFhpa1hfdzZ5YVAwZFA5UFhTcmNYMjA5WXdLaHdQZjc1Z2FPRVc1a2hfMk1hTWVmUzhTRzZCLXpubjFWM2R4aVNjclRjVjhBbDdVRmtBN3dYNl9DZVFDaWdfcXpOOFg0ZWd3SWZYQkVodER6SXhnaEpVakppQVQzb0xQTEoyTUEyVzk3NTQwUGdadFhSZktGNU5UYThtVE14dzN0LTBfcHc?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币相关海外讨论出现新动态">Nearly two-thirds of EU-licensed stablecoins show little or no market activity: EBA - CoinDesk</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>积极进展：稳定币相关海外讨论出现新动态，涉及 Stablecoin。后续关注市场叙事和后续进展，后续需结合原文链接继续核验。</p>
+        <p class="snippet">Nearly two-thirds of EU-licensed stablecoins show little or no market activity: EBA CoinDesk</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 18.81</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 02:02</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxNOEtHYjcweHpxX0hWMUZ0NTBYOHBLSVpIcnhBVFVVX2hFV0NoMk9adTlJV0hlY0M0R3F5bWEtcXczb05pUU5rQmdxNmtzNVhYLWV2WFIxMS1YXzQwbmR5RFkyU0ZJRl9TVzUybW92Ui02SHo5c1k0d3hOVkxjVTJjMzdSM0toQ1BvWlp0U0J6czVrQ2I5Z3lFN18yaFBrcEJselhN?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币监管和立法进展成为讨论重点">Circle, Coinbase stocks in focus as Fed flags possible rule delay - TheStreet</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币监管和立法进展成为讨论重点，涉及 Circle。后续关注合规、立法和跨境影响，后续需结合原文链接继续核验。</p>
+        <p class="snippet">Circle, Coinbase stocks in focus as Fed flags possible rule delay TheStreet</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span>
+          <span>score 18.28</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="USDC" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-03 00:25</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxOTEdsQzBjRFhEQy05QlMwNkZBQ01DRE1mMzU4VUhoX0J1NHlxU2Z4ZGk0bV9WRkUwRmtiXy1sc21SeDN5c242TS1paUhBMW1BZVdORXltd2laUU5hZFByWlRrZGJ1dUNRZkRZdWpKLVozTUxtYVp1UDlMRTM1QURUUkNmODBkZzJxMWJ4VXk0aEVsRU1aWkVGSVRfQlFQZjNLMEtJWTZsZ3VUQUZsVndZSXloWElXUQ?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">M-DAQ Global adds USDC support for businesses - The Paypers</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 USDC。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">M-DAQ Global adds USDC support for businesses The Paypers</p>
+        <div class="meta">
+          <span class="badge entity">USDC</span>
+          <span>score 17.28</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-02 23:34</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxQOC1xek1VNEJoLVBDOUl1eWdxeXd5UGpRWTF5c0pFUmNuaXpIb0NoN3JmR05zbFIyS2hXM0ZzaGREQ0laM21BSFRBdmxUeEZ0WEFhUFFSTUdVaktDOVdvZVJvSUxINmlJSXNGR1QtYUR6dklNTU0tWlNvd09Tb0Q4b3k1RXlmV183M2dEUVJkY1FDQTZtZ1d4NWdfTW5GVExIQ2pFczhmbzl4ZW81eDNXUUN3aG4wcHEyY1E?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">Moscow Exchange Records Just Over 50 Crypto Trades in Market Debut as USDT Tax Deters Buyers - FinanceFeeds</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Moscow Exchange Records Just Over 50 Crypto Trades in Market Debut as USDT Tax Deters Buyers FinanceFeeds</p>
+        <div class="meta">
+          <span class="badge entity">USDT</span>
+          <span>score 16.75</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-02 23:00</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxQM0lxSlRuTlV6UnJMMGxESzB0d2ZYU0tqN2ZmSU45YTc3QWd3b1ZVNWZFXzdJNlE5c3lQRWxWV0ktMW8wYXBfSDhHMVc0d0JuVlUwM0Y0emZZM2xoX3NHaFBiSW1VdVY0d3BxZ0dodi1ZMmlWZmx1UlJ0VzdTdnJpbkEwLXk5VEZVR1NkUnpGMTZMR3FhblhTSzVoM3BJdGtRcWg4YWNYSkpfY0tYX2VINQ?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币支付、结算和钱包接入场景继续扩展">Verona Brings AI Agent Payments to BNB Chain with Expansion of verUSD Stablecoin - Benzinga</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币支付、结算和钱包接入场景继续扩展，涉及 Stablecoin。后续关注市场叙事和后续进展。</p>
+        <p class="snippet">Verona Brings AI Agent Payments to BNB Chain with Expansion of verUSD Stablecoin Benzinga</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 16.39</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-02 22:06</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTFA3Qmd6cjVoQVZ3MGhUQ1BqVHdtTzNuMzlUcklsN3hVNHl4UkRkRXpaZUlzWjdGa2UwMGFQdV9YYXBiUmRLTHFpdVJOdS13aUo3UjBJYWZVejhxMkZZYWFCRmdOVXQ2NGMyMEVKY1lzS0VtTDg?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币相关海外讨论出现新动态">The future of stablecoins is more dollars. That is the problem. - Crypto News</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币相关海外讨论出现新动态，涉及 Stablecoin。后续关注市场叙事和后续进展，后续需结合原文链接继续核验。</p>
+        <p class="snippet">The future of stablecoins is more dollars. That is the problem. Crypto News</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 15.83</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-02 20:52</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE5TMEZ0cE40bG8yLWxZSkpfVTNiOXlMZ2txWDAxQ0tiQThuaUprakVwRzAydHlFc3BVQlhaZ2l0Wnprdm1TU25uMmI3REVDWVFZUldLbjEwNEQxRDI2UEh1VFFRc0FNNjRMZGdHcXR5NTJQN01lbDQwdnMxV01PM3c?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">Russia&#x27;s Moscow Exchange sees muted crypto debut with 50 trades and zero USDT transactions - Crypto News</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Russia&#x27;s Moscow Exchange sees muted crypto debut with 50 trades and zero USDT transactions Crypto News</p>
+        <div class="meta">
+          <span class="badge entity">USDT</span>
+          <span>score 15.06</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="USDC" data-sentiment="neutral" data-platform="RSS Feed">
+        <div class="meta">
+          <span>RSS Feed</span>
+          <span>The Defiant</span>
+          <span>2026-12-03 04:20</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://thedefiant.io/news/defi/aave-usdc-borrow-rate-jumps-after-600-million-exit" target="_blank" rel="noopener" title="中文标题：稳定币支付、结算和钱包接入场景继续扩展">Aave USDC Borrow Rate Jumps After 600 Million Exit</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币支付、结算和钱包接入场景继续扩展，涉及 USDC。后续关注支付结算和应用落地，后续需结合原文链接继续核验。</p>
+        <p class="snippet">One wallet made two withdrawals less than six minutes apart on Dec. 1. Available USDC in Aave’s main Ethereum V3 market fell about 70% across the two withdrawals.</p>
+        <div class="meta">
+          <span class="badge entity">USDC</span>
+          <span>score 14.2</span>
+          <span>@The Defiant</span>
+        </div>
+      </article>
+    </div>
+    </section>
+
+    <section>
+      <h2>来源状态</h2>
+      <div class="panel">
+        <table>
+          <thead><tr><th style="width: 20%">来源</th><th style="width: 14%">状态</th><th style="width: 12%">抓取</th><th style="width: 12%">保留</th><th>备注</th></tr></thead>
+          <tbody>
+        <tr>
+          <td>Google News</td>
+          <td><span class="status ok">正常</span></td>
+          <td>701</td>
+          <td>101</td>
+          <td></td>
+        </tr>
+        
+
+        <tr>
+          <td>Bluesky</td>
+          <td><span class="status warn">跳过/受限</span></td>
+          <td>0</td>
+          <td>0</td>
+          <td>Tetrher USDT: HTTP Error 403: Forbidden; set BSKY_IDENTIFIER and BSKY_APP_PASSWORD secrets for free authenticated search</td>
+        </tr>
+        
+
+        <tr>
+          <td>Hacker News</td>
+          <td><span class="status ok">正常</span></td>
+          <td>0</td>
+          <td>0</td>
+          <td></td>
+        </tr>
+        
+
+        <tr>
+          <td>Reddit RSS</td>
+          <td><span class="status warn">跳过/受限</span></td>
+          <td>0</td>
+          <td>0</td>
+          <td>Tetrher USDT: HTTP Error 429: Too Many Requests</td>
+        </tr>
+        
+
+        <tr>
+          <td>Mastodon</td>
+          <td><span class="status ok">正常</span></td>
+          <td>0</td>
+          <td>0</td>
+          <td></td>
+        </tr>
+        
+
+        <tr>
+          <td>YouTube Search</td>
+          <td><span class="status warn">跳过/受限</span></td>
+          <td>0</td>
+          <td>0</td>
+          <td>YOUTUBE_API_KEY not configured</td>
+        </tr>
+        
+
+        <tr>
+          <td>CoinDesk</td>
+          <td><span class="status ok">正常</span></td>
+          <td>25</td>
+          <td>1</td>
+          <td></td>
+        </tr>
+        
+
+        <tr>
+          <td>Cointelegraph</td>
+          <td><span class="status ok">正常</span></td>
+          <td>30</td>
+          <td>1</td>
+          <td></td>
+        </tr>
+        
+
+        <tr>
+          <td>Decrypt</td>
+          <td><span class="status ok">正常</span></td>
+          <td>37</td>
+          <td>1</td>
+          <td></td>
+        </tr>
+        
+
+        <tr>
+          <td>The Defiant</td>
+          <td><span class="status ok">正常</span></td>
+          <td>100</td>
+          <td>5</td>
+          <td></td>
+        </tr>
+        
+
+        <tr>
+          <td>Unchained</td>
+          <td><span class="status ok">正常</span></td>
+          <td>10</td>
+          <td>0</td>
+          <td></td>
+        </tr>
+        
+
+        <tr>
+          <td>Bankless</td>
+          <td><span class="status warn">跳过/受限</span></td>
+          <td>0</td>
+          <td>0</td>
+          <td>Public RSS URL is not stable; keep disabled unless a working public feed is confirmed.</td>
+        </tr>
+        </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>Generated by free public sources. Direct X/Twitter API monitoring is intentionally excluded unless free official access is configured.</footer>
+
+  <script>
+    const entityFilter = document.getElementById('entityFilter');
+    const sentimentFilter = document.getElementById('sentimentFilter');
+    const platformFilter = document.getElementById('platformFilter');
+    const cards = Array.from(document.querySelectorAll('.item[data-entities]'));
+    function applyFilters() {
+      const entity = entityFilter.value;
+      const sentiment = sentimentFilter.value;
+      const platform = platformFilter.value;
+      cards.forEach(card => {
+        const hasEntity = !entity || card.dataset.entities.split('|').includes(entity);
+        const hasSentiment = !sentiment || card.dataset.sentiment === sentiment;
+        const hasPlatform = !platform || card.dataset.platform === platform;
+        card.style.display = hasEntity && hasSentiment && hasPlatform ? '' : 'none';
+      });
+    }
+    [entityFilter, sentimentFilter, platformFilter].forEach(el => el.addEventListener('change', applyFilters));
+  </script>
+</body>
+</html>
