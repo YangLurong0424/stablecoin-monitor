@@ -1,0 +1,2689 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>稳定币海外舆情日报</title>
+  <style>
+    :root {
+      --bg: #f7f8fb;
+      --surface: #ffffff;
+      --text: #18202a;
+      --muted: #5e6a78;
+      --border: #dfe5ee;
+      --blue: #1f5f99;
+      --blue-soft: #e8f2fb;
+      --green: #2f7d5c;
+      --green-soft: #e8f6ef;
+      --orange: #b95f24;
+      --orange-soft: #fff0e5;
+      --purple: #6750a4;
+      --purple-soft: #f0edfb;
+      --rose: #a94461;
+      --rose-soft: #fdebf1;
+      --gold: #95720a;
+      --gold-soft: #fff7cf;
+      --shadow: 0 1px 2px rgba(24, 32, 42, 0.08);
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Microsoft YaHei", sans-serif;
+      line-height: 1.55;
+    }
+    a { color: var(--blue); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    header {
+      background: var(--surface);
+      border-bottom: 1px solid var(--border);
+      padding: 28px 20px 20px;
+      text-align: center;
+    }
+    .wrap {
+      width: min(1180px, calc(100% - 32px));
+      margin: 0 auto;
+    }
+    h1 {
+      margin: 0 0 10px;
+      font-size: 30px;
+      font-weight: 760;
+      letter-spacing: 0;
+    }
+    .subline {
+      color: var(--muted);
+      margin: 0;
+      font-size: 14px;
+    }
+    .actions {
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-top: 16px;
+    }
+    .button {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 36px;
+      padding: 7px 12px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--surface);
+      color: var(--text);
+      font-size: 14px;
+      font-family: inherit;
+      box-shadow: var(--shadow);
+      cursor: pointer;
+    }
+    .button.primary {
+      border-color: #b7cee5;
+      background: var(--blue-soft);
+      color: var(--blue);
+    }
+    main { padding: 24px 0 40px; }
+    section {
+      margin: 0 0 26px;
+      border-top: 1px solid var(--border);
+      padding-top: 22px;
+    }
+    section:first-child {
+      border-top: 0;
+      padding-top: 0;
+    }
+    h2 {
+      margin: 0 0 14px;
+      font-size: 19px;
+      text-align: center;
+      letter-spacing: 0;
+    }
+    .metrics {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .metric {
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      padding: 14px 16px;
+      background: var(--surface);
+      min-height: 96px;
+      text-align: center;
+    }
+    .metric:nth-child(1) { background: var(--blue-soft); }
+    .metric:nth-child(2) { background: var(--green-soft); }
+    .metric:nth-child(3) { background: var(--orange-soft); }
+    .metric:nth-child(4) { background: var(--purple-soft); }
+    .metric .value {
+      display: block;
+      font-size: 30px;
+      font-weight: 780;
+      font-variant-numeric: tabular-nums;
+    }
+    .metric:nth-child(1) .value { color: var(--blue); }
+    .metric:nth-child(2) .value { color: var(--green); }
+    .metric:nth-child(3) .value { color: var(--orange); }
+    .metric:nth-child(4) .value { color: var(--purple); }
+    .metric .label {
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .chips {
+      display: flex;
+      justify-content: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      margin-top: 12px;
+    }
+    .metric-chip {
+      border: 1px solid var(--border);
+      background: var(--surface);
+      border-radius: 999px;
+      padding: 4px 9px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+    .metric-chip b {
+      color: var(--text);
+      font-variant-numeric: tabular-nums;
+    }
+    .grid-2 {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) minmax(280px, 0.8fr);
+      gap: 18px;
+      align-items: start;
+    }
+    .panel {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 8px;
+      box-shadow: var(--shadow);
+      overflow: hidden;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      table-layout: fixed;
+      font-size: 14px;
+    }
+    th, td {
+      border-bottom: 1px solid var(--border);
+      padding: 10px 12px;
+      vertical-align: middle;
+      text-align: center;
+      overflow-wrap: anywhere;
+    }
+    th {
+      background: var(--blue-soft);
+      color: #173e63;
+      font-weight: 700;
+      position: sticky;
+      top: 0;
+      z-index: 1;
+    }
+    tbody tr:nth-child(even) { background: #fbfcfe; }
+    tbody tr:hover { background: var(--gold-soft); }
+    .notes {
+      margin: 0;
+      padding: 14px 18px 14px 34px;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .notes li + li { margin-top: 8px; }
+    .filters {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
+      margin-bottom: 14px;
+    }
+    select {
+      min-width: 150px;
+      min-height: 36px;
+      border: 1px solid var(--border);
+      border-radius: 6px;
+      background: var(--surface);
+      color: var(--text);
+      padding: 6px 9px;
+      font-size: 14px;
+    }
+    .items {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 12px;
+    }
+    .item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-left: 5px solid var(--blue);
+      border-radius: 8px;
+      padding: 14px;
+      box-shadow: var(--shadow);
+      min-height: 170px;
+      display: flex;
+      flex-direction: column;
+      gap: 9px;
+    }
+    .item.risk { border-left-color: var(--rose); }
+    .item.positive { border-left-color: var(--green); }
+    .item.neutral { border-left-color: var(--blue); }
+    .item.empty {
+      grid-column: 1 / -1;
+      min-height: 80px;
+      text-align: center;
+      justify-content: center;
+      color: var(--muted);
+    }
+    .item h3 {
+      margin: 0;
+      font-size: 16px;
+      line-height: 1.42;
+      letter-spacing: 0;
+    }
+    .meta {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      flex-wrap: wrap;
+      color: var(--muted);
+      font-size: 12px;
+    }
+    .snippet {
+      margin: 0;
+      color: #334150;
+      font-size: 14px;
+      flex: 1;
+    }
+    .zh-summary {
+      margin: 0;
+      padding: 9px 10px;
+      border-radius: 6px;
+      background: #fbfcfe;
+      border: 1px solid var(--border);
+      color: #253243;
+      font-size: 14px;
+    }
+    .zh-summary strong {
+      color: var(--purple);
+    }
+    .badge {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 999px;
+      padding: 3px 8px;
+      font-size: 12px;
+      line-height: 1.3;
+      border: 1px solid transparent;
+    }
+    .badge.entity {
+      background: var(--purple-soft);
+      color: var(--purple);
+      border-color: #d9d0f2;
+    }
+    .badge.sentiment-risk {
+      background: var(--rose-soft);
+      color: var(--rose);
+      border-color: #efc8d2;
+    }
+    .badge.sentiment-positive {
+      background: var(--green-soft);
+      color: var(--green);
+      border-color: #c7ead8;
+    }
+    .badge.sentiment-neutral {
+      background: var(--blue-soft);
+      color: var(--blue);
+      border-color: #c8dff3;
+    }
+    .status {
+      display: inline-block;
+      min-width: 72px;
+      border-radius: 999px;
+      padding: 3px 9px;
+      font-size: 12px;
+    }
+    .status.ok {
+      background: var(--green-soft);
+      color: var(--green);
+    }
+    .status.warn {
+      background: var(--orange-soft);
+      color: var(--orange);
+    }
+    footer {
+      color: var(--muted);
+      font-size: 12px;
+      text-align: center;
+      padding: 0 0 32px;
+    }
+    @media (max-width: 860px) {
+      .metrics, .items, .grid-2 {
+        grid-template-columns: 1fr;
+      }
+      h1 { font-size: 24px; }
+      th, td { padding: 9px 8px; font-size: 13px; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <h1>稳定币海外舆情日报</h1>
+      <p class="subline">生成时间：2026-12-18 12:52（北京时间） · 免费公开源 · 每日 08:00 自动更新</p>
+      <div class="actions">
+        <a class="button" href="data/latest.json" target="_blank" rel="noopener">latest.json</a>
+        <a class="button" href="archive/2026-12-18.json" target="_blank" rel="noopener">archive.json</a>
+      </div>
+    </div>
+  </header>
+
+  <main class="wrap">
+    <section>
+      <div class="metrics">
+        <div class="metric"><span class="value">118</span><span class="label">匹配条目</span></div>
+        <div class="metric"><span class="value">6</span><span class="label">活跃主题</span></div>
+        <div class="metric"><span class="value">18</span><span class="label">风险/监管信号</span></div>
+        <div class="metric"><span class="value">8</span><span class="label">可用来源</span></div>
+      </div>
+      <div class="chips"><span class="metric-chip">News RSS <b>107</b></span><span class="metric-chip">RSS Feed <b>11</b></span></div>
+    </section>
+
+    <section class="grid-2">
+      <div>
+        <h2>核心叙事</h2>
+        <div class="panel">
+          <table>
+            <thead><tr><th style="width: 20%">主题</th><th style="width: 16%">数量</th><th>代表链接</th></tr></thead>
+            <tbody>
+        <tr>
+          <td>Tether</td>
+          <td>50</td>
+          <td><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jLTdSLWduRU5SQWZBWklSMmpIa0RfSThNQmRzUlNHRlpTREMwOS11ZUFCM25YOHpYLWVHZXJWRHFDTWx0T1AwQV9RMi1KbGlnTzlkMjFn?oc=5" target="_blank" rel="noopener">Tether (USDT) Trades in Russia Set to Shed a 22% Stablecoin Tax - Cryptonews.net</a></td>
+        </tr>
+        
+
+        <tr>
+          <td>USDT</td>
+          <td>49</td>
+          <td><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jLTdSLWduRU5SQWZBWklSMmpIa0RfSThNQmRzUlNHRlpTREMwOS11ZUFCM25YOHpYLWVHZXJWRHFDTWx0T1AwQV9RMi1KbGlnTzlkMjFn?oc=5" target="_blank" rel="noopener">Tether (USDT) Trades in Russia Set to Shed a 22% Stablecoin Tax - Cryptonews.net</a></td>
+        </tr>
+        
+
+        <tr>
+          <td>Stablecoin</td>
+          <td>37</td>
+          <td><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTFBQaFhzeHMtUklBYTNJZk1HYlVwdWkwajNCdUluZVlLcE9RU2Q4eTFTeGxQblhISWh1VmYzTldGT0gzcU1WVDFXcUZfcU80R29BQndPbThJcFpKdlpFcUg3WGkxN3paalBqOWJWYjBINA?oc=5" target="_blank" rel="noopener">Circle Leads Stablecoins but Trails Rivals Where USDC Is Actually Being Used - BeInCrypto</a></td>
+        </tr>
+        
+
+        <tr>
+          <td>USDC</td>
+          <td>23</td>
+          <td><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTFBQaFhzeHMtUklBYTNJZk1HYlVwdWkwajNCdUluZVlLcE9RU2Q4eTFTeGxQblhISWh1VmYzTldGT0gzcU1WVDFXcUZfcU80R29BQndPbThJcFpKdlpFcUg3WGkxN3paalBqOWJWYjBINA?oc=5" target="_blank" rel="noopener">Circle Leads Stablecoins but Trails Rivals Where USDC Is Actually Being Used - BeInCrypto</a></td>
+        </tr>
+        
+
+        <tr>
+          <td>Circle</td>
+          <td>18</td>
+          <td><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTFBQaFhzeHMtUklBYTNJZk1HYlVwdWkwajNCdUluZVlLcE9RU2Q4eTFTeGxQblhISWh1VmYzTldGT0gzcU1WVDFXcUZfcU80R29BQndPbThJcFpKdlpFcUg3WGkxN3paalBqOWJWYjBINA?oc=5" target="_blank" rel="noopener">Circle Leads Stablecoins but Trails Rivals Where USDC Is Actually Being Used - BeInCrypto</a></td>
+        </tr>
+        
+
+        <tr>
+          <td>Robinhood</td>
+          <td>4</td>
+          <td><a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE9CV0xVLUpGdmdCcTY2WWRoNTRiZE1Hd19ZUlJWY2otcjc2NTQzLVBaVEpna3lsRmh0TGpvTHdfdkhaa2JIZjBiOHVoUWpGR0hGOUV4MFMxRXBiRURMYnAtMFlyaVFfS2tzVjhvYXIyZnhLcG1xZTlYakZwOC0?oc=5" target="_blank" rel="noopener">Robinhood Seeks Full Trust Powers in National Crypto Bank Filing - Altcoin Buzz</a></td>
+        </tr>
+        </tbody>
+          </table>
+        </div>
+      </div>
+      <div>
+        <h2>覆盖说明</h2>
+        <div class="panel"><ul class="notes"><li>X/Twitter direct monitoring is not enabled because official API read access is paid. This dashboard avoids scraping or bypassing access controls.</li><li>Bluesky search uses the public endpoint when available. If it returns 403, add free-account BSKY_IDENTIFIER and BSKY_APP_PASSWORD repository secrets.</li><li>Reddit RSS and Mastodon public search may be rate-limited or incomplete depending on the platform.</li><li>YouTube search is optional and only runs when a free-quota YOUTUBE_API_KEY secret is configured.</li></ul></div>
+      </div>
+    </section>
+
+    <section>
+      <h2>重点发言与文章</h2>
+      <div class="filters">
+        <select id="entityFilter" aria-label="主题筛选"><option value="">全部主题</option><option value="Circle">Circle</option><option value="USDC">USDC</option><option value="Tether">Tether</option><option value="USDT">USDT</option><option value="Stablecoin">Stablecoin</option><option value="Robinhood">Robinhood</option></select>
+        <select id="sentimentFilter" aria-label="信号筛选">
+          <option value="">全部信号</option>
+          <option value="risk">风险/监管</option>
+          <option value="positive">积极进展</option>
+          <option value="neutral">中性</option>
+        </select>
+        <select id="platformFilter" aria-label="来源筛选"><option value="">全部来源</option><option value="News RSS">News RSS</option><option value="RSS Feed">RSS Feed</option></select>
+      </div>
+      <div class="items" id="items">
+      <article class="item neutral" data-entities="Circle|USDC|Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 00:37</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMib0FVX3lxTFBQaFhzeHMtUklBYTNJZk1HYlVwdWkwajNCdUluZVlLcE9RU2Q4eTFTeGxQblhISWh1VmYzTldGT0gzcU1WVDFXcUZfcU80R29BQndPbThJcFpKdlpFcUg3WGkxN3paalBqOWJWYjBINA?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Circle Leads Stablecoins but Trails Rivals Where USDC Is Actually Being Used - BeInCrypto</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 Circle、USDC、Stablecoin。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Circle Leads Stablecoins but Trails Rivals Where USDC Is Actually Being Used BeInCrypto</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">USDC</span><span class="badge entity">Stablecoin</span>
+          <span>score 44.85</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT|Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 00:32</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiVkFVX3lxTE5jLTdSLWduRU5SQWZBWklSMmpIa0RfSThNQmRzUlNHRlpTREMwOS11ZUFCM25YOHpYLWVHZXJWRHFDTWx0T1AwQV9RMi1KbGlnTzlkMjFn?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">Tether (USDT) Trades in Russia Set to Shed a 22% Stablecoin Tax - Cryptonews.net</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT、Stablecoin。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Tether (USDT) Trades in Russia Set to Shed a 22% Stablecoin Tax Cryptonews.net</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span><span class="badge entity">Stablecoin</span>
+          <span>score 44.79</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Tether|USDT" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 03:49</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxPbFhRc0ltZ2Y4SEhlQUNmYkZjNzUxQ3JYbWlJajhDMHI0NEtVakd3VEloeGdQZjl5cTdqXzMwd3puZjhBN2lXaXNQb1diQmRkZmRORU9fRy1UMW5iSXd2SERMMXJEZFJ6OC1oM1pseU93QkhyTDZfZlVXVVp6SjdERUFIUE54VnRic3JYallvZ085VW0wQy1aeg?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">Colorado Judge Drops USDT Freeze Requirement for Tether - The Defiant</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注安全、合规和市场冲击。</p>
+        <p class="snippet">Colorado Judge Drops USDT Freeze Requirement for Tether The Defiant</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 44.35</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Tether|USDT" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 03:48</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE1SOEJNdmZna3ZaVWNkbG83UHZjbDRXUjRJOUpKTkR4SjhRSzh4ZzJBN0stX2NSVjNrS0VCT3AwUU5QRjl4R2hDQmNYemtxa2FoYWNRbzZsckVXMENad1VhT2U4ajU1eS1nTkVHNw?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币支付、结算和钱包接入场景继续扩展">Tether wins relief from USDT freeze order over 85,000 wallets - Crypto News</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：稳定币支付、结算和钱包接入场景继续扩展，涉及 Tether、USDT。后续关注安全、合规和市场冲击。</p>
+        <p class="snippet">Tether wins relief from USDT freeze order over 85,000 wallets Crypto News</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 44.34</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 11:45</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9wZzVQNl9yT0VOWDBRYjY2TlNFdmZMSUZhdURNbkFFcEZUYW1kelBWU3FFZFFCMUVucG9UcG9icHpGcjFqeDJaS3JUQTljMVM5QTd5QmdaejFWSkk4cE4xdEt0RTNqd1k?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">1 USDT to SWARMFINANCE - Tether to SwarmFinance Live Exchange Rate - Bleap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">1 USDT to SWARMFINANCE - Tether to SwarmFinance Live Exchange Rate Bleap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 44.3</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 11:45</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE0tNHZqWEh0TjBHTGlQcHh2ZFpGUG1BUTU0YmphV096ZGRiVGxxTV9qYmZMZGhpcWZxWDdPUzVJb214NWtYcG5vcWkxUDY4dkUzTng3TFdHSGcxRUFLLUJNblVCUUhNRFVfdzROUWxoa1ptczJZOTZvZTg0TTk?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">1 HOOKE to USDT - 胡克 to Tether Live Exchange Rate - Bleap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">1 HOOKE to USDT - 胡克 to Tether Live Exchange Rate Bleap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 44.3</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 11:45</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1OTm5BbkF6WmlDSldfT19yaUR4N1c5Rk1YSFBYUmV6WkRNMGs1SGlZRFE0WTE1eDB6YVNpWThTWEJ1YUZWOTlGVGZEUnJ0TXlvTGxDSVJ4UmZsTjlPdHlpaDBUUFBsaGc?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">1 USDT to TOYS - Tether to Toycoin Live Exchange Rate - Bleap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">1 USDT to TOYS - Tether to Toycoin Live Exchange Rate Bleap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 44.3</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 11:43</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE13ZWhtQ0JwSVFEcHk3TG1XUGYwbTE3SVZ5dFdyM184ZFNhUDJKcllxNjVfTEE5QWtZWDd5SXdIWEIzQVNsU1laVUotRGNRTGxGOUNUUUdocDNGWjdYSkZDeDR3?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">1 MIKECOIN to USDT - Mike Coin to Tether Live Exchange Rate - Bleap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">1 MIKECOIN to USDT - Mike Coin to Tether Live Exchange Rate Bleap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 44.28</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 11:42</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiZEFVX3lxTE5wampQNndzUU1vQ1FpZzlCbkpIckZVSE0xQTFFTVVmR0hackdUYXFmaDNCOHJIUkU4YWZpUmJkODFGUC1FUEJTZ3ItTjNScE5sUFR5djZkaWtFaTVaZHc5dXBuaWM?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">1 USDT to SWARMCONTR - Tether to SwarmControl Live Exchange Rate - Bleap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">1 USDT to SWARMCONTR - Tether to SwarmControl Live Exchange Rate Bleap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 44.27</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Stablecoin" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 12:20</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMic0FVX3lxTFBBX2FWSHhzMjVxZFJhd1B6Nms0LW90cWNzc054QjFLWVNCems5eW5JUzB5bWRpTjRhUlZ1RkJsTUQ3bm1IZ2l4SUdpZDRTUE1WS3dTMG9ONkdTMWt0YjNuckVhaXdZbVZkTjNLcjhwSjNTQU0?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币监管和立法进展成为讨论重点">This new Nigerian regulation seeks to improve stablecoins adoption while lowering startup tax costs - Techpoint Africa</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：稳定币监管和立法进展成为讨论重点，涉及 Stablecoin。后续关注合规、立法和跨境影响。</p>
+        <p class="snippet">This new Nigerian regulation seeks to improve stablecoins adoption while lowering startup tax costs Techpoint Africa</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 44.05</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Tether|USDT" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 03:15</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxOdnAwNXlvcXhlOXY3M3NGbFhiMXZUeHBQOTY5NTJQV0wxY1pRZl9hcHNvMzV2YkpaVnZLSm1zQjB1MHdjcFVEb2RRbl9yLWRkZXN5bkd6X2dDT09GWHJ5RVZPVnlpV1hReFZHQVhHTjA5bXh1WjdLT2dOSE03RURudUVkY18?oc=5" target="_blank" rel="noopener" title="中文标题：市场关注稳定币储备透明度和赎回稳定性">1 USDT to UGR - Tether to UNITED GOLD RESERVE Live Exchange Rate - Bleap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：市场关注稳定币储备透明度和赎回稳定性，涉及 Tether、USDT。后续关注储备、赎回和稳定性。</p>
+        <p class="snippet">1 USDT to UGR - Tether to UNITED GOLD RESERVE Live Exchange Rate Bleap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 43.99</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle|USDC" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 11:14</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMihwFBVV95cUxPNUlSeFRXZURjZDJtNnlJWHBzMHpwdDAzYmtHZ0xkbUt2RWVtRzFHcGF0UmNiTU4wbEFxQXE1ZFdCUlBpQndjc1BDaW1xTXdFXzRUU3BWQ1ZKYmRpQTc2RkUxY0ZocjRDZXpYTlQ1aXNQelpyQ0Vzc09kV180WU13WktXbjBwUzQ?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">French retail giant Carrefour uses Circle’s USDC for first cross-border financial transfer - Crypto Briefing</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 Circle、USDC。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">French retail giant Carrefour uses Circle’s USDC for first cross-border financial transfer Crypto Briefing</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">USDC</span>
+          <span>score 43.98</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Stablecoin" data-sentiment="risk" data-platform="RSS Feed">
+        <div class="meta">
+          <span>RSS Feed</span>
+          <span>CoinDesk</span>
+          <span>2026-12-18 04:44</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://www.coindesk.com/business/2026/12/17/ubs-joins-stablecoin-reserve-race-with-new-fund-plans-tokenized-shares-for-2027" target="_blank" rel="noopener" title="中文标题：市场关注稳定币储备透明度和赎回稳定性">UBS joins stablecoin reserve race with new fund, plans tokenized shares for 2027</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：市场关注稳定币储备透明度和赎回稳定性，涉及 Stablecoin。后续关注储备、赎回和稳定性。</p>
+        <p class="snippet">The Swiss banking giant&#x27;s asset management arm is targeting stablecoin issuers ahead of the GENIUS Act taking effect in January.</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 43.62</span>
+          <span>@Krisztian Sandor</span>
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="USDC|USDT|Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 21:38</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE5jX0hXQ0JDX1BIMms3NEhOOENsd3V0dGd0aFlpMXVmLUVRTDhwU18zT09DZndtUGhtQkhlZWphMDJaa0w1VXFDZ2h5Q25LbE9GTWlIQ1J4bHVvZw?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应量创出新高，稳定币需求仍在上升">Stablecoins beyond USDC and USDT now hold 35% of Solana’s supply, SolanaFloor says - Cryptonews.net</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应量创出新高，稳定币需求仍在上升，涉及 USDC、USDT、Stablecoin。后续关注供应、流动性和市场份额。</p>
+        <p class="snippet">Stablecoins beyond USDC and USDT now hold 35% of Solana’s supply, SolanaFloor says Cryptonews.net</p>
+        <div class="meta">
+          <span class="badge entity">USDC</span><span class="badge entity">USDT</span><span class="badge entity">Stablecoin</span>
+          <span>score 42.98</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Circle|Stablecoin" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 01:33</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMi3gFBVV95cUxOVmtNMGkwcmR0VFVXOV9qWmhLUGNfc1UzZTNhY3BnUjBTOGY5bEd5SXQ5OVFvQjFnMVB5WTB5N2Rfc0JnQVdYN293R0dpUU00cS1qVmI4N2VYdlVZaTFZX1RPSF9oMkJSQ1U1NmhKVXB3bGJWUXk5WmtPUHlEY2NOTTRtMTJUNVc0Nm1oa0JqZVJvaW5FYTNkR2NMUTVZRzlnZkppQ0ZmanBJaDRobWlMR3d3cjdoVzN2d0dVdERZY3lzbng1c1ZuTkZNV2pnc1J2VFJiRmN1bEotY3hYN2c?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币监管和立法进展成为讨论重点">Circle Internet Group (CRCL) rises as crypto sentiment improves and stablecoin regulation remains a tailwind - Quiver Quantitative</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：稳定币监管和立法进展成为讨论重点，涉及 Circle、Stablecoin。后续关注合规、立法和跨境影响。</p>
+        <p class="snippet">Circle Internet Group (CRCL) rises as crypto sentiment improves and stablecoin regulation remains a tailwind Quiver Quantitative</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">Stablecoin</span>
+          <span>score 42.92</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 06:59</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE5oa1JrMzBBRUZ6bkEtanV5eE5lZXhRUTNVemh6b0dlcFpaSE1JM2hwX0hYam5tZjJ5MUk2WmZRZzIzUjRMUGZyUk5SME5FLS0tT2hBVTFBc18zdw?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应量创出新高，稳定币需求仍在上升">PayPal USD (PYUSD) Supply Jumps 6.5% in a Month as Tether (USDT) Shrinks - Cryptonews.net</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应量创出新高，稳定币需求仍在上升，涉及 Tether、USDT。后续关注供应、流动性和市场份额。</p>
+        <p class="snippet">PayPal USD (PYUSD) Supply Jumps 6.5% in a Month as Tether (USDT) Shrinks Cryptonews.net</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 41.32</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 06:56</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE9zWkhXWFloLXlOeC1MV2JjQ2hCbElxSlMxcFhib3pQbzU1X21IdWludUJLUHdSTHJYdmd3WnA3MnFDWDFLeU5tR0l4Q2hwQnEwMWhpR1pQYzctc2k0dFZZWg?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">1 WEIGHED to USDT - weighed to Tether Live Exchange Rate - Bleap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">1 WEIGHED to USDT - weighed to Tether Live Exchange Rate Bleap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 41.3</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Circle|USDC" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 22:35</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxNcVhvbDhmZW1tQkpxU0N6OC1fdnZKYTdSSm9uQnhGYkVUNzZuWFI4dVVlaTRZVEtibTljQlpTS1J1R1ZxQ3RxcWpUQXBkWXRrOWpaTjlGV3ZmcEI1TjA3NzJXZkdQNHlqaUFWUVBFVmFxbVY5RFdCQlBETHJpMjRNQU8tQWFhWm9jZGxrWlN3VzljajNfenpHeE9MelJRNkU?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币支付、结算和钱包接入场景继续扩展">tZERO and Circle plan USDC settlement for tokenised securities - Yahoo Finance</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：稳定币支付、结算和钱包接入场景继续扩展，涉及 Circle、USDC。后续关注支付结算和应用落地。</p>
+        <p class="snippet">tZERO and Circle plan USDC settlement for tokenised securities Yahoo Finance</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">USDC</span>
+          <span>score 41.07</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 06:05</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiggFBVV95cUxOYnJKdWRfZ0ZlWUVqdHI2VlhkTXNEcFZ0bTYwVDBkSkRTVTVkQ3JVU2RyQWhlNTJHbEJFY1RpcW9NelBOd0IwUWk0MEROd1E4MGlwM09xYUJRQkJFaExZLVlKeVh6eC1YMk11Qm1UWXV3UEoyaERLQlhpX0QtLTg0UnlR?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">1 USDT to AGI - Tether to Artificial Gambling Intelligence Live Exchange Rate - Bleap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">1 USDT to AGI - Tether to Artificial Gambling Intelligence Live Exchange Rate Bleap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 40.76</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 02:11</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE5QejBwbGxTNTJmX1IwM0oxR0s0OGV2S29mWDNzVU90OVdkSFJscHE1a0Y1MjBvSkNtVm1uYk4tVExIMloyRks5WHRKcU93RnpmQi1BQUxkQ21XRVhWaGxUanJrZktFM1l0WnB5MkpSTkxJdzNuRGdYLTNB?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">1 USDT to STUMPY - Tether to Stumpy The Whale Live Exchange Rate - Bleap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">1 USDT to STUMPY - Tether to Stumpy The Whale Live Exchange Rate Bleap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 38.32</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Stablecoin" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 20:13</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiiAJBVV95cUxNM2lhYTU3X1dfU3NmbXlQTF9RcmhSZ3V6bjR6SlVNU1hvS3lVNW1qcnVBUkFiQmVOa1Z5VktjSndXMmJyUVU2Rkd1VVZ6ZE9Ga0JpTVlIU1hnZDVHZDI3NzFsRjhaVmxHZk1GeEhOSjZqWE9YTGo1LVZzcGhpVzFUVU40VjA0NjlEcDY1Vi1rVnNBUG0xVGN2M2lPMW8wdHRqbjUzaTZsazhBcmRsbVdqaDFXV2RtLTNibVlfWmdvT3I2dTRrLTR6Y3UyZlg4NGdaWU5fR2VXWEJjZ1FIQjEybWdyZUpBUWJRdnpVWGtVMHFwVm9QNUVDUmNNZVNLS3VmbGx0WTZCSzM?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币支付、结算和钱包接入场景继续扩展">GENIUS Act Enacted, Establishing A Regulatory Framework For Payment Stablecoins Issued Or Sold In The United States - Legal 500</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：稳定币支付、结算和钱包接入场景继续扩展，涉及 Stablecoin。后续关注供应、流动性和市场份额。</p>
+        <p class="snippet">GENIUS Act Enacted, Establishing A Regulatory Framework For Payment Stablecoins Issued Or Sold In The United States Legal 500</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 37.09</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="USDC" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 12:02</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQUnVsUVdSbURtakJFTnlEa2hHVDFycXA2VGdKOXUyM1JQbE1oSmhNUGJDa3VYcjhwZUJsalpGVGo1SHdvZUJVUnRzd2JoT1NwdjJha3lLcVEtOWx4M041SW9Gam5sR1VCa19MOFBSd2FhRkJucjdjVjdiN3BGV3V3ODdpckM?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Retail Giant Carrefour Completes Its First Cross-Border Intragroup Transfer Using USDC - Kriptofoni</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 USDC。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Retail Giant Carrefour Completes Its First Cross-Border Intragroup Transfer Using USDC Kriptofoni</p>
+        <div class="meta">
+          <span class="badge entity">USDC</span>
+          <span>score 36.98</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 11:54</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMijgFBVV95cUxPU3RyVC01U3BtNDV5WENjVVFoR0ZjNzZ5cWhFYVJVTTAweHF0czB2THFZWlZyYWV5dU9DUXllcnlwMHVYZVNZV2hzdENpWF9yVHJWNmgwOTlCTnhPLXpScF85cXRGWXVRWmU4WU54eXRtZFNvQjAzTkg4LWdwMThnQzgtcG5ydklCLTh4UldR?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币相关海外讨论出现新动态">U.S. Bank completes its first live stablecoin s... - Pluang</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币相关海外讨论出现新动态，涉及 Stablecoin。后续关注市场叙事和后续进展，后续需结合原文链接继续核验。</p>
+        <p class="snippet">U.S. Bank completes its first live stablecoin s... Pluang</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 36.89</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle|Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 23:43</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxPX01qM0ZsZTAyRXpoekt6ekc3UmxQdlpqOVc4RzJKUTJCX2JOcVI0ZkFxR2owcWNGQThHWWJIRXUwYWhMVUJqRVJRei1yeG1TVHVWLVJtdEl1Vk9nTnRqVHZrN0U5ODhpVk5CMmNULTFET2RHNExSNy0yRzZwSVo3SFVVOW9TREdwR0M0cndWQTdPRGZHbVRtaE1nOFhaUnB3M1pNTXM0TDFpdjZtTi15YXY2SnpRdw?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币支付、结算和钱包接入场景继续扩展">KG Financial joins Circle Alliance Program for stablecoin payments - The Paypers</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币支付、结算和钱包接入场景继续扩展，涉及 Circle、Stablecoin。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">KG Financial joins Circle Alliance Program for stablecoin payments The Paypers</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">Stablecoin</span>
+          <span>score 36.79</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Stablecoin" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 03:25</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxQQWF3RnJFVVZUMkVuSExvUnloaEt1QU9sZ3pQVURmakFTakVWVDgtNF81VlVrT1NVRHZveWs5OVFuY19UYUlPa0M0U2ZPbm50VFk0M2tVS0Y1c1VmUGE0ZFczSEtjRkVMS2ZxQXl1VGJBWHFQOWE0dG5qNE14eEFtRWczZkR3bGxPR3BZN1JsbWNhcktKVXc?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币相关海外讨论出现新动态">OCC opens stablecoin licensing under Genius Act - DL News</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：稳定币相关海外讨论出现新动态，涉及 Stablecoin。后续关注市场叙事和后续进展。</p>
+        <p class="snippet">OCC opens stablecoin licensing under Genius Act DL News</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 36.59</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Stablecoin" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 03:24</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMingFBVV95cUxQbHVqcDd0QjVwV19yRXRDTjFZeS1KS0ViczNpYkItWnNWYTROdFJZNVE3TWs2dGh4LXBoQ3pHbjFzTUVoQnZMcXNvZGhnbU1RMTlHTGxEalNFOVgwQ283d1VBUTRvNFNHU0VFcG9PLVNkcGU2MnpyV192WnNYY2pXUWxTbXBBRGI2SXAwT29FNlhrTGlZaE9MdlhTWDFVQQ?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币相关海外讨论出现新动态">Questions linger about how stablecoin issuers can fail safely - American Banker</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：稳定币相关海外讨论出现新动态，涉及 Stablecoin。后续关注市场叙事和后续进展。</p>
+        <p class="snippet">Questions linger about how stablecoin issuers can fail safely American Banker</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 36.58</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 11:17</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxQRVBKZzdpeGNMZENYRTdaV2F1MHVvOGd6Q1dyeXdxbjBlZG9DT085V2wxVTN5YU1jc05ZeENnblBQYnJhTmFrWGFPUTdPaTBtbnFIT0VJV3djNU5Tek5KaEFDZHNyS1lLOFBEeGw2OUQ4akhxY1h4SVptOHJTVUJmV3hsajdoX2hpdFo2Tg?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">Russia approves VAT exemption for USDT transactions - grafa.com</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Russia approves VAT exemption for USDT transactions grafa.com</p>
+        <div class="meta">
+          <span class="badge entity">USDT</span>
+          <span>score 36.51</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="USDC" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 11:12</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMikgFBVV95cUxPeTJZLWtkdE5ndlBhWWw4a2htZzJEajRrLXhlZnpIMUM0eFZpQ3gxSmFqcmh1dTZVMjN2eEk5NG1TUTY5Y2VtQ3pxQlRUeUZaYi15RDJIQWlXQ2w5cDE0Tnp3VzZiZEVYSEdMbVFtQVZ0ODdCT2RyMkZnLTdtQ2lqNXpVZkNSNU5QRl9lWURnZHRydw?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">MoneyGram Uses Crossmint Infrastructure to Deliver Remittances in USDC - Fintech Singapore</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 USDC。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">MoneyGram Uses Crossmint Infrastructure to Deliver Remittances in USDC Fintech Singapore</p>
+        <div class="meta">
+          <span class="badge entity">USDC</span>
+          <span>score 36.46</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 11:08</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE1NNUpyYW1Wb3M3ZkFNckVTNk9UX3kydWdhVnM5OHdpdXF2ejNLazNEbTkzYUdUM0JLckhjS3ZRVFRkOV95WWFRTGtqM0JlVmM0c2g5SQ?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币相关海外讨论出现新动态">Carrefour Completes First Cross-Border Affiliate Fund Transfer Using Stablecoin - bloomingbit</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币相关海外讨论出现新动态，涉及 Stablecoin。后续关注市场叙事和后续进展，后续需结合原文链接继续核验。</p>
+        <p class="snippet">Carrefour Completes First Cross-Border Affiliate Fund Transfer Using Stablecoin bloomingbit</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 36.41</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Stablecoin" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 18:45</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMifkFVX3lxTE96UEhpNHI0cjNWb3FHcHVkZFJLX3VtUVBaOUd5N1FPUGE3ZlFvdlpqUGE1MWFvZUVncUhYVUI2a3RMUEVjNWV1MkhaRFNqLXZMRTJ0cUtHUkJKcTd6YVlGNVAtV3IyM04ydl9SRTIxQWdCQUpGblRUOUZMWFlNdw?oc=5" target="_blank" rel="noopener" title="中文标题：市场关注稳定币储备透明度和赎回稳定性">Bank of England Stablecoin Rules Are Final: A £40 Billion ($51 Billion) Cap and 30% of Reserves Earning Nothing - FinanceFeeds</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：市场关注稳定币储备透明度和赎回稳定性，涉及 Stablecoin。后续关注合规、立法和跨境影响。</p>
+        <p class="snippet">Bank of England Stablecoin Rules Are Final: A £40 Billion ($51 Billion) Cap and 30% of Reserves Earning Nothing FinanceFeeds</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 36.18</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="USDC|Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 22:42</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE0yeEJZZXlwLXhrZ2xwMEVtOU0wTjJWMzhtdGR5WmNZdjZ4cFVIc0hzMExqYnQ2R2xkM2NuY2VpSUdfZVRMRDFfQ1JJUU0zOTIwRnY2Q1diRHFydw?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Arbitrum (ARB) Stablecoins Lose $191M in a Week as USDC Pulls Out - Cryptonews.net</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 USDC、Stablecoin。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Arbitrum (ARB) Stablecoins Lose $191M in a Week as USDC Pulls Out Cryptonews.net</p>
+        <div class="meta">
+          <span class="badge entity">USDC</span><span class="badge entity">Stablecoin</span>
+          <span>score 36.15</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle|USDC" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 22:13</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE1Tel95d0UyMGNjamRuS1dFNWVFRVBnaGgybW02SlkwSFhNbWxYV19vOE5BeHFiR0REYUp4eHBQY09GT2p4Q2M5ZGgteXlsMGE4OGhPSVdzWQ?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Circle Ranks 14th of 15 in USDC Payroll Tools - Cryptonews.net</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 Circle、USDC。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Circle Ranks 14th of 15 in USDC Payroll Tools Cryptonews.net</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">USDC</span>
+          <span>score 35.84</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Tether" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 01:53</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxNbDQ4d1dTQUozMmFaSExaOUpNUjRCMVZfS2R0U1dCT2JfMVdrNU5oTUpoREtiQV94dTlDMnlIT2ZPRFNoYUd3QmprMWZxbXN6NzNuQ1hEY3Vka3BDQS0yVlJ6bGRRYUVUTkkwZFFzYWs2VHh3TEhMWTEzTEd2dFN5dW94VFRxSS1MdUl3eVBfd0tkV004cDF6dHNCb3FXNllKMU9mNkhidmx0dTZDMUhRag?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">Tether’s $526 Million Case Exposes Battle Over Crypto Freezes - Bloomberg.com</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：USDT 供应和 Tether 市场地位受到关注，涉及 Tether。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Tether’s $526 Million Case Exposes Battle Over Crypto Freezes Bloomberg.com</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span>
+          <span>score 35.64</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Stablecoin" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 01:34</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxNbWlRWnhEWTRGSXFReFVtXzJFYWhvRWpuREJic3c2bHlLM3oySUsyaE9PSHQ3dFR6VFFsejh6M21mQnRxVTdDNHNudXp5UjNrQ19Xa3JWZEZBVmlUYWNpMVVESi12aDZGbWR6bjc0dUFKd1F0Y090VmVPQm9xT0ZZTVg2VEZneHpaVlNXM1FvcUhycjhVcUtrV0pnYjZxdlNBQko0UQ?oc=5" target="_blank" rel="noopener" title="中文标题：市场关注稳定币储备透明度和赎回稳定性">DFSA Sets Stablecoin Reserve Test for Dubai Financial Centre - The Defiant</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：市场关注稳定币储备透明度和赎回稳定性，涉及 Stablecoin。后续关注储备、赎回和稳定性。</p>
+        <p class="snippet">DFSA Sets Stablecoin Reserve Test for Dubai Financial Centre The Defiant</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 35.44</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="USDC" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 09:07</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTFBxSEpJZkNQRl9hSXpmWWFOOFlKUEpfQjRTTG83OE5YWWFZOGhwVUpKSTVJWWVMTEp6VlZQWjBNYjlaX3lXdnBwR21lZ0oxeURQTldEc1ZwTURXZw?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">USDC Treasury mints 250 million USDC on Solana - Cryptonews.net</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 USDC。后续关注供应、流动性和市场份额。</p>
+        <p class="snippet">USDC Treasury mints 250 million USDC on Solana Cryptonews.net</p>
+        <div class="meta">
+          <span class="badge entity">USDC</span>
+          <span>score 35.16</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle|USDC" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 20:22</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxNZk1tdTZSeGR3QmFBd2JFX2h0bGw0SDRyem5RMngtOUpxOUIxejk2aVhManhxdFc0cjZQZXZwZjJZZEllYlpTd2lZWlhJV20wN19DSHlsM1N0S1hOd1VBTUluVldsaGZ4SDVuUy0yVGlIZk9zdnFtVzA2RFVCNEVIcEdYV1lXaUZId2ZwbVd5dXpsUzkyekRTeEU5WllHb1pqZWZ1M016TmE3NjJXM1JuV1hGUQ?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币支付、结算和钱包接入场景继续扩展">Extended agrees deal with Circle covering USDC settlement on Arc - The Paypers</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币支付、结算和钱包接入场景继续扩展，涉及 Circle、USDC。后续关注支付结算和应用落地。</p>
+        <p class="snippet">Extended agrees deal with Circle covering USDC settlement on Arc The Paypers</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">USDC</span>
+          <span>score 34.69</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 20:00</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMi4gFBVV95cUxOM2c1VEZKelp6YklsSjVuQVNyaFh6eFZ5blNUbGoxbXBwMUMzSVp3QnJvQ0VUNXBENjU1RHo2bnFxNGpSUHNlYXdtbzNfLTBadFdZcm14Y0h1alB6cDhOR2pCbmlCTEJ0MGRpRU1Ld1VHM3VFMVk3SjB1ZXZzbXY0YjNlamY3U2tNLXpKZV9MOEQzQWhyZFVUbWN6Y0dPTk9rQ1dlRUllN3lkNWgxZmVVZ3hPSl8yWnpScGpYcXlJWTZKa2JjU2MwMnhjRmQwaHJ0cDZsMExIeGl1Q1ROa3JuVDRB?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币监管和立法进展成为讨论重点">Key facts: Tether VAT exemption passed in Russia; froze over $3.7 billion in illicit USDT - TradingView</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币监管和立法进展成为讨论重点，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Key facts: Tether VAT exemption passed in Russia; froze over $3.7 billion in illicit USDT TradingView</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 34.45</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item positive" data-entities="Stablecoin" data-sentiment="positive" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 04:55</span>
+          <span class="badge sentiment-positive">积极进展</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMivgFBVV95cUxONTY3LUVFS1VQWWFDSjZsZmhCX1dLZzVJZVB6MDYtQ1VLTDUyT1NlX0ZtRzdwc0R4VzlyTDZTNmNxNm15M0MtSnU2LTBabHB1OEZHVGE3SGkxUW9YYnhQVmpwUWVDSHhFRGV2LXNTN0NqaDRjQ0hoNkt5al8wTk1KMHp6THVBWVh1V0d0NERaMDgwVXJTQWRIVkRZbHFpRVpaVWNJSk83SUp6VE5XbmhMWW5NdHRTTkZsUmRfNjFR?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币相关海外讨论出现新动态">Japan’s megabanks near stablecoin trading approval: Report - TradingView</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>积极进展：稳定币相关海外讨论出现新动态，涉及 Stablecoin。后续关注市场叙事和后续进展，后续需结合原文链接继续核验。</p>
+        <p class="snippet">Japan’s megabanks near stablecoin trading approval: Report TradingView</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 34.41</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle|Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 19:49</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxOME5HNWszOUFPQUtYaXVEX3VpOTZlTEMtQURvSnV5OU1yT1p2VnFGNGdhSHVNUEpoN3BNa3VhM1MzNkt2T1JfZjJJbmdiR0NEbjZTaS04S2RENTRGQUVzNkpnWGlBSVNnT1VKeDlNM0dnTFhPTFNqd3ZHNTZjSEZmWXd2NVFFNkx5eGhvUlFxcW52OWJaQXlKZGcwYjRZWm9MZkllVUZMelI3WlNLUElv?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Circle looking to tap Philippine stablecoin market - BusinessWorld</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 Circle、Stablecoin。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Circle looking to tap Philippine stablecoin market BusinessWorld</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">Stablecoin</span>
+          <span>score 34.34</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 07:35</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxNcTl4NXc3eWhEUHQ0MXF0UGxEZHpzbUFuejBISndZaUpISzR0d09OV2RGS3JvZmpZOGwxbkYzNjJ1cm5uNDBGbC1PVFVzekJNLW5lbThob2d4S0hvMlg0RHk3UTNHMWFMLXFDZzl0MktkcjhaTFhRbEFwVVU2R3BoY1pkRVBmSDg3NGU2WEt2OFAzOG5X?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币监管和立法进展成为讨论重点">Circle may have to pull $31 billion from BlackRock fund - TheStreet</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币监管和立法进展成为讨论重点，涉及 Circle。后续关注USDC 生态和机构采用，后续需结合原文链接继续核验。</p>
+        <p class="snippet">Circle may have to pull $31 billion from BlackRock fund TheStreet</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span>
+          <span>score 34.2</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="USDC|Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 19:31</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMi-gFBVV95cUxNdG0zU1NlNzZTWWh3WmV1SWc2SUZZUDFWSDBXVUQyLWpQR3p2WHUyYWdRREtMcEhzN0VCSFdSaklIRUhrQ2pBbmJXUzNtVFZWVFZvWnNEVXJ6SlB3UzhDRURBaV9oeFF1LWM3SmlQZjFpM1RfV1VFdmRmbHRQZ1RGV1gzY2tVYURNTVVPTW5NY3VONzN2UzhzaE1IN2xUODVJazh1UVFuREdSNGtfRGZUUTVaUFNwb2JFT2hEQ3JzZ1BRZXhxbDI2YVZiWWVXR0lVU21oT2dPYzh5VUNPMTVnbVFHTkJuRmJ2ZFQ4TUlJUlViSTlzREJHQldR?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Claireline 2026 Stablecoin Year End Report Finds Supply Fell 7% While Each USDC Dollar Moved About 190 Times - Investing.com</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 USDC、Stablecoin。后续关注供应、流动性和市场份额。</p>
+        <p class="snippet">Claireline 2026 Stablecoin Year End Report Finds Supply Fell 7% While Each USDC Dollar Moved About 190 Times Investing.com</p>
+        <div class="meta">
+          <span class="badge entity">USDC</span><span class="badge entity">Stablecoin</span>
+          <span>score 34.16</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item positive" data-entities="Circle" data-sentiment="positive" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 04:19</span>
+          <span class="badge sentiment-positive">积极进展</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMilAFBVV95cUxQX2Q5WF9qdGFzU1liLVZVNXluWS01TWJGa2pmQm5DdVQ2dXFkVU1CUFV5ZUt1eWY1RmkyWEJtQV9yYUtXcnRic2ZPdFJUZWZxdmVSYkRSM1duWDBtQk1id1NabUJKd2Q5UHFQNmlacmQ0Z3JiLUZqcmhwa0l3MWNsbEpjMXZGQ3NuckdtTXpqNVVPZjlW?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币支付、结算和钱包接入场景继续扩展">Circle Launches Post-Quantum Wallet Registry on Arc - The Defiant</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>积极进展：稳定币支付、结算和钱包接入场景继续扩展，涉及 Circle。后续关注支付结算和应用落地，后续需结合原文链接继续核验。</p>
+        <p class="snippet">Circle Launches Post-Quantum Wallet Registry on Arc The Defiant</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span>
+          <span>score 34.03</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle|USDC" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 19:12</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMimwFBVV95cUxONW5mc1Rpd2dYclFpNjJpRkVRNGVHMEp6SGs2VmlGTDRCMWh3bXNiZzlKR09QekNqNUtzR2M4TU1ZRFlZOWRMVExiYkZxRTlKek16OUxGa1pISHZQN0lvNnowMXRFelUzOS1IUUh0SThIOFQ2Rl9Eb2tmZkJyTlRNZmJQbXhhSHpJVHY4a3FRSkpqRGZHR1hvZ2oyWQ?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Why Is Circle Internet Group (CRCL) Setting A 2027 Post Quantum USDC Deadline? - Yahoo Finance</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 Circle、USDC。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Why Is Circle Internet Group (CRCL) Setting A 2027 Post Quantum USDC Deadline? Yahoo Finance</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">USDC</span>
+          <span>score 33.96</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item positive" data-entities="Circle" data-sentiment="positive" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 03:17</span>
+          <span class="badge sentiment-positive">积极进展</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTFBVYzNWb1FueHlUVmtHSXBDZzFwR1NGMWwzRzVTZmx0U2xLaGYydUVMWHpqUTdYV3RpcHYwem4ySWNibWQtaHdvcENrVGRDa3pIZ0N4Yi1vSE54dw?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币支付、结算和钱包接入场景继续扩展">Circle launches PQ Registry to link wallet addresses to post-quantum keys - Cryptonews.net</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>积极进展：稳定币支付、结算和钱包接入场景继续扩展，涉及 Circle。后续关注支付结算和应用落地，后续需结合原文链接继续核验。</p>
+        <p class="snippet">Circle launches PQ Registry to link wallet addresses to post-quantum keys Cryptonews.net</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span>
+          <span>score 33.39</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Stablecoin" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 22:08</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxOOVF6MkpnWFVEUW13dHV0M0pkWktYRXhRWmlyMDA0aXVGMXprVG5NeHlpZjQ0WHh3QUY1M1dVWDRpQk53RGhWQ01hYTFkRWZmSkRpYjhYVzFUZE5xdF9ZVnNkQ2J3TW41d240cndrQUx6azhtNG9HYkJ6YmRTT2FXYzdFOVBGbkIxYkdCSV8tMkU?oc=5" target="_blank" rel="noopener" title="中文标题：市场关注稳定币储备透明度和赎回稳定性">Dubai’s financial center tightens stablecoin reserve rules for 2027 - Crypto News</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：市场关注稳定币储备透明度和赎回稳定性，涉及 Stablecoin。后续关注合规、立法和跨境影响。</p>
+        <p class="snippet">Dubai’s financial center tightens stablecoin reserve rules for 2027 Crypto News</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 33.29</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 17:20</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMixgJBVV95cUxNWkR6dlBGQmpyZDV0WDFiWTN5dFlaeTNJTXN4NXJtcV80SHZHVlZYMElzM0h6WnN1bTAwX0hnRXRUNFFzQ2JEZkRtaWJlX0xBQVJfcDdObmtjN05pd3g5RDFxd2ZNOEZmbWFQZnd6dURwRFJpczUzQ0dvREdnTUEwU0tROGJFYktPdlB1STF4djduMG8wSUZKcHhqUlI0V2dsU1puSUstVUdRZ1V5bVp4RVhsLWltb0xUU2tiVmlUQVNsYXFFQTFPNVd1cENUOEFWSkNyU3owSG1vVFVOZTFtd0RES3B1Y2UtUHg3Q1dBbjlQZlB5OUJISFZPVmlkOWxkXzdpQmVVc3RBbTdoNGJ3S0NzUHI5bnpsLURrUzhTcnJ5aEFkMS11Zks2VFd4TzBjb1Q1VF9lZ2ZISmRidU1aaXl3MXMzUQ?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">Tether (USDT) Price Today | Quotes &amp; News - Moomoo</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Tether (USDT) Price Today | Quotes &amp; News Moomoo</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 32.79</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Robinhood" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 04:06</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMifEFVX3lxTE9CV0xVLUpGdmdCcTY2WWRoNTRiZE1Hd19ZUlJWY2otcjc2NTQzLVBaVEpna3lsRmh0TGpvTHdfdkhaa2JIZjBiOHVoUWpGR0hGOUV4MFMxRXBiRURMYnAtMFlyaVFfS2tzVjhvYXIyZnhLcG1xZTlYakZwOC0?oc=5" target="_blank" rel="noopener" title="中文标题：Robinhood 相关讨论集中在预测市场和加密产品扩张">Robinhood Seeks Full Trust Powers in National Crypto Bank Filing - Altcoin Buzz</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：Robinhood 相关讨论集中在预测市场和加密产品扩张，涉及 Robinhood。后续关注交易业务和产品扩张。</p>
+        <p class="snippet">Robinhood Seeks Full Trust Powers in National Crypto Bank Filing Altcoin Buzz</p>
+        <div class="meta">
+          <span class="badge entity">Robinhood</span>
+          <span>score 32.02</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 15:51</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxNR0p1ZUJkUklnamdwSGttS2RoNFgzMy1Td0VjbTJ0bk1lOFV5ZU1ab0JYam01N1hrb0VKOHkyMmJ5TGliekhMZmU1bC1YRFFSai1TR1ZwYmdwSzEtMkxfY0tTYUd6QXllT05hZHQ4Q3J5WmlDT0ZET0N6TWk5Y1JKbjI2bHBWVnJES3R2MWJVeUdCdUhmWldhWjJwR2FLZDlOYU03X3hsaVRHclgtQmo1VjhYWEhaazFLdXdB?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">Europol Says Money Launderers Now Lean on Tether&#x27;s Stablecoin - Finance Magnates</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、Stablecoin。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Europol Says Money Launderers Now Lean on Tether&#x27;s Stablecoin Finance Magnates</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">Stablecoin</span>
+          <span>score 31.86</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 03:35</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTFBLTm5iX1ljUWxNaXlXUk1Xbjd5RFVVcnlaVHdWVFZScnl1cWNlcEEtbWkySUljRm1keVlwZHlnRnlpZVVxbXJJS3pIMnNYRVkxZmVxQ2NRWWdMbk9ZNmVjU05FUWxhdEl0VW92SVpGSjIzd0Q5N1E?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币监管和立法进展成为讨论重点">Russia&#x27;s Lower House Passes Bill Exempting Stablecoin Transactions from 22% VAT, Retroactive to September 1 - BigGo Finance</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币监管和立法进展成为讨论重点，涉及 Stablecoin。后续关注合规、立法和跨境影响。</p>
+        <p class="snippet">Russia&#x27;s Lower House Passes Bill Exempting Stablecoin Transactions from 22% VAT, Retroactive to September 1 BigGo Finance</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 31.69</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 03:20</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE1hX2Y2MVJ2SUlOODFDUWhCSzVfcXR5ZlhaZURNRWstWWxQWjI1XzRqN0ZFQ2ZvR1hIZHBhbHRqRmQwOHpZTGlhQTUwbUlUQktld2VIWg?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币监管和立法进展成为讨论重点">Russia’s State Duma Passes Stablecoin VAT Exemption Bill; Brazil Tightens Customer Asset Protections - bloomingbit</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币监管和立法进展成为讨论重点，涉及 Stablecoin。后续关注合规、立法和跨境影响。</p>
+        <p class="snippet">Russia’s State Duma Passes Stablecoin VAT Exemption Bill; Brazil Tightens Customer Asset Protections bloomingbit</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 31.55</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 03:06</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMixwFBVV95cUxOa2tVZ3JRblhDVXFPa21HSzlPaTJ0ZDgxSG9TOGxtU1FJSldzWnJobWtqNU10S2dkWXFDbVFqMDdYSzctaWFQdnJvOXlNNEpqR2NRb1kxXzRyUmZEWlJOMnpDVTdpLXh2a0hpLXNlakpLRDkxckhNaFJmc1Z6QnJKbzdockpqMmVIU3FjYktrNXJLUS1EOUJuTV9nZ3ZYUjBOY2VMbjljcHA1VmJ2enpnOXlWa1dHOVpZb1hiZV8zdUdQaXJ4aXpN?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币支付、结算和钱包接入场景继续扩展">What Could Canada’s Proposed Stablecoin Rules Change for Online Casino Payments - Bitcoin Foundation</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币支付、结算和钱包接入场景继续扩展，涉及 Stablecoin。后续关注合规、立法和跨境影响。</p>
+        <p class="snippet">What Could Canada’s Proposed Stablecoin Rules Change for Online Casino Payments Bitcoin Foundation</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 31.4</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 03:05</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE5ndVdPR205SWhEUTlPRFBSams0VHROOVJFSEVnTHA0RG04Slc1WGhlaGF5MFVmQ3pPdGtDbG04bkhpa3hoQkpNR2VmRWdvNDVPdWFCZkptSHJ1XzZCaTZTNUFmS1JPUWEyYlFESWpiam1CY2tOOWc?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币相关海外讨论出现新动态">Zhao Unloaded $2B in USD1 Before Stablecoin&#x27;s $3.4B Market-Value Collapse - BigGo Finance</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币相关海外讨论出现新动态，涉及 Stablecoin。后续关注市场叙事和后续进展，后续需结合原文链接继续核验。</p>
+        <p class="snippet">Zhao Unloaded $2B in USD1 Before Stablecoin&#x27;s $3.4B Market-Value Collapse BigGo Finance</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 31.38</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 02:33</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMi3AFBVV95cUxQWl84Z0tacVc5VjhicHo4S1RINm4zVFk3NUhock1jQmhNTmZ4b2xTOU5JUnNPOE4xM0VDVy0yTjE5cTNFNG5RMnVhTDdIVk80ekFTUlMzaUtNNFFzVWxzcHlrWjVPdnpsekRGR0RCRVVaejJ6ZVRyRDVKUUVjbmdqcjMxejZWZUhhZHVyN2NiZXRfaDFZcXRERk5hajUzZ3UxNzJDbmtQUmNGUUJJa2N2N0V6dUhDeC1jX1R4SHFiRVFwR003d0RnMjBlRy1leVl1TF9YbEktdUpXT1o1?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币监管和立法进展成为讨论重点">How New Federal Rules Are Shaping Bitcoin and Stablecoins - Times Herald-Record</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币监管和立法进展成为讨论重点，涉及 Stablecoin。后续关注合规、立法和跨境影响。</p>
+        <p class="snippet">How New Federal Rules Are Shaping Bitcoin and Stablecoins Times Herald-Record</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 31.05</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 02:26</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMidEFVX3lxTE94eERGYlhJZVlxWGJrQW1qLUtLYXY5UHFDTmlnUzNmc0J1cEpWTUxpRVRQYW9QYlQzalJsbGdPdnZpY2JsTjdaaE1tVWNObDE4NjRRa3lXNnByMmdVSEFyeGtEYkVkekhkVEhSOXpaSEFGNnI4?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">Swapping USDT on TRON for ETH: What to Check Before You Send - FinanceFeeds</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Swapping USDT on TRON for ETH: What to Check Before You Send FinanceFeeds</p>
+        <div class="meta">
+          <span class="badge entity">USDT</span>
+          <span>score 30.98</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Stablecoin" data-sentiment="risk" data-platform="RSS Feed">
+        <div class="meta">
+          <span>RSS Feed</span>
+          <span>Cointelegraph</span>
+          <span>2026-12-18 02:45</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://cointelegraph.com/news/russia-brazil-move-close-gaps-crypto-regulation?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener" title="中文标题：稳定币监管和立法进展成为讨论重点">Russia, Brazil move to close gaps in crypto regulation</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：稳定币监管和立法进展成为讨论重点，涉及 Stablecoin。后续关注合规、立法和跨境影响。</p>
+        <p class="snippet">Russian lawmakers approved a stablecoin tax exemption, while Brazil’s Senate passed a bill to shield customers’ crypto assets from corporate creditors.</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 30.39</span>
+          <span>@Cointelegraph by Nate Kostar</span>
+        </div>
+      </article>
+    
+
+      <article class="item positive" data-entities="Robinhood" data-sentiment="positive" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 22:23</span>
+          <span class="badge sentiment-positive">积极进展</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE1Tb0hzRkFNOE5uaG5OUTVWNXFiY2NXRjU4V2JrTXE1cWprSmRHZ19lb01Edm05RXU3X0dCNTBUVGxFU3B0T2xlbUZ1TGNJVWwzcHpZWERJaU1STTVQVmQ4eGYyS3I2ODBRbkxZRFJJRXk2cVU3RHc?oc=5" target="_blank" rel="noopener" title="中文标题：Robinhood 相关讨论集中在预测市场和加密产品扩张">Robinhood Chain leads 2026 blockchain launches with $946M in TVL - Crypto Briefing</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>积极进展：Robinhood 相关讨论集中在预测市场和加密产品扩张，涉及 Robinhood。后续关注交易业务和产品扩张。</p>
+        <p class="snippet">Robinhood Chain leads 2026 blockchain launches with $946M in TVL Crypto Briefing</p>
+        <div class="meta">
+          <span class="badge entity">Robinhood</span>
+          <span>score 30.32</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 01:20</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE1CbzVrbktiMDhmdXBUb1Q3SUxrOFN4UmRXQlBweGJtME56emJacWIwbFhlRE81aGdDTXJpUFYxdm9OT2FSazFrRlQ4RTNvMzJXaDBzM0w0OHhlSGg5ektHa0lxOA?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币相关海外讨论出现新动态">Ruble Stablecoin A7A5: $100B Volume vs the Digital Ruble - FinanceFeeds</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币相关海外讨论出现新动态，涉及 Stablecoin。后续关注市场叙事和后续进展，后续需结合原文链接继续核验。</p>
+        <p class="snippet">Ruble Stablecoin A7A5: $100B Volume vs the Digital Ruble FinanceFeeds</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 30.29</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 13:20</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTE9WeXRra3ktX2Q0TnRwcUxTcy1CclFlczlseTNxVUFLLXZocG9kaWhEMk00Sm9OVWxvUldndjBnaWhBVnp6YzRKUUlOZ2FsSnVXMDVCUmxjSTB6N3ZqY0ZZS0RMUnhybUFPNmc?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">50 USDT to PAXG - Tether to PAX Gold Live Exchange Rate - Bleap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">50 USDT to PAXG - Tether to PAX Gold Live Exchange Rate Bleap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 30.29</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="USDC" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 01:01</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMilgFBVV95cUxPNURDeUdRMUJIVTU1SnVpVlYyWGdEQVhVUGVzNmdBMEFDVTUyaTA2SkxFdlc2elo5b1NwSFdpd0FoVVpZYnlIWkwyYnZjN09mT3o2UHJIejBYby1Ea21iVTNfdGtJY1ZsYVZ4WTE5TF9CSk5YQ3pUTHliMWxONWc1dFlxdW9VeEZfaXEwU3NFSk12alZPeEE?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币支付、结算和钱包接入场景继续扩展">Samsung Wallet now lets you send USDC in a few taps, powered by Solana - Business Insider</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币支付、结算和钱包接入场景继续扩展，涉及 USDC。后续关注支付结算和应用落地，后续需结合原文链接继续核验。</p>
+        <p class="snippet">Samsung Wallet now lets you send USDC in a few taps, powered by Solana Business Insider</p>
+        <div class="meta">
+          <span class="badge entity">USDC</span>
+          <span>score 30.09</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="USDC" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-18 00:42</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiV0FVX3lxTE5faG5ZalhiaS1lbVJSS3Q1d3hJclN0QWF4ZnZPcVlkZGtqYl80MXJUUUxsOW1haXFzR25SbnloU0NwRWRhSzZZTHFodnRFOWwzOW5Oc2JXTQ?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Binance Lets Argentines Trade USDC Directly With Pesos - Cryptonews.net</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 USDC。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Binance Lets Argentines Trade USDC Directly With Pesos Cryptonews.net</p>
+        <div class="meta">
+          <span class="badge entity">USDC</span>
+          <span>score 29.9</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 12:38</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE9SVFZ5NlZobGJCOVhHSEU1UzIyUC05VGwyTVFMc0JSWUQ2RXk1cFVLb01aXzdZRXplazBYUldqdllHWEpLUjJPM0M0bWh4R1F3MVVSOVlEMnM4ZXkyWDN0MTViZVlPZWwwODZz?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">1,000 USDT to DOT - Tether to Polkadot Token (Relay Chain) Live Exchange Rate - Bleap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">1,000 USDT to DOT - Tether to Polkadot Token (Relay Chain) Live Exchange Rate Bleap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 29.85</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 11:48</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiW0FVX3lxTFBqVHgyRnJ1ODVZWV9VZmNsOUpycTZGcms4VDB1OEt0M2ZDVWRKRUV5eEVla3dSVGRmZGNfaHZ0bjcxN3A1OUcyc1pSNDdZRHFGd01XdXh3OEwyQU0?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">1 USDT to TAG - Tether to Tagger Live Exchange Rate - Bleap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">1 USDT to TAG - Tether to Tagger Live Exchange Rate Bleap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 29.33</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 11:39</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiX0FVX3lxTE90R3ZaYWdMWUYyV3FfdUo1Y3RjTW01Z2RjZFQ5SGo0ZVNnLU5LaG9OMHBEOGo1WFBLWkNkUXhqRlkxRjZZbnkyRjlScnJjRWFpSnA3NTJlM21uVnRueTJB?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">1 USDT to NBC100 - Tether to NBC100: The Live Celebration Live Exchange Rate - Bleap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">1 USDT to NBC100 - Tether to NBC100: The Live Celebration Live Exchange Rate Bleap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 29.24</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 11:18</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMicEFVX3lxTFBQNUZja1RsUDZVejVUR01XejBUZHlnUVBSRk94MzA4Mm5TaEI2VnhNREtMSVVkeElIdTl1NXhYd2Jwa080b0ZzZUhVNW9CX3BwYUNWaHVqV3JDdmVHcTVfeDVtQlRYa2V2bGhqaVNLWTY?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">1 USDT to ACR - Tether to ACR Live Exchange Rate - Bleap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">1 USDT to ACR - Tether to ACR Live Exchange Rate Bleap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 29.02</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Circle|USDC" data-sentiment="risk" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 03:00</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxNbldLOUFkX1kwRnk4M3d4OVZlbXg4T3FvOEl5SzBYRUJmbElYc3M0NXd0SkQwLUZZSGJub2ZfVXdfb2ZsOXB5TUM0VDAza05JRGF2Ty16cHFnM2EzQnBTWFpHamVoUUI0dkNSc3V1WHFtTzFrajBxR2hjM3hwbjFscTl0eE5CMkpUV2Z1ZG5IN3NURTA?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币监管和立法进展成为讨论重点">tZERO and Circle bring USDC to securities tokenization - Observatorio Blockchain</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：稳定币监管和立法进展成为讨论重点，涉及 Circle、USDC。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">tZERO and Circle bring USDC to securities tokenization Observatorio Blockchain</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">USDC</span>
+          <span>score 28.83</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 10:56</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTFBEUGNTSy00U2locGpVSWlFUGRXd1RpeFZfaGczTl9PbFZYRVk2dGJMVXFod2ppcHIxSXhSdnRtQzIxZTJTaTFaUE9RV0g1LWtXNlB5UzJvLTdodlhNaUZoeU9VQzQ1bFh6MWc?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">1 USDT to M87 - Tether to MESSIER Live Exchange Rate - Bleap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">1 USDT to M87 - Tether to MESSIER Live Exchange Rate Bleap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 28.79</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 22:42</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTE9iR3prWWZXOVJMMkJRb1B6enVvYjZpSVBZRFBYWWQzaTlqRGgtdlJ6QUFCWXdPVDJuOGVacWFwaHZQeVoxRFZOVlFmLVJvcHpaNGF4d1g1c2E0UQ?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币支付、结算和钱包接入场景继续扩展">Hedera (HBAR) Creator Tests Bridgeless Stablecoin Payments With 50 Firms - Cryptonews.net</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币支付、结算和钱包接入场景继续扩展，涉及 Stablecoin。后续关注市场叙事和后续进展。</p>
+        <p class="snippet">Hedera (HBAR) Creator Tests Bridgeless Stablecoin Payments With 50 Firms Cryptonews.net</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 28.65</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item positive" data-entities="Stablecoin" data-sentiment="positive" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 19:28</span>
+          <span class="badge sentiment-positive">积极进展</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE5PajNnZ1kwZmlJT2RuTjdrOWdidzRJdzZGclBVeENNMVVVVDI1eUdOUVNEamp2VnlEWWJNM1VDbXM2dTVUUlY5ZVlQTnhaaGxra0V2Rm9Hb3UyNE92bmpGQXBZU2ZqSERucFY0MFB3VzcxYVRQcEE?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币相关海外讨论出现新动态">USDT0 leads stablecoins in 30-day DeFi TVL growth with $113.1 million gain - Crypto Briefing</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>积极进展：稳定币相关海外讨论出现新动态，涉及 Stablecoin。后续关注市场叙事和后续进展，后续需结合原文链接继续核验。</p>
+        <p class="snippet">USDT0 leads stablecoins in 30-day DeFi TVL growth with $113.1 million gain Crypto Briefing</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 28.5</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 10:19</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTE5UMGNObXYwemJwdXNXMjNFa05UTHBoSkpZeFBxOWZzZnlMMTVELVJKUUJoNk1ReTlfbUxhZFR2ZGtGNW4zTzR6ZFk0R1RKaE1UN3BmZHFxZ09FbXNPQ0p4Znd3cDJhSVBFU1p5S01R?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">1 USDT to PUMPBALL - Tether to Pumpball Live Exchange Rate - Bleap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">1 USDT to PUMPBALL - Tether to Pumpball Live Exchange Rate Bleap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 28.4</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 10:02</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMibEFVX3lxTE9tQ2dMVU5WZ1FGVGtZTHpOVnVXazJYYXdacVVqa19MeTFrSDlWdm1INXFQR2lfelBPNFR3aWd6UEd3WU44SnpmdmZsS1lnOWZVSUVoYkp4dUV1MVhDeUtZaTYxSlNzc2VabWNBTQ?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">1,000 USDT to HYPE - Tether to Hyperliquid Live Exchange Rate - Bleap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">1,000 USDT to HYPE - Tether to Hyperliquid Live Exchange Rate Bleap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 28.23</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 22:02</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMimAFBVV95cUxNblhKOWN1eHZkVjBKVW5QZFNwdGpiWm5GYVRiZFZiNF8tZjF1MGJ4UklEdFo5ek4zSXd3UnF4RU95TkN4cmxWVVRNTV8zSm00RGZ6VTg4OWxMNlJ4QkNIY09KdnhCeXhONlkzX0dBeHB6dEZ0amdCUHVQUVJDUUt6SThDRExfczA4YmJEUFptTmtQa2FjY2dRSQ?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币相关海外讨论出现新动态">U.S. Bank completes first stablecoin-funded fund subscription - Global Custodian</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币相关海外讨论出现新动态，涉及 Stablecoin。后续关注市场叙事和后续进展，后续需结合原文链接继续核验。</p>
+        <p class="snippet">U.S. Bank completes first stablecoin-funded fund subscription Global Custodian</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 28.23</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 09:53</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTE00UzFMaWxmZFpDUENORWxndDFzSktaYUU0SGUyT0dqQ2tQaEpTWUp1T01mcTVtWmhGWjNVX0NCT2RDTWhId3IwOVdnNGhBTkYxSi1oVlhvTkF1NV9hZmxXZS1Zaw?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">1 USDT to NETUNYEHU - Tether to Benjumin Netunyehu Live Exchange Rate - Bleap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">1 USDT to NETUNYEHU - Tether to Benjumin Netunyehu Live Exchange Rate Bleap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 28.14</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 21:34</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxQTkpQVE4zbG1yOWdSSjhJZFhoUWJwMlFJaW1xSFlPSFBmb1RjU0M5V1hzT2lkSzhmcGt3WUtPRGxhbkJvZk5kcWNGandHMG1mdkZycE96RlBSZGNLV3V2Y2QtNHg3ZlBtSkRmX3NicHdwWWZlSkEwLUJVbkFjWW1DOG5ocHVOYS1ZZ1lmVjRUUWpCcldSTWJQQWZOOW1OMUk4ejhmT0F1dmZCd0RWalZibHd0TnB3bnMyTkZjeQ?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币相关海外讨论出现新动态">Japan’s FSA Leans Toward Stablecoin Trading Registrations for Megabanks: Report - The Defiant</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币相关海外讨论出现新动态，涉及 Stablecoin。后续关注市场叙事和后续进展，后续需结合原文链接继续核验。</p>
+        <p class="snippet">Japan’s FSA Leans Toward Stablecoin Trading Registrations for Megabanks: Report The Defiant</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 27.94</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 09:27</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE9HNUtaN2UwSEg4SHpqbVlzY3F4NW0xaWVJdGF5Q1p4c05nWFd0Mzl5bXp1RHJ1YXViVG9sM1lvS3ZycUt6M3QxdXFrZEFnT0VaS1FORHV3T3QtcFpMUGJyZUY2c2ZaQjR0?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币支付、结算和钱包接入场景继续扩展">50 USDT to ADA - Tether to Cardano Live Exchange Rate - Bleap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币支付、结算和钱包接入场景继续扩展，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">50 USDT to ADA - Tether to Cardano Live Exchange Rate Bleap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 27.87</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 09:20</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiYkFVX3lxTE52ZjB6WUhzMTVXWDZwcUFyWEFlaTJVZEhSa19VTW9ydkdQUEFCMzB6Q1UyVXM1d0ZEclVFUGRaTlpaSU9ZWmlqUG9xeG43U3g1MDlaQW9RWlAzUUtGOHVlZlFB?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">1 USDT to DONATEGG - Tether to DonateGG Live Exchange Rate - Bleap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">1 USDT to DONATEGG - Tether to DonateGG Live Exchange Rate Bleap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 27.79</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 09:20</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTFBUVWZmQ205Sk4za2FOaG1ycnRpRWhoakcwbXVEUVFMTDR1SXhyc2c4b0JBZ2dxc3JQaEtwbmwxYzFLV2VITnlPdy13eTQydHBpRTJadEp3LXQ2UDZSd285R2JIeEttX2pDYVE?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">100 USDT to SOL - Tether to Solana Live Exchange Rate - Bleap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">100 USDT to SOL - Tether to Solana Live Exchange Rate Bleap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 27.79</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 21:04</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxNc3o2c1F1NEpZcHlWbDRQc1AzTzF3YnNYTmJuT0diTVpEdmtMMHVGM1paaHBId1Z2TkRuSGRsTEFuTUdXZHZ5VUt5bXVMZWJxVWZwSWllZE12emJyZ0Q5TVNUX0NfenVPNlhCaWt2RzVqV19MY1luSGVSeDhHdUNOUUpWTlZjeXJPMjc2eWlubVcwNU1jdGVfZ1M4ZTRaU29vWVc2X2JITGV1aVlrOE4ycnNRWUk1MGdob056bmhUTEZhQmNMLXc?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币监管和立法进展成为讨论重点">Stablecoin Rules, Quantum Deadlines and a $400M AI Bet - FinanceX Magazine</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币监管和立法进展成为讨论重点，涉及 Stablecoin。后续关注合规、立法和跨境影响。</p>
+        <p class="snippet">Stablecoin Rules, Quantum Deadlines and a $400M AI Bet FinanceX Magazine</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 27.63</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 20:40</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE1qb0ZaODFIUnltZlBvSFQxdmU0b2xkTW15LVNvOHRWQjhfVnJUdHlrVXZ1QXliV2taRUtXWUltUy02VmMyZDd5SElMajA3WkRBMGlQQnVsMjFyUGRZaGVGUHJlaVp4MW80d29jVG9oYnVUN0dqY1E?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币相关海外讨论出现新动态">Société Générale Puts Its Own Euro Stablecoin to Work in Group Treasury - BigGo Finance</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币相关海外讨论出现新动态，涉及 Stablecoin。后续关注供应、流动性和市场份额。</p>
+        <p class="snippet">Société Générale Puts Its Own Euro Stablecoin to Work in Group Treasury BigGo Finance</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 27.37</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 08:35</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE1rS1YwUTdvZlFVckpwOE5mMFN5S044SkltdDBVUzRwSjl0eFVrdV9PdklYOGpkdFBjN2Z5TXgtb2xEWnZYSkxLNFA1T2dDX0dJNHo5cG92UVhvMlJQckFrYXp0OENVMVdGTEpn?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">1,000 USDT to BTT - Tether to BitTorrent Live Exchange Rate - Bleap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">1,000 USDT to BTT - Tether to BitTorrent Live Exchange Rate Bleap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 27.32</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 20:18</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMid0FVX3lxTE92dkRzTU1jTFlhRkRLZGY0RTNtUjF6bEhUQUxCZmZiZEhWNHlvOHJuQ2lJOGNodVptdlBnYzFWcUpWRzZpRXo5SlUxTlpBMkowWVBsMGNBb2ZtU1hPR0JPY0J1S2VtckNvMkYzd2VMT0FlX1VEcEM0?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币支付、结算和钱包接入场景继续扩展">Whale Alert flags 180 million USDT moving from unknown wallet to Bitfinex - Crypto Briefing</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币支付、结算和钱包接入场景继续扩展，涉及 USDT。后续关注支付结算和应用落地，后续需结合原文链接继续核验。</p>
+        <p class="snippet">Whale Alert flags 180 million USDT moving from unknown wallet to Bitfinex Crypto Briefing</p>
+        <div class="meta">
+          <span class="badge entity">USDT</span>
+          <span>score 27.14</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 20:04</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxPanVWcVJYd1h5dk1vNWRSZVlnZzA4THpzYnpidjh0bkVQNUJXUF9vSWg2NFpNWEtvdk5MMG5nRENvdXV0WFpMOXRFVEYtRlljRjAyOXBYV0VMaEdMdUh0OWtDTGdIRThMMmNHc2Zza01oWmpVal9tQzN3bC1waDRGLTQ0NDV5aWktSG5YblZtV1F5d2VCdjhKM0wtamdJXzI1?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">Russian State Duma Approves Retroactive VAT Exemption for USDT Transactions - ForkLog</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Russian State Duma Approves Retroactive VAT Exemption for USDT Transactions ForkLog</p>
+        <div class="meta">
+          <span class="badge entity">USDT</span>
+          <span>score 27.0</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 07:27</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMibkFVX3lxTFBuV2ktbWFtb2RNdlVGaVYzNmhMUzhxQkdiWE9yeTdvUE5TX2pTX1VURDRDVy1wNFBLT1cxbnUzeVBCSGNkempwNi13VFdPVTMwU280U3FtSzA1ZkYyb2xjUGVENG1oNE1sbzVCMTBn?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">1 USDT to GROKTORA - Tether to Groktora Live Exchange Rate - Bleap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">1 USDT to GROKTORA - Tether to Groktora Live Exchange Rate Bleap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 26.62</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 07:12</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiZkFVX3lxTFBqeU1QQXZNR3E5UW9UZTFwWjQ5VEZSTmlueVlVZFd4VGp3WGFFbWxBSThwMHJjTHhlanVwZi1XdllhZWdHT2ZwMU9Ca3FJY0d2RTRQVmpxSW1SU2t2dWJ6aHFFSVpXUQ?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">1 USDT to SNOWBALL - Tether to snowball-v3 Live Exchange Rate - Bleap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">1 USDT to SNOWBALL - Tether to snowball-v3 Live Exchange Rate Bleap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 26.46</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 18:20</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxOeWpaR2ZRTXUxSHJHTDZFVUtZVEswYUpaQkZkTnZiajVxaG9qMzhDb3ZMZURQMzhPbkVjcGFIWXpkLTd4c3F2SU95bkUyVW9lNnUwOUZLRUU2WmNldDl3eXBxYktVQ2R1T3BYQVlETFBXQ1h5cGtIZE1WeUM5QmVCSzdjZFN3SUE5Rk9xaFh5QWpxdkRVZFB3OF9SVlpLMHJNZmN0T1JsOXA5LVNDZEViQldVR19yQ3h4MDE4?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Circle vs. Strategy: Down 50% and 63%, Are These Beaten-Down Crypto Stocks Bargains or Value Traps for 2027? - Nasdaq</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 Circle。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Circle vs. Strategy: Down 50% and 63%, Are These Beaten-Down Crypto Stocks Bargains or Value Traps for 2027? Nasdaq</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span>
+          <span>score 25.91</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 18:00</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMijAFBVV95cUxPeEdKSUdpRUFIV2kwN3dJMEhSMjdadGRmUUl1TW0waWYyZ09sVnpkTlhYWWhnWFlvbnpaWEExN01GSlQydXFWcC1DSmxIcC1VN2NKYW5lNWxZWlNqSTBGSjYwaEtTV05hZXhfZHBLdEc0VllIX19JQm9GY0h2c1lBbXNCUUJ6YjNVTjNiYw?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">Tether overtakes ETH in market cap but bad news never far away - CoinGeek</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Tether overtakes ETH in market cap but bad news never far away CoinGeek</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span>
+          <span>score 25.7</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="USDT" data-sentiment="neutral" data-platform="RSS Feed">
+        <div class="meta">
+          <span>RSS Feed</span>
+          <span>Decrypt</span>
+          <span>2026-12-18 04:05</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://decrypt.co/385319/brazil-mercado-bitcoin-reopens-crypto-withdrawals-six-weeks-after-hack" target="_blank" rel="noopener" title="中文标题：市场出现诈骗或安全风险相关讨论">Brazil’s Mercado Bitcoin Reopens Crypto Withdrawals Six Weeks After Hack</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：市场出现诈骗或安全风险相关讨论，涉及 USDT。后续关注安全、合规和市场冲击，后续需结合原文链接继续核验。</p>
+        <p class="snippet">The Brazilian exchange has cleared Bitcoin, Ethereum, and USDT to leave the platform, with 188 of 220 currencies unrestricted.</p>
+        <div class="meta">
+          <span class="badge entity">USDT</span>
+          <span>score 25.61</span>
+          <span>@Jose Antonio Lanz</span>
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 05:30</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMikwFBVV95cUxQQUNocEVUck1lM25sS19YeU9nazFOeUVPWlRUeHZJOFM3eWF1UmZBYlZlWnhNQmpXLWRpVXdVbGl2bEtJNV9VRzF4ajQ1a3VNSU94Nmh1ZGxyWGNqNVJkX0NwR0lyWFJqVlV5S1l4eXBOZkRnS3RUN3h3R1RfQ3E1M2RHWDRlRHZEQldSeUFsWTBFc2s?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">Tether&#x27;s USDT Overtakes Ethereum Again as 2nd-Largest Crypto - CoinMarketCap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Tether&#x27;s USDT Overtakes Ethereum Again as 2nd-Largest Crypto CoinMarketCap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 25.39</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 05:30</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMilwFBVV95cUxPdU85SXcwTzlTcGxkcnJQVm9kSHp6bld3VkgyanN0U01FaktlOGVsWDNTcXg0aVh3LTRsMHA2a3RTMFRSQjhMWDhzR0NkaFI4QWhKNE5WME9UTjN0U1BKRHlERy1xUktibWVDMGUtUkZaTXZxUC1uYXE2VWpMclBpVzN3bUhFeEVTMmNhQktJdWlxb3UtdEJj?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">A Tether USDT-je ismét megelőzte az Ethereumot, és a második legnagyobb kriptovalutává vált - CoinMarketCap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">A Tether USDT-je ismét megelőzte az Ethereumot, és a második legnagyobb kriptovalutává vált CoinMarketCap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 25.39</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 17:29</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE51NTZDMGNuR1JsSXVMTmZCRDNNalZGaVJ3c0lWbEdXYVFDb1RuXzM3dEt0eF9qYVNWUVUtMUYzYWFfV25WVF8xby1iSGJfU21yVmVDV2VGWDdCcVoxTGxheW5idFpZUVVyWktJR2JVUFpSa3J1TUE?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币监管和立法进展成为讨论重点">Tether Has Bought 111,500 Bitcoin Since 2022, Worth About $5.68 Billion - BigGo Finance</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币监管和立法进展成为讨论重点，涉及 Tether。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Tether Has Bought 111,500 Bitcoin Since 2022, Worth About $5.68 Billion BigGo Finance</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span>
+          <span>score 25.39</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 04:59</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMie0FVX3lxTE1IeTdNRE5vd05ab3l6WGxBQjU3Q0RleWd6VXRfcjJlTGJuM0RhZkpnWHl6LUpFazNMWEM0NFRKWEhlZEc2MG1ZNkdOMjVqcl9YU2NjVW4yZ2Z3YTlfMmhaLTU0M0Y0RUcxRlp4OW9pUE9uQ2tGYU9rVllMSQ?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">1 USDT to BURN - Tether to BURN Live Exchange Rate - Bleap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">1 USDT to BURN - Tether to BURN Live Exchange Rate Bleap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 25.07</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 04:46</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiWkFVX3lxTFBqVFZHcHFoNmVFeUloc3RMTVNmQUpWVl8zbk85bms4TDROam90RFlqQk9US2Q0cVYtTDVkaHVCUUFzQ2pUSzBuRXpKMTdtcG1jR0RFelM2RDlPdw?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">Ethereum (ETH) Market Cap Drops to $165B, Behind Tether (USDT) - Cryptonews.net</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Ethereum (ETH) Market Cap Drops to $165B, Behind Tether (USDT) Cryptonews.net</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 24.93</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 04:07</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTE5SUmRLSnI4YnZ6bnQyMmI4VS1fUGlQRHA0NFluYkR6ZlByby05XzNjbWlwMlUwMUtLN2VBM2dDX2FMeWVseTlieUhYVmRvSjktZTlDWDNDTjgwNkpjeTU1ZGVBNGQ0WElxT2ZF?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">1 USDT to PAYAI - Tether to PayAI Network Live Exchange Rate - Bleap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">1 USDT to PAYAI - Tether to PayAI Network Live Exchange Rate Bleap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 24.53</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="USDC" data-sentiment="risk" data-platform="RSS Feed">
+        <div class="meta">
+          <span>RSS Feed</span>
+          <span>Unchained</span>
+          <span>2026-12-17 23:00</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://unchainedcrypto.com/how-aptos-plans-to-let-users-quantum-proof-their-assets/" target="_blank" rel="noopener" title="中文标题：稳定币监管和立法进展成为讨论重点">How Aptos Plans to Let Users Quantum-Proof Their Assets</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：稳定币监管和立法进展成为讨论重点，涉及 USDC。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">In this episode of Unchained Premium, Avery Ching, CEO and co-founder of Aptos Labs, joined Laura to talk about USDC Vaults, a planned one-click tool built on top of Petra that will move USDC into an account secured by post-quantum signatures. The conversatio...</p>
+        <div class="meta">
+          <span class="badge entity">USDC</span>
+          <span>score 24.36</span>
+          <span>@Unchained</span>
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Stablecoin" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 15:31</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiekFVX3lxTE5jbm8zRHRad3lLVjN6U3ZsSGdkZThGX1V4Vk1MSTc5dkdiT29yMUlfSEdLVEJqVlF1dTU2dVJEc2lFS3ZLUjZnV3Vnc0ZEQ182R2EwRmRxbVp6S2Z6VWY1ZU1UZk5kSVZYSWNqOHExRXNWdWdNTEFNRzhB?oc=5" target="_blank" rel="noopener" title="中文标题：稳定币相关海外讨论出现新动态">Singapore embraces global stablecoins in vision for digital money - TheBanker.com</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币相关海外讨论出现新动态，涉及 Stablecoin。后续关注市场叙事和后续进展，后续需结合原文链接继续核验。</p>
+        <p class="snippet">Singapore embraces global stablecoins in vision for digital money TheBanker.com</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 24.16</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item risk" data-entities="Stablecoin" data-sentiment="risk" data-platform="RSS Feed">
+        <div class="meta">
+          <span>RSS Feed</span>
+          <span>The Defiant</span>
+          <span>2026-12-17 22:30</span>
+          <span class="badge sentiment-risk">风险/监管</span>
+        </div>
+        <h3><a href="https://thedefiant.io/news/blockchains/moneygram-authorizes-a-1-stellar-transfer-with-a-post-quantum-key" target="_blank" rel="noopener" title="中文标题：稳定币监管和立法进展成为讨论重点">MoneyGram Authorizes a $1 Stellar Transfer With a Post-Quantum Key</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>风险/监管信号：稳定币监管和立法进展成为讨论重点，涉及 Stablecoin。后续关注市场叙事和后续进展。</p>
+        <p class="snippet">The signature that approved the transfer used ML-DSA-87, held in an iPhone Secure Enclave on a Crossmint device. The transaction itself was still signed with the elliptic-curve scheme Stellar has always used, and the keys behind MoneyGram’s stablecoin are unc...</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 24.13</span>
+          <span>@The Defiant</span>
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="USDC" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 15:24</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMikAFBVV95cUxNeGh3aDBrTG8zUFVMc05vaFNOUWg5OWNhLUpja0xscjFHN0paNk9yUEhLY1F2UHZ6WHNMUUVmcEJqTEpBcE5MNENzQVBQUUdzOFdNOGozTmllTHFGdUpOalZWUlA2ZGJqWHBZNkZCSGZyTGoxRF9Zd3lRUl8tMDRaX0ZncWdScTV0ZXZfcnV2U2I?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Binance Custodian Seeks Return of $1.17B in Frozen USDC - The Defiant</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 USDC。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Binance Custodian Seeks Return of $1.17B in Frozen USDC The Defiant</p>
+        <div class="meta">
+          <span class="badge entity">USDC</span>
+          <span>score 24.08</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="USDC" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 15:06</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMihAFBVV95cUxQSzJCSWVWVGFMYk82R0NpbGY1VGtMcHZqUFdPN1BIRTQxNmJjdW8wTThGMlpJb045UkhHLWlGOC10My02S3VyWjJWanVQbTRyVEtnY1hpNlJNNmdDMXB1TlRrSkpnMUVPOFYxdW50Qk10U1BHLUFZNDNHMjJETnNBM2F3amE?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Binance custody firm seeks return of $1.17B in frozen USDC - Crypto News</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 USDC。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Binance custody firm seeks return of $1.17B in frozen USDC Crypto News</p>
+        <div class="meta">
+          <span class="badge entity">USDC</span>
+          <span>score 23.89</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 02:37</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE43T1dnOUZwNlRVTTNyUEpaTF84M29HbDVJNHBpaEFPbl9uamE5MDRkWGJjd3plQTR4czlXbGFEczNUNVU5RGNYR3Q0TnVRazEtZ3VKbXlJVVFsSExRZWVUVw?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">1 BQPCOIN to USDT - BQPCoin to Tether Live Exchange Rate - Bleap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">1 BQPCOIN to USDT - BQPCoin to Tether Live Exchange Rate Bleap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 23.6</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 02:00</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE5lbzRSMVdsVmxWZkV6aWg3bUdsRTNDRW1uMk42UUdjZUtya2dZenFNaEZVbDlfNHBBeWZ6Q2h3VkxXVFgxN0twLWpCNDlwQ3hCbnMzZnlWZHNRbnk4X0JlbA?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">1 USDT to PUMPMEN - Tether to Pump Men Live Exchange Rate - Bleap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">1 USDT to PUMPMEN - Tether to Pump Men Live Exchange Rate Bleap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 23.21</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 01:59</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMickFVX3lxTE9KeHBMWGZ3cnl0dklKaWFMTjNlNlhabk5iWllwZERFaUFDa3FSMzJPX2N3ajhCRlRLRE5Ib2NZV0JWY2Q5bnkyWkRhTmR4Sms4OTFpRFhwOFM1UmFVTXBvRDNDZG9vWjBLWGt2MWtOc3c4dw?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">1 USDT to FOMO - Tether to fomo Live Exchange Rate - Bleap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">1 USDT to FOMO - Tether to fomo Live Exchange Rate Bleap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 23.2</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 01:59</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiXkFVX3lxTFBNRzQxWGF0aUxnOUVaWGNtTHZGbDFWSmMzWk5SRlRhX3VYMElhemppTldWQ2llYlU2eTFxOVE4OVNDRm8zMnZyNkR4d0xHcUZURlpKNDVkdVlGdVNJWEE?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">1 USDT to CALLA - Tether to Calla Live Exchange Rate - Bleap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">1 USDT to CALLA - Tether to Calla Live Exchange Rate Bleap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 23.2</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 01:51</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiYEFVX3lxTE9jbU0zaHNoNFFaOHVlZ3ZkWTlqNzV0UnBjNUJPenNhYzdKbkR0dkVLNW40eG5tZXF1cDBYVkpJZHh4MkdDekpKU2RHa1ZuYTFPakZROHB0TmdiRDMyX2tBSw?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">1 USDT to LIBRARY - Tether to Pepe&#x27;s Library Live Exchange Rate - Bleap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">1 USDT to LIBRARY - Tether to Pepe&#x27;s Library Live Exchange Rate Bleap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 23.12</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 01:43</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiakFVX3lxTFBkTDVTbDZTTkNGNHJENi14M0htNlhmVkpNMm1pSVNFb2NkcHljaVplcV9Gb1h0Q1dkMy1oM1llQVFxWFlBcTFsaVdHNjBGVEUxSjZXNkVwN0xfUkRVbDVkMTNwWkljT3FGRFE?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">1 USDT to NEURALINK - Tether to Neuralink Coin Live Exchange Rate - Bleap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">1 USDT to NEURALINK - Tether to Neuralink Coin Live Exchange Rate Bleap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 23.03</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle|USDC" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 01:35</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE9NNGJlOW1ZcmZ5N2F1VjFvaGxlbWZwNkNHbWpTUjRGRDM4bWtwYVZiWl9rTDh3bmY5bzg3MmF2bV9STExTN18xRTF1Tm5idkZjU2RuVzhOV2l2eUJESHlzVzZNOVZaREgydFF2WnhWQWdjZ2w0R0E?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Swissquote, Taurus Execute First Live Post-Quantum USDC Transfer on Circle&#x27;s Arc - BigGo Finance</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 Circle、USDC。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Swissquote, Taurus Execute First Live Post-Quantum USDC Transfer on Circle&#x27;s Arc BigGo Finance</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">USDC</span>
+          <span>score 22.94</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle|USDC" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 01:34</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiuAFBVV95cUxOWDJnT19MOHhFdlNFUGJEMkJvOGhMa0M2TG51VTlFRVR3NEoxLWxrSnExQjAxMXVvQWVJQ2xnOW1GTFF3MV9SUG1vOExvaTl4ak4yODJyYklTWlc0QVRmYVZ5alhQa01GQkdqZGt6ZFhfU3puTjlfVXc0V1dOQTRQdVZlS0VUcV93Ym9RSnpuZEY5N3p2NVZ2ak5NX3pjSkNYbGJ3bnNRMWVvQWMzVG5lLXVyb2kzREJr?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Circle Sets March 2027 Deadline to Protect USDC and Arc Against Quantum Threats - CryptoRank</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 Circle、USDC。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Circle Sets March 2027 Deadline to Protect USDC and Arc Against Quantum Threats CryptoRank</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">USDC</span>
+          <span>score 22.94</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 01:25</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTE52U01fbkFVanhyX0VCMWhUZjhIQUpPUEtrUFkwcnpnelJjOUVfbG9LLTVJcWpuRmdtenRWQmFVNXpMWXJMOHRZLVo0QkU4Q0tld01rYlB5NE1UaERyVk5Id3FiTFFFRjhZ?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">1 USDT to BULLISH - Tether to Bullish Degen Live Exchange Rate - Bleap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">1 USDT to BULLISH - Tether to Bullish Degen Live Exchange Rate Bleap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 22.84</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether|USDT" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 01:17</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMia0FVX3lxTFB1b3QxVlJjU3hwLTVGZi1uX0VCeHZDMEppUUdwaTJLOTA1enV5eEx1RTZhLUM5U1RJV21BYmdKa05fbVpkMlJBY2gwNXhPUU5Vb01BWTV5Q3ZtTUY5R1J1U2lxWDFETDZEVkZv?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">1 EVE to USDT - Eve Singularity to Tether Live Exchange Rate - Bleap</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether、USDT。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">1 EVE to USDT - Eve Singularity to Tether Live Exchange Rate Bleap</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span><span class="badge entity">USDT</span>
+          <span>score 22.76</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Stablecoin" data-sentiment="neutral" data-platform="RSS Feed">
+        <div class="meta">
+          <span>RSS Feed</span>
+          <span>The Defiant</span>
+          <span>2026-12-18 03:20</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://thedefiant.io/news/defi/trump-linked-usd1-supply-falls-3-4-billion-from-peak" target="_blank" rel="noopener" title="中文标题：稳定币监管和立法进展成为讨论重点">Trump-Linked USD1 Supply Falls $3.4 Billion From Peak</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：稳定币监管和立法进展成为讨论重点，涉及 Stablecoin。后续关注供应、流动性和市场份额。</p>
+        <p class="snippet">World Liberty Financial’s stablecoin lost about a third of its supply in a month and ranked ninth by market capitalization on DefiLlama’s Dec. 17 stablecoin dashboard.</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 22.71</span>
+          <span>@The Defiant</span>
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Robinhood" data-sentiment="neutral" data-platform="RSS Feed">
+        <div class="meta">
+          <span>RSS Feed</span>
+          <span>The Defiant</span>
+          <span>2026-12-18 03:14</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://thedefiant.io/converge/tradfi-and-fintech/robinhood-seeks-us-trust-bank-charter-for-crypto-custody" target="_blank" rel="noopener" title="中文标题：Robinhood 相关讨论集中在预测市场和加密产品扩张">Robinhood Seeks US Trust Bank Charter for Crypto Custody</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：Robinhood 相关讨论集中在预测市场和加密产品扩张，涉及 Robinhood。后续关注交易业务和产品扩张。</p>
+        <p class="snippet">The OCC recorded receipt on Dec. 9 and lists Jan. 7 as the end of the public comment period. The proposed bank would hold crypto for Robinhood customers.</p>
+        <div class="meta">
+          <span class="badge entity">Robinhood</span>
+          <span>score 22.66</span>
+          <span>@The Defiant</span>
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle|USDC" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 00:56</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiqwFBVV95cUxObWNyM2NQbHlISnAwaGhCUmZIemdYZldOLTdkaUtjQ0g0UmI3X1p4LXpmQVpXRU1SQkY0cE1GNkhNeGl4UWpBWnJUbDZHT2NHN0dMUGE3V2xmRmxCWFN1OTNSYWlwRHpBQnBhU09Pb1lzTG43c0l2bmpqTE10WUFCMTNsQ050X1EzYU82RXJETWU2YklnRjd6aWhnTFh3T25xbnlUUVUyU0dndVU?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Circle Sets March 2027 Deadline to Protect USDC &amp; Arc Against Quantum Threats - Coinpaper</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 Circle、USDC。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Circle Sets March 2027 Deadline to Protect USDC &amp; Arc Against Quantum Threats Coinpaper</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span><span class="badge entity">USDC</span>
+          <span>score 22.55</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 09:30</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiVEFVX3lxTE5EOG1RN2IyeVRTMmlCU093NzhmcVh1alV5RWhmSEtMRGczVkswUG5Mc2tjSUxoZTdLZHZ2TGtNajE1UC04VGpZNWFCcjlVNE5DMS1KQQ?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">McGlone Says Tether Could Otake Bitcoin in Market Cap as High Rates Weigh - bloomingbit</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">McGlone Says Tether Could Otake Bitcoin in Market Cap as High Rates Weigh bloomingbit</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span>
+          <span>score 20.39</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 08:25</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMiY0FVX3lxTFBISUhnb2pLSDRKWnFRNjB2aEVuUVNIVHZvWTZtUVQ1Yk85RDMtQ3ByMUoyc1RTa3NYWEhhczNnQWlMQWRlMF8xNHl6dFBwd1FXc1R4V2lURjVwMzh6VWI3WVBCZw?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">Tether Seasonality - CoinGlass</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Tether Seasonality CoinGlass</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span>
+          <span>score 19.71</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="USDC" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 06:17</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxORlBIQkgwVU1HTENPWTZjSWhmOElfQTY0Ynh5NUhLVVJPSnR4T3dpMXg4Q3lvUVV2R1hWajlYQ0FJNWZQMERCZEtNd0JmUk8yTzd0QjJWZmtNS1J2NXZJRlgtcnBjS1NEODBacFRuajlOOXdhVzhJWTlJUWdMdUZmZElVcnlTYXVuRG1waUVjMHd3cDQ3RzdNd2FmNzF2MF9qRzVLYQ?oc=5" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Abstract’s shutdown recovery plan leaves out USDC as $1.13M sits on-chain - Cryptopolitan</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 USDC。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Abstract’s shutdown recovery plan leaves out USDC as $1.13M sits on-chain Cryptopolitan</p>
+        <div class="meta">
+          <span class="badge entity">USDC</span>
+          <span>score 18.38</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Tether" data-sentiment="neutral" data-platform="News RSS">
+        <div class="meta">
+          <span>News RSS</span>
+          <span>Google News</span>
+          <span>2026-12-17 05:05</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://news.google.com/rss/articles/CBMidkFVX3lxTE5rVjVMQ0FQR2hEdDRjR2pXUVRGNmN3Snp6MmVyMDdpM0pkSVRFcndjeXpBSTl0ZlhESUk3ZkJ3UEc0d1FESlFwQUViY0ZqX0NiR2trNk9FaXE0UE9iNXFIdHNDSmdOUHYzVFNQamNpTU8wUFQ2ZGc?oc=5" target="_blank" rel="noopener" title="中文标题：USDT 供应和 Tether 市场地位受到关注">Ripple&#x27;s RLUSD Pours $8.5 Million Into DeFi, Outpacing Tether in 24-Hour Inflows - finance.biggo.com</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDT 供应和 Tether 市场地位受到关注，涉及 Tether。后续关注USDT 供应和链上资金流。</p>
+        <p class="snippet">Ripple&#x27;s RLUSD Pours $8.5 Million Into DeFi, Outpacing Tether in 24-Hour Inflows finance.biggo.com</p>
+        <div class="meta">
+          <span class="badge entity">Tether</span>
+          <span>score 17.63</span>
+          
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Robinhood" data-sentiment="neutral" data-platform="RSS Feed">
+        <div class="meta">
+          <span>RSS Feed</span>
+          <span>Cointelegraph</span>
+          <span>2026-12-17 07:54</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://cointelegraph.com/news/robinhood-joins-crypto-firms-seeking-us-national-bank-charters?utm_source=rss_feed&amp;utm_medium=rss&amp;utm_campaign=rss_partner_inbound" target="_blank" rel="noopener" title="中文标题：Robinhood 相关讨论集中在预测市场和加密产品扩张">Robinhood joins crypto firms seeking US national bank charters</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：Robinhood 相关讨论集中在预测市场和加密产品扩张，涉及 Robinhood。后续关注交易业务和产品扩张。</p>
+        <p class="snippet">Robinhood follows crypto exchange OKX and payments firm MoonPay in seeking a national trust bank charter in recent weeks.</p>
+        <div class="meta">
+          <span class="badge entity">Robinhood</span>
+          <span>score 16.29</span>
+          <span>@Cointelegraph by Felix Ng</span>
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Stablecoin" data-sentiment="neutral" data-platform="RSS Feed">
+        <div class="meta">
+          <span>RSS Feed</span>
+          <span>The Defiant</span>
+          <span>2026-12-17 10:23</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://thedefiant.io/converge/tradfi-and-fintech/soci-t-g-n-rale-uses-eurcv-in-treasury-report-says" target="_blank" rel="noopener" title="中文标题：欧洲银行体系推进欧元稳定币项目">Société Générale Uses EURCV in Treasury, Report Says</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：欧洲银行体系推进欧元稳定币项目，涉及 Stablecoin。后续关注供应、流动性和市场份额。</p>
+        <p class="snippet">The bank uses its euro stablecoin for internal transfers, The Big Whale reports. Ethereum records show three mints put 500 million EURCV in one wallet but do not link the mints to the rollout.</p>
+        <div class="meta">
+          <span class="badge entity">Stablecoin</span>
+          <span>score 15.08</span>
+          <span>@The Defiant</span>
+        </div>
+      </article>
+    
+
+      <article class="item positive" data-entities="USDC" data-sentiment="positive" data-platform="RSS Feed">
+        <div class="meta">
+          <span>RSS Feed</span>
+          <span>The Defiant</span>
+          <span>2026-12-17 07:18</span>
+          <span class="badge sentiment-positive">积极进展</span>
+        </div>
+        <h3><a href="https://thedefiant.io/news/hacks/pooltogether-users-urged-to-revoke-old-pod-approvals" target="_blank" rel="noopener" title="中文标题：稳定币支付、结算和钱包接入场景继续扩展">PoolTogether Users Urged to Revoke Old Pod Approvals</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>积极进展：稳定币支付、结算和钱包接入场景继续扩展，涉及 USDC。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">Revoke.cash estimates $165,000 was stolen in the Ethereum exploit. Even wallets with no USDC or DAI can be exposed if they still have an active approval.</p>
+        <div class="meta">
+          <span class="badge entity">USDC</span>
+          <span>score 15.05</span>
+          <span>@The Defiant</span>
+        </div>
+      </article>
+    
+
+      <article class="item neutral" data-entities="Circle" data-sentiment="neutral" data-platform="RSS Feed">
+        <div class="meta">
+          <span>RSS Feed</span>
+          <span>Decrypt</span>
+          <span>2026-12-17 03:17</span>
+          <span class="badge sentiment-neutral">中性</span>
+        </div>
+        <h3><a href="https://decrypt.co/385253/cathie-wood-buys-dip-again-ark-16m-coinbase-circle" target="_blank" rel="noopener" title="中文标题：USDC 生态和 Circle 业务动态受到关注">Cathie Wood Buys the Dip Again: ARK Adds $16M of Coinbase and Circle at One-Year Lows</a></h3>
+        <p class="zh-summary"><strong>中文要点：</strong>市场动态：USDC 生态和 Circle 业务动态受到关注，涉及 Circle。后续关注USDC 生态和机构采用。</p>
+        <p class="snippet">The ARK Innovation ETF added about $16.2 million of Coinbase and Circle on Tuesday, funded by trimming Nvidia, as both crypto-linked stocks hit fresh one-year lows.</p>
+        <div class="meta">
+          <span class="badge entity">Circle</span>
+          <span>score 13.21</span>
+          <span>@Decrypt Staff</span>
+        </div>
+      </article>
+    </div>
+    </section>
+
+    <section>
+      <h2>来源状态</h2>
+      <div class="panel">
+        <table>
+          <thead><tr><th style="width: 20%">来源</th><th style="width: 14%">状态</th><th style="width: 12%">抓取</th><th style="width: 12%">保留</th><th>备注</th></tr></thead>
+          <tbody>
+        <tr>
+          <td>Google News</td>
+          <td><span class="status ok">正常</span></td>
+          <td>872</td>
+          <td>107</td>
+          <td></td>
+        </tr>
+        
+
+        <tr>
+          <td>Bluesky</td>
+          <td><span class="status warn">跳过/受限</span></td>
+          <td>0</td>
+          <td>0</td>
+          <td>Tetrher USDT: HTTP Error 403: Forbidden; set BSKY_IDENTIFIER and BSKY_APP_PASSWORD secrets for free authenticated search</td>
+        </tr>
+        
+
+        <tr>
+          <td>Hacker News</td>
+          <td><span class="status ok">正常</span></td>
+          <td>0</td>
+          <td>0</td>
+          <td></td>
+        </tr>
+        
+
+        <tr>
+          <td>Reddit RSS</td>
+          <td><span class="status warn">跳过/受限</span></td>
+          <td>0</td>
+          <td>0</td>
+          <td>Tetrher USDT: HTTP Error 429: Too Many Requests</td>
+        </tr>
+        
+
+        <tr>
+          <td>Mastodon</td>
+          <td><span class="status ok">正常</span></td>
+          <td>0</td>
+          <td>0</td>
+          <td></td>
+        </tr>
+        
+
+        <tr>
+          <td>YouTube Search</td>
+          <td><span class="status warn">跳过/受限</span></td>
+          <td>0</td>
+          <td>0</td>
+          <td>YOUTUBE_API_KEY not configured</td>
+        </tr>
+        
+
+        <tr>
+          <td>CoinDesk</td>
+          <td><span class="status ok">正常</span></td>
+          <td>15</td>
+          <td>1</td>
+          <td></td>
+        </tr>
+        
+
+        <tr>
+          <td>Cointelegraph</td>
+          <td><span class="status ok">正常</span></td>
+          <td>30</td>
+          <td>2</td>
+          <td></td>
+        </tr>
+        
+
+        <tr>
+          <td>Decrypt</td>
+          <td><span class="status ok">正常</span></td>
+          <td>35</td>
+          <td>2</td>
+          <td></td>
+        </tr>
+        
+
+        <tr>
+          <td>The Defiant</td>
+          <td><span class="status ok">正常</span></td>
+          <td>100</td>
+          <td>5</td>
+          <td></td>
+        </tr>
+        
+
+        <tr>
+          <td>Unchained</td>
+          <td><span class="status ok">正常</span></td>
+          <td>10</td>
+          <td>1</td>
+          <td></td>
+        </tr>
+        
+
+        <tr>
+          <td>Bankless</td>
+          <td><span class="status warn">跳过/受限</span></td>
+          <td>0</td>
+          <td>0</td>
+          <td>Public RSS URL is not stable; keep disabled unless a working public feed is confirmed.</td>
+        </tr>
+        </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+
+  <footer>Generated by free public sources. Direct X/Twitter API monitoring is intentionally excluded unless free official access is configured.</footer>
+
+  <script>
+    const entityFilter = document.getElementById('entityFilter');
+    const sentimentFilter = document.getElementById('sentimentFilter');
+    const platformFilter = document.getElementById('platformFilter');
+    const cards = Array.from(document.querySelectorAll('.item[data-entities]'));
+    function applyFilters() {
+      const entity = entityFilter.value;
+      const sentiment = sentimentFilter.value;
+      const platform = platformFilter.value;
+      cards.forEach(card => {
+        const hasEntity = !entity || card.dataset.entities.split('|').includes(entity);
+        const hasSentiment = !sentiment || card.dataset.sentiment === sentiment;
+        const hasPlatform = !platform || card.dataset.platform === platform;
+        card.style.display = hasEntity && hasSentiment && hasPlatform ? '' : 'none';
+      });
+    }
+    [entityFilter, sentimentFilter, platformFilter].forEach(el => el.addEventListener('change', applyFilters));
+  </script>
+</body>
+</html>
